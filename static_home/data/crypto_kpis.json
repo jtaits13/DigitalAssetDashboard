@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-11-29T00:08:26.635408+00:00",
+  "generated_at": "2026-11-29T08:01:39.720848+00:00",
   "source": "CoinPaprika + CoinGecko",
   "error": "",
   "primary": {
     "label": "Total market cap",
     "value_display": "$2.13T",
     "delta": {
-      "pct": -21.6819,
+      "pct": -22.1524,
       "window": "1M"
     }
   },
   "btc": {
     "label": "BTC price",
-    "value_display": "$59,320",
+    "value_display": "$59,345",
     "delta": {
-      "pct": -24.7842,
+      "pct": -24.4462,
       "window": "1M"
     }
   },
   "eth": {
     "label": "ETH price",
-    "value_display": "$1,646",
+    "value_display": "$1,648",
     "delta": {
-      "pct": -27.5141,
+      "pct": -26.7976,
       "window": "1M"
     }
   },
@@ -30,24 +30,24 @@
     "label": "BTC dominance",
     "value_display": "56.1%",
     "delta": {
-      "pct": -3.9612,
+      "pct": -2.875,
       "window": "1M"
     }
   },
   "stablecoin_share": {
     "label": "Stablecoin share",
-    "value_display": "13.2%",
+    "value_display": "13.3%",
     "delta": {
-      "pct": 28.361,
+      "pct": 28.0026,
       "window": "1M"
     }
   },
   "market_structure": {
-    "btc_dominance_pct": 56.11,
-    "stablecoin_share_top50_pct": 13.19,
-    "top50_market_cap_usd": 2030753888186.0,
-    "stablecoin_market_cap_usd": 267778143318.0,
-    "btc_market_cap_usd": 1193301904027.0
+    "btc_dominance_pct": 56.13,
+    "stablecoin_share_top50_pct": 13.26,
+    "top50_market_cap_usd": 2030635400342.0,
+    "stablecoin_market_cap_usd": 269288069481.0,
+    "btc_market_cap_usd": 1193845218732.0
   },
   "kpi_window_note": "All % changes in this row are approximately one-month (~30 calendar days). Total market cap from CoinPaprika; BTC dominance and stablecoin share from the top-50 list (CoinGecko, CoinCap fallback).",
   "story_callout": {
@@ -63,23 +63,9 @@
     "footnote": "Largest 1-month % moves in the top-50 table (stablecoins excluded). Context lines match recent headlines from dashboard news feeds, with Google News as fallback.",
     "movers": [
       {
-        "symbol": "RAIN",
-        "name": "Rain",
-        "pct_30d": -68.353,
-        "category": "meme",
-        "category_label": "Meme",
-        "detail_url": "https://www.coingecko.com/en/coins/rain",
-        "direction": "down",
-        "context": {
-          "title": "Russia Is Turning Pigeons Into Cyborg Drones\u2014and You Can Now Hire Them",
-          "source": "Decrypt",
-          "link": "https://decrypt.co/384126/russia-pigeons-icyborg-drones-you-can-now-hire-them"
-        }
-      },
-      {
         "symbol": "ZEC",
         "name": "Zcash",
-        "pct_30d": -42.0603,
+        "pct_30d": -43.8297,
         "category": "l1",
         "category_label": "Layer 1",
         "detail_url": "https://www.coingecko.com/en/coins/zcash",
@@ -91,21 +77,35 @@
         }
       },
       {
-        "symbol": "M",
-        "name": "MemeCore",
-        "pct_30d": -31.5176,
-        "category": "meme",
-        "category_label": "Meme",
-        "detail_url": "https://www.coingecko.com/en/coins/memecore",
+        "symbol": "HYPE",
+        "name": "Hyperliquid",
+        "pct_30d": -32.8879,
+        "category": "other",
+        "category_label": "Other",
+        "detail_url": "https://www.coingecko.com/en/coins/hyperliquid",
         "direction": "down",
         "context": {
-          "title": "Dolomite\u2019s USD1 Liquidity Thins After 24.6M Withdrawn",
-          "source": "The Defiant",
-          "link": "https://thedefiant.io/news/defi/dolomite-s-usd1-liquidity-thins-after-24-6m-withdrawn"
+          "title": "Franklin Templeton makes room for HYPE in crypto index ETF",
+          "source": "CoinTelegraph",
+          "link": "https://cointelegraph.com/news/franklin-templeton-hype-crypto-index-etf?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      },
+      {
+        "symbol": "NEAR",
+        "name": "NEAR Protocol",
+        "pct_30d": -32.2563,
+        "category": "l1",
+        "category_label": "Layer 1",
+        "detail_url": "https://www.coingecko.com/en/coins/near",
+        "direction": "down",
+        "context": {
+          "title": "Live updates: Bitcoin's Thanksgiving gains prove fleeting",
+          "source": "CoinDesk",
+          "link": "https://www.coindesk.com/tech/2026/11/27/live-news-bitcoin-rebounds-above-usd61-000-as-ai-stocks-lead-premarket-gains"
         }
       }
     ]
   },
   "source_note": "Total market cap and its 1M change come from CoinPaprika global market data and 30-day market-overview history. BTC dominance uses Bitcoin\u2019s market cap vs that CoinPaprika total; its 1M % approximates how that ratio moved using the same total-cap window and BTC\u2019s 30d change from this list. Stablecoin share is stablecoin market cap vs the sum of this top-50 list; its 1M % uses row-level 30d cap changes (approximate). Coin price changes use CoinGecko spot data with CoinCap fallback for rows that do not include a 30-day change.",
-  "key_observations_html": "<div class=\"takeaways\"><ul class=\"crypto-story-callout__list\"><li><strong>Crypto total market cap fell 21.7% over 30D:</strong> Total crypto market cap at $2.13T (21.7% lower over 30D). Related: <a href=\"https://www.theblock.co/news/regulation/2026-11-26-china-japan-south-korea-asean-digital-payments-447029\" target=\"_blank\" rel=\"noopener noreferrer\">China, Japan, South Korea and ASEAN to form working group on digital payments, crypto regulation</a> (The Block).</li><li><strong>Losses broadened among top-50 alts:</strong> 1 names up more than ~0.5%, 35 down more than ~0.5%, and 5 roughly flat out of <strong>41</strong> non-stable coins with a valid 1M % (top-50 table). Related: <a href=\"https://www.theblock.co/news/markets/2026-11-26-galaxy-walks-back-bitcoin-bottom-call-446786\" target=\"_blank\" rel=\"noopener noreferrer\">Galaxy walks back bitcoin\u2019s June-bottom call, warns of deeper losses below $58,525</a> (The Block).</li><li><strong>Market-structure signals still separate Bitcoin-led from alt-led tapes:</strong> Bitcoin-led tapes usually concentrate gains in majors, while alt-led breadth shows up as wider category participation across the top-50. Related: <a href=\"https://www.coindesk.com/markets/2026/11/28/bitcoin-not-delivering-the-bear-market-has-digital-asset-veteran-questioning-btc-s-value\" target=\"_blank\" rel=\"noopener noreferrer\">Bitcoin not delivering: The bear market has digital asset veteran questioning BTC&#x27;s value</a> (CoinDesk).</li><li><strong>Listed ETF flows remain the cleanest demand gauge:</strong> Listed-product demand usually hits Bitcoin first, then filters into broader market beta if primary-market creations stay firm. Related: <a href=\"https://www.theblock.co/news/markets/2026-11-26-swiss-bitcoin-etf-bbit-begins-trading-europes-only-446724\" target=\"_blank\" rel=\"noopener noreferrer\">Europe\u2019s only spot bitcoin ETF starts trading in Switzerland, BIT says</a> (The Block).</li></ul><p class=\"takeaways__note\">Context only\u2014not investment advice. Observations rank the top-50 table and KPI math on this page against recent crypto and ETF headlines. Bullets combine on-page data with recent industry headlines.</p><p class=\"review-note ko-disclaimer\">Key observations are AI generated and should be reviewed for accuracy.</p></div>"
+  "key_observations_html": "<div class=\"takeaways\"><ul class=\"crypto-story-callout__list\"><li><strong>Crypto total market cap fell 22.2% over 30D:</strong> Total crypto market cap at $2.13T (22.2% lower over 30D). Related: <a href=\"https://www.theblock.co/news/regulation/2026-11-26-china-japan-south-korea-asean-digital-payments-447029\" target=\"_blank\" rel=\"noopener noreferrer\">China, Japan, South Korea and ASEAN to form working group on digital payments, crypto regulation</a> (The Block).</li><li><strong>Losses broadened among top-50 alts:</strong> 1 names up more than ~0.5%, 34 down more than ~0.5%, and 5 roughly flat out of <strong>40</strong> non-stable coins with a valid 1M % (top-50 table). Related: <a href=\"https://www.theblock.co/news/markets/2026-11-26-galaxy-walks-back-bitcoin-bottom-call-446786\" target=\"_blank\" rel=\"noopener noreferrer\">Galaxy walks back bitcoin\u2019s June-bottom call, warns of deeper losses below $58,525</a> (The Block).</li><li><strong>Market-structure signals still separate Bitcoin-led from alt-led tapes:</strong> Bitcoin-led tapes usually concentrate gains in majors, while alt-led breadth shows up as wider category participation across the top-50. Related: <a href=\"https://www.coindesk.com/markets/2026/11/28/bitcoin-not-delivering-the-bear-market-has-digital-asset-veteran-questioning-btc-s-value\" target=\"_blank\" rel=\"noopener noreferrer\">Bitcoin not delivering: The bear market has digital asset veteran questioning BTC&#x27;s value</a> (CoinDesk).</li><li><strong>Listed ETF flows remain the cleanest demand gauge:</strong> Listed-product demand usually hits Bitcoin first, then filters into broader market beta if primary-market creations stay firm. Related: <a href=\"https://www.theblock.co/news/markets/2026-11-26-swiss-bitcoin-etf-bbit-begins-trading-europes-only-446724\" target=\"_blank\" rel=\"noopener noreferrer\">Europe\u2019s only spot bitcoin ETF starts trading in Switzerland, BIT says</a> (The Block).</li></ul><p class=\"takeaways__note\">Context only\u2014not investment advice. Observations rank the top-50 table and KPI math on this page against recent crypto and ETF headlines. Bullets combine on-page data with recent industry headlines.</p><p class=\"review-note ko-disclaimer\">Key observations are AI generated and should be reviewed for accuracy.</p></div>"
 }
