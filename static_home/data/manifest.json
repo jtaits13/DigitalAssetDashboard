@@ -1,15 +1,17 @@
 {
-  "generated_at": "2026-11-29T08:05:20.200648+00:00",
+  "generated_at": "2026-11-29T16:01:21.977050+00:00",
   "errors": [
-    "ETF news RSS: ETF Trends (VettaFi): HTTP Error 403: Forbidden",
     "ETF news RSS: ETFdb: HTTP Error 403: Forbidden",
+    "ETF news RSS: ETF Trends (VettaFi): HTTP Error 403: Forbidden",
     "ETF news RSS: GlobeNewswire (ETF): HTTP Error 403: Forbidden",
-    "ETF news RSS: Yahoo Finance (headlines): HTTP Error 404: Not Found"
+    "ETF news RSS: Yahoo Finance (headlines): HTTP Error 404: Not Found",
+    "custodian RSS: GC search page https://www.globalcustodian.com/page/3/?s=digital+asset+custody: The read operation timed out",
+    "custodian RSS: GC search page https://www.globalcustodian.com/page/4/?s=digital+asset+custody: The read operation timed out"
   ],
-  "etp_refreshed_at": "2026-11-29T08:00:47.795979+00:00",
-  "crypto_refreshed_at": "2026-11-29T08:01:39.720848+00:00",
+  "etp_refreshed_at": "2026-11-29T15:55:36.369578+00:00",
+  "crypto_refreshed_at": "2026-11-29T15:57:38.958281+00:00",
   "stale_sections": [],
-  "export_completed_at": "2026-11-29T08:05:20.200648+00:00",
+  "export_completed_at": "2026-11-29T16:01:21.977050+00:00",
   "refresh_interval_hours": 6,
   "stale_threshold_hours": {
     "etp": 9,
@@ -19,10 +21,10 @@
     "regulatory": 24
   },
   "sections": {
-    "news": "2026-11-29T08:00:51.172613+00:00",
-    "regulatory": "2026-11-29T08:00:51.172613+00:00",
-    "etp": "2026-11-29T08:00:47.795979+00:00",
-    "rwa": "2026-11-29T08:05:13.581602+00:00",
-    "crypto": "2026-11-29T08:01:39.720848+00:00"
+    "news": "2026-11-29T15:55:40.038353+00:00",
+    "regulatory": "2026-11-29T15:55:40.038353+00:00",
+    "etp": "2026-11-29T15:55:36.369578+00:00",
+    "rwa": "2026-11-29T16:01:16.035241+00:00",
+    "crypto": "2026-11-29T15:57:38.958281+00:00"
   }
 }
