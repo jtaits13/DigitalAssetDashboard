@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T00:59:51.664789+00:00",
+  "generated_at": "2026-11-30T09:09:55.469098+00:00",
   "page_title": "Tokenized Money Market Funds \u2014 Digital Assets Dashboard",
   "band_label": "Tokenized Money Market Funds",
   "page_subtitle_html": "Tokenized money market fund (MMF) exposure aggregated from <strong>RWA.xyz</strong> US Treasuries and Non-U.S. Government Debt. Networks and platforms are built from each fund's on-chain token deployments; <strong>Distributed Value</strong> columns are current levels.",
@@ -8,12 +8,12 @@
     {
       "label": "Distributed value",
       "value_display": "$12.62B",
-      "delta_30d_pct": -0.016708323140210892
+      "delta_30d_pct": -0.007876673176546983
     },
     {
       "label": "Top network share",
       "value_display": "33.6% \u00b7 BNB Chain",
-      "delta_30d_pct": 0.014765071766990212
+      "delta_30d_pct": 0.020855577580360052
     },
     {
       "label": "Tokenized funds",
@@ -28,13 +28,13 @@
   ],
   "chart_max_bars": 12,
   "back_href": "index.html",
-  "footer_note": "2026-11-30 00:59:51 UTC \u00b7 Source: RWA.xyz",
+  "footer_note": "2026-11-30 09:09:55 UTC \u00b7 Source: RWA.xyz",
   "bottom_cta": {
     "href": "https://app.rwa.xyz/treasuries",
     "label": "See US Treasuries on RWA.xyz"
   },
   "error_mode": "",
-  "key_observations_html": "<aside class=\"crypto-story-callout\" aria-labelledby=\"key-obs-callout-title\"><p class=\"crypto-story-callout__title\" role=\"heading\" aria-level=\"3\" id=\"key-obs-callout-title\">Key observations</p><ul class=\"crypto-story-callout__list\"><li><strong>TMMF printed metrics were roughly flat this week:</strong> Distributed value near $12.62B (-1.7% 30D).</li><li><strong>Early &quot;flight to efficiency&quot; shows up in TMMF 30D network share:</strong> Among tokenized money market funds, gainers include Stellar (+5.90% 30D TMMF network share), BNB Chain (+1.48% 30D TMMF network share); losers include Solana (-3.64% 30D TMMF network share), Ethereum (-1.62% 30D TMMF network share). That pattern is consistent with TMMF issuers routing more distributed value toward higher-throughput, lower-fee chains\u2014though Ethereum still dominates TMMF share levels in most snapshots.</li><li><strong>Multi-chain footprints are a distribution signal:</strong> Funds listing many networks with thin holder counts usually signal jurisdictional or distribution reach, not deep secondary liquidity on every chain. Related: <a href=\"https://thedefiant.io/converge/tradfi-and-fintech/bnb-chain-names-woori-bank-in-planned-stablecoin-pilot\" target=\"_blank\" rel=\"noopener noreferrer\">BNB Chain Names Woori Bank in Planned Stablecoin Pilot</a> (The Defiant).</li><li><strong>A global regulatory arbitrage map is emerging:</strong> distributed value clusters into distinct compliance regimes\u2014<strong>U.S. Reg S</strong> ~36% of population AUM (e.g. USDY, USYC); <strong>U.S. Reg D</strong> ~33% of population AUM (e.g. iBENJI, BUIDL); <strong>U.S. mutual fund (N-1A)</strong> ~6% of population AUM (e.g. WTGXX, FILQ-A). Issuers appear to anchor products in familiar safe harbors rather than one global standard. Related: <a href=\"https://cointelegraph.com/news/binance-ipo-program-regulatory-approval-yi-he?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound\" target=\"_blank\" rel=\"noopener noreferrer\">Binance to launch tokenized IPO program after regulatory approval: Yi He</a> (CoinTelegraph).</li><li><strong>Issuer strategies are splitting into two models:</strong> <em>Institutional cash rail</em> programs (low holder counts, large AUM per holder\u2014e.g. USYC, iBENJI, BUIDL, JLTXX) vs <em>global yield / distribution</em> products (broader holder bases, retail- or UCITS-friendly framing\u2014e.g. USDY, BENJI, WTGXX, USTBL). These behave like different businesses under the same \"tokenized MMF\" label. Related: <a href=\"https://www.coindesk.com/markets/2026/11/27/injective-asks-sec-to-allow-order-books-for-tokenized-stock-trading\" target=\"_blank\" rel=\"noopener noreferrer\">Injective asks SEC to allow order books for tokenized stock trading</a> (CoinDesk).</li></ul><p class=\"crypto-story-callout__note\">Context only\u2014not investment advice. Observations rank fund-level and network aggregates on this page against recent tokenization and money-market headlines. Bullets combine on-page data with recent industry headlines.</p></aside><p class=\"review-note ko-disclaimer\">Key observations are AI generated and should be reviewed for accuracy.</p>",
+  "key_observations_html": "<aside class=\"crypto-story-callout\" aria-labelledby=\"key-obs-callout-title\"><p class=\"crypto-story-callout__title\" role=\"heading\" aria-level=\"3\" id=\"key-obs-callout-title\">Key observations</p><ul class=\"crypto-story-callout__list\"><li><strong>TMMF printed metrics were roughly flat this week:</strong> Distributed value near $12.62B (-0.8% 30D).</li><li><strong>Early &quot;flight to efficiency&quot; shows up in TMMF 30D network share:</strong> Among tokenized money market funds, gainers include Stellar (+5.81% 30D TMMF network share), BNB Chain (+2.09% 30D TMMF network share); losers include Solana (-3.78% 30D TMMF network share), Ethereum (-1.90% 30D TMMF network share). That pattern is consistent with TMMF issuers routing more distributed value toward higher-throughput, lower-fee chains\u2014though Ethereum still dominates TMMF share levels in most snapshots.</li><li><strong>Multi-chain footprints are a distribution signal:</strong> Funds listing many networks with thin holder counts usually signal jurisdictional or distribution reach, not deep secondary liquidity on every chain. Related: <a href=\"https://thedefiant.io/converge/tradfi-and-fintech/bnb-chain-names-woori-bank-in-planned-stablecoin-pilot\" target=\"_blank\" rel=\"noopener noreferrer\">BNB Chain Names Woori Bank in Planned Stablecoin Pilot</a> (The Defiant).</li><li><strong>A global regulatory arbitrage map is emerging:</strong> distributed value clusters into distinct compliance regimes\u2014<strong>U.S. Reg S</strong> ~36% of population AUM (e.g. USDY, USYC); <strong>U.S. Reg D</strong> ~33% of population AUM (e.g. iBENJI, BUIDL); <strong>U.S. mutual fund (N-1A)</strong> ~6% of population AUM (e.g. WTGXX, FILQ-A). Issuers appear to anchor products in familiar safe harbors rather than one global standard. Related: <a href=\"https://cointelegraph.com/news/binance-ipo-program-regulatory-approval-yi-he?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound\" target=\"_blank\" rel=\"noopener noreferrer\">Binance to launch tokenized IPO program after regulatory approval: Yi He</a> (CoinTelegraph).</li><li><strong>Issuer strategies are splitting into two models:</strong> <em>Institutional cash rail</em> programs (low holder counts, large AUM per holder\u2014e.g. USYC, iBENJI, BUIDL, JLTXX) vs <em>global yield / distribution</em> products (broader holder bases, retail- or UCITS-friendly framing\u2014e.g. USDY, BENJI, WTGXX, USTBL). These behave like different businesses under the same \"tokenized MMF\" label. Related: <a href=\"https://www.coindesk.com/markets/2026/11/27/injective-asks-sec-to-allow-order-books-for-tokenized-stock-trading\" target=\"_blank\" rel=\"noopener noreferrer\">Injective asks SEC to allow order books for tokenized stock trading</a> (CoinDesk).</li></ul><p class=\"crypto-story-callout__note\">Context only\u2014not investment advice. Observations rank fund-level and network aggregates on this page against recent tokenization and money-market headlines. Bullets combine on-page data with recent industry headlines.</p></aside><p class=\"review-note ko-disclaimer\">Key observations are AI generated and should be reviewed for accuracy.</p>",
   "between_ko_and_leagues_html": "<section class=\"hub-section tmmf-funds-list\" id=\"tmmf-funds-wrap\" aria-labelledby=\"tmmf-funds-h\"><h2 class=\"subsection-head\" id=\"tmmf-funds-h\">Tokenized Money Market Fund Population</h2><p class=\"rwa-deep-section-intro\">Curated fund population (fixed list aligned to RWA.xyz). Population may not include all TMMFs in the market.</p></section>",
   "funds_table": {
     "columns": [
@@ -61,10 +61,10 @@
         "Platform": "Ondo",
         "Platform Link": "https://app.rwa.xyz/platforms/ondo",
         "Networks": "<div class=\"tmmf-net-stack\" aria-label=\"Ethereum, Stellar, BNB Chain, SEI, Sui, Solana, Arbitrum, Tempo, Mantle, Noble, Aptos, Plume\"><img class=\"tmmf-net-avatar\" src=\"https://img.rwa.xyz/content/network-icons/128/color/eth.png\" alt=\"Ethereum\" title=\"Ethereum\" loading=\"lazy\" /><img class=\"tmmf-net-avatar\" src=\"https://img.rwa.xyz/content/network-icons/128/color/xlm.png\" alt=\"Stellar\" title=\"Stellar\" loading=\"lazy\" /><img class=\"tmmf-net-avatar\" src=\"https://rwa-partners-infra-prod-rwapartnersuploads740d2985-1c2klgo7i3ef.s3.us-east-1.amazonaws.com/uploads/images/BNB_Glyth_Yellow.svg\" alt=\"BNB Chain\" title=\"BNB Chain\" loading=\"lazy\" /><img class=\"tmmf-net-avatar\" src=\"https://s3.coinmarketcap.com/static-gravity/image/992744cfbd5e40f5920018ee7a830b98.png\" alt=\"SEI\" title=\"SEI\" loading=\"lazy\" /><img class=\"tmmf-net-avatar\" src=\"https://rwa-app-public.s3.amazonaws.com/sui.webp\" alt=\"Sui\" title=\"Sui\" loading=\"lazy\" /><img class=\"tmmf-net-avatar\" src=\"https://img.rwa.xyz/content/network-icons/128/color/sol.png\" alt=\"Solana\" title=\"Solana\" loading=\"lazy\" /><img class=\"tmmf-net-avatar\" src=\"https://img.rwa.xyz/content/network-icons/128/color/arbitrum.png\" alt=\"Arbitrum\" title=\"Arbitrum\" loading=\"lazy\" /><img class=\"tmmf-net-avatar\" src=\"https://rwa-partners-infra-prod-rwapartnersuploads740d2985-1c2klgo7i3ef.s3.us-east-1.amazonaws.com/uploads/images/Tempo%20Logo.jpg\" alt=\"Tempo\" title=\"Tempo\" loading=\"lazy\" /><img class=\"tmmf-net-avatar\" src=\"https://img.rwa.xyz/content/entity-icons/128/color/mantle.png\" alt=\"Mantle\" title=\"Mantle\" loading=\"lazy\" /><img class=\"tmmf-net-avatar\" src=\"https://img.rwa.xyz/content/network-icons/128/color/nobel.png\" alt=\"Noble\" title=\"Noble\" loading=\"lazy\" /><img class=\"tmmf-net-avatar\" src=\"https://rwa-partners-infra-prod-rwapartnersuploads740d2985-1c2klgo7i3ef.s3.us-east-1.amazonaws.com/uploads/images/aptos_pfp-mint_512.png\" alt=\"Aptos\" title=\"Aptos\" loading=\"lazy\" /><img class=\"tmmf-net-avatar\" src=\"https://img.rwa.xyz/content/entity-icons/128/color/plume.png\" alt=\"Plume\" title=\"Plume\" loading=\"lazy\" /></div>",
-        "Total Value": 2376402686.1767893,
-        "7D \u0394 value": -0.08806382997857906,
+        "Total Value": 2376346020.947444,
+        "7D \u0394 value": 0.15184110043954452,
         "Eligible Investors": "Non-U.S. Investor",
-        "Holders": 18589,
+        "Holders": 18581,
         "Domicile": "United States of America",
         "Regulatory Framework": "U.S. Securities Act Reg. S Exemption",
         "Custodian": "Alpaca Securities",
@@ -80,7 +80,7 @@
         "Platform Link": "https://app.rwa.xyz/platforms/circle",
         "Networks": "<div class=\"tmmf-net-stack\" aria-label=\"BNB Chain, Ethereum, Solana, Arc\"><img class=\"tmmf-net-avatar\" src=\"https://rwa-partners-infra-prod-rwapartnersuploads740d2985-1c2klgo7i3ef.s3.us-east-1.amazonaws.com/uploads/images/BNB_Glyth_Yellow.svg\" alt=\"BNB Chain\" title=\"BNB Chain\" loading=\"lazy\" /><img class=\"tmmf-net-avatar\" src=\"https://img.rwa.xyz/content/network-icons/128/color/eth.png\" alt=\"Ethereum\" title=\"Ethereum\" loading=\"lazy\" /><img class=\"tmmf-net-avatar\" src=\"https://img.rwa.xyz/content/network-icons/128/color/sol.png\" alt=\"Solana\" title=\"Solana\" loading=\"lazy\" /><img class=\"tmmf-net-avatar\" src=\"https://rwa-partners-infra-prod-rwapartnersuploads740d2985-1c2klgo7i3ef.s3.us-east-1.amazonaws.com/uploads/images/cmwbo2ixb000007lbrkgxo5ud.jpg\" alt=\"Arc\" title=\"Arc\" loading=\"lazy\" /></div>",
         "Total Value": 2181462010.071875,
-        "7D \u0394 value": 8.263187294128823,
+        "7D \u0394 value": 8.237140148550063,
         "Eligible Investors": "Non-U.S. Investor",
         "Holders": 28,
         "Domicile": "United States of America",
@@ -97,8 +97,8 @@
         "Platform": "Franklin Templeton Benji Investments",
         "Platform Link": "https://app.rwa.xyz/platforms/franklin-templeton-benji-investments",
         "Networks": "<div class=\"tmmf-net-stack\" aria-label=\"BNB Chain, Ethereum\"><img class=\"tmmf-net-avatar\" src=\"https://rwa-partners-infra-prod-rwapartnersuploads740d2985-1c2klgo7i3ef.s3.us-east-1.amazonaws.com/uploads/images/BNB_Glyth_Yellow.svg\" alt=\"BNB Chain\" title=\"BNB Chain\" loading=\"lazy\" /><img class=\"tmmf-net-avatar\" src=\"https://img.rwa.xyz/content/network-icons/128/color/eth.png\" alt=\"Ethereum\" title=\"Ethereum\" loading=\"lazy\" /></div>",
-        "Total Value": 1659738724.362402,
-        "7D \u0394 value": -3.2693524491888586,
+        "Total Value": 1659899655.714019,
+        "7D \u0394 value": -3.2691873102270534,
         "Eligible Investors": "Non-U.S. Institutional Investor, U.S. Qualified Institutional Buyer (QIB)",
         "Holders": 52,
         "Domicile": "United States of America",
@@ -116,7 +116,7 @@
         "Platform Link": "https://app.rwa.xyz/platforms/securitize",
         "Networks": "<div class=\"tmmf-net-stack\" aria-label=\"Solana, Avalanche C-Chain, BNB Chain, Ethereum, Aptos, Optimism, Tempo, Arbitrum, Polygon\"><img class=\"tmmf-net-avatar\" src=\"https://img.rwa.xyz/content/network-icons/128/color/sol.png\" alt=\"Solana\" title=\"Solana\" loading=\"lazy\" /><img class=\"tmmf-net-avatar\" src=\"https://img.rwa.xyz/content/network-icons/128/color/avalanche.png\" alt=\"Avalanche C-Chain\" title=\"Avalanche C-Chain\" loading=\"lazy\" /><img class=\"tmmf-net-avatar\" src=\"https://rwa-partners-infra-prod-rwapartnersuploads740d2985-1c2klgo7i3ef.s3.us-east-1.amazonaws.com/uploads/images/BNB_Glyth_Yellow.svg\" alt=\"BNB Chain\" title=\"BNB Chain\" loading=\"lazy\" /><img class=\"tmmf-net-avatar\" src=\"https://img.rwa.xyz/content/network-icons/128/color/eth.png\" alt=\"Ethereum\" title=\"Ethereum\" loading=\"lazy\" /><img class=\"tmmf-net-avatar\" src=\"https://rwa-partners-infra-prod-rwapartnersuploads740d2985-1c2klgo7i3ef.s3.us-east-1.amazonaws.com/uploads/images/aptos_pfp-mint_512.png\" alt=\"Aptos\" title=\"Aptos\" loading=\"lazy\" /><img class=\"tmmf-net-avatar\" src=\"https://img.rwa.xyz/content/network-icons/128/color/optimism.png\" alt=\"Optimism\" title=\"Optimism\" loading=\"lazy\" /><img class=\"tmmf-net-avatar\" src=\"https://rwa-partners-infra-prod-rwapartnersuploads740d2985-1c2klgo7i3ef.s3.us-east-1.amazonaws.com/uploads/images/Tempo%20Logo.jpg\" alt=\"Tempo\" title=\"Tempo\" loading=\"lazy\" /><img class=\"tmmf-net-avatar\" src=\"https://img.rwa.xyz/content/network-icons/128/color/arbitrum.png\" alt=\"Arbitrum\" title=\"Arbitrum\" loading=\"lazy\" /><img class=\"tmmf-net-avatar\" src=\"https://rwa-partners-infra-prod-rwapartnersuploads740d2985-1c2klgo7i3ef.s3.us-east-1.amazonaws.com/uploads/images/Polygon%20Icon.png\" alt=\"Polygon\" title=\"Polygon\" loading=\"lazy\" /></div>",
         "Total Value": 1547318851.1776476,
-        "7D \u0394 value": -0.1626700986403304,
+        "7D \u0394 value": -0.12612224029913446,
         "Eligible Investors": "U.S. Qualified Purchaser",
         "Holders": 103,
         "Domicile": "United States of America",
@@ -133,8 +133,8 @@
         "Platform": "Franklin Templeton Benji Investments",
         "Platform Link": "https://app.rwa.xyz/platforms/franklin-templeton-benji-investments",
         "Networks": "<div class=\"tmmf-net-stack\" aria-label=\"Stellar, Base, Arbitrum, Ethereum, Aptos, Avalanche C-Chain, Solana, Polygon\"><img class=\"tmmf-net-avatar\" src=\"https://img.rwa.xyz/content/network-icons/128/color/xlm.png\" alt=\"Stellar\" title=\"Stellar\" loading=\"lazy\" /><img class=\"tmmf-net-avatar\" src=\"https://www.base.org/document/favicon-32x32.png\" alt=\"Base\" title=\"Base\" loading=\"lazy\" /><img class=\"tmmf-net-avatar\" src=\"https://img.rwa.xyz/content/network-icons/128/color/arbitrum.png\" alt=\"Arbitrum\" title=\"Arbitrum\" loading=\"lazy\" /><img class=\"tmmf-net-avatar\" src=\"https://img.rwa.xyz/content/network-icons/128/color/eth.png\" alt=\"Ethereum\" title=\"Ethereum\" loading=\"lazy\" /><img class=\"tmmf-net-avatar\" src=\"https://rwa-partners-infra-prod-rwapartnersuploads740d2985-1c2klgo7i3ef.s3.us-east-1.amazonaws.com/uploads/images/aptos_pfp-mint_512.png\" alt=\"Aptos\" title=\"Aptos\" loading=\"lazy\" /><img class=\"tmmf-net-avatar\" src=\"https://img.rwa.xyz/content/network-icons/128/color/avalanche.png\" alt=\"Avalanche C-Chain\" title=\"Avalanche C-Chain\" loading=\"lazy\" /><img class=\"tmmf-net-avatar\" src=\"https://img.rwa.xyz/content/network-icons/128/color/sol.png\" alt=\"Solana\" title=\"Solana\" loading=\"lazy\" /><img class=\"tmmf-net-avatar\" src=\"https://rwa-partners-infra-prod-rwapartnersuploads740d2985-1c2klgo7i3ef.s3.us-east-1.amazonaws.com/uploads/images/Polygon%20Icon.png\" alt=\"Polygon\" title=\"Polygon\" loading=\"lazy\" /></div>",
-        "Total Value": 1395604971.8280928,
-        "7D \u0394 value": 0.7408050443428505,
+        "Total Value": 1395752963.5048454,
+        "7D \u0394 value": 1.04430704403927,
         "Eligible Investors": "U.S. Investor",
         "Holders": 1147,
         "Domicile": "United States of America",
@@ -170,7 +170,7 @@
         "Platform Link": "https://app.rwa.xyz/platforms/wisdomtree",
         "Networks": "<div class=\"tmmf-net-stack\" aria-label=\"Ethereum, Arbitrum, Solana, Stellar, Avalanche C-Chain, Base, Plume, Optimism\"><img class=\"tmmf-net-avatar\" src=\"https://img.rwa.xyz/content/network-icons/128/color/eth.png\" alt=\"Ethereum\" title=\"Ethereum\" loading=\"lazy\" /><img class=\"tmmf-net-avatar\" src=\"https://img.rwa.xyz/content/network-icons/128/color/arbitrum.png\" alt=\"Arbitrum\" title=\"Arbitrum\" loading=\"lazy\" /><img class=\"tmmf-net-avatar\" src=\"https://img.rwa.xyz/content/network-icons/128/color/sol.png\" alt=\"Solana\" title=\"Solana\" loading=\"lazy\" /><img class=\"tmmf-net-avatar\" src=\"https://img.rwa.xyz/content/network-icons/128/color/xlm.png\" alt=\"Stellar\" title=\"Stellar\" loading=\"lazy\" /><img class=\"tmmf-net-avatar\" src=\"https://img.rwa.xyz/content/network-icons/128/color/avalanche.png\" alt=\"Avalanche C-Chain\" title=\"Avalanche C-Chain\" loading=\"lazy\" /><img class=\"tmmf-net-avatar\" src=\"https://www.base.org/document/favicon-32x32.png\" alt=\"Base\" title=\"Base\" loading=\"lazy\" /><img class=\"tmmf-net-avatar\" src=\"https://img.rwa.xyz/content/entity-icons/128/color/plume.png\" alt=\"Plume\" title=\"Plume\" loading=\"lazy\" /><img class=\"tmmf-net-avatar\" src=\"https://img.rwa.xyz/content/network-icons/128/color/optimism.png\" alt=\"Optimism\" title=\"Optimism\" loading=\"lazy\" /></div>",
         "Total Value": 678077408.8923007,
-        "7D \u0394 value": 0.540835997956918,
+        "7D \u0394 value": 0.08293087080138453,
         "Eligible Investors": "U.S. Investor",
         "Holders": 933,
         "Domicile": "United States of America",
@@ -205,8 +205,8 @@
         "Platform": "Superstate",
         "Platform Link": "https://app.rwa.xyz/platforms/superstate",
         "Networks": "<div class=\"tmmf-net-stack\" aria-label=\"Ethereum, Plume, Solana\"><img class=\"tmmf-net-avatar\" src=\"https://img.rwa.xyz/content/network-icons/128/color/eth.png\" alt=\"Ethereum\" title=\"Ethereum\" loading=\"lazy\" /><img class=\"tmmf-net-avatar\" src=\"https://img.rwa.xyz/content/entity-icons/128/color/plume.png\" alt=\"Plume\" title=\"Plume\" loading=\"lazy\" /><img class=\"tmmf-net-avatar\" src=\"https://img.rwa.xyz/content/network-icons/128/color/sol.png\" alt=\"Solana\" title=\"Solana\" loading=\"lazy\" /></div>",
-        "Total Value": 463338780.51930875,
-        "7D \u0394 value": -2.719209268596871,
+        "Total Value": 464383362.15517265,
+        "7D \u0394 value": -3.43059726258559,
         "Eligible Investors": "U.S. Qualified Purchaser",
         "Holders": 95,
         "Domicile": "United States of America",
@@ -224,7 +224,7 @@
         "Platform Link": "https://app.rwa.xyz/platforms/galaxy-digital",
         "Networks": "<div class=\"tmmf-net-stack\" aria-label=\"Solana, Stellar\"><img class=\"tmmf-net-avatar\" src=\"https://img.rwa.xyz/content/network-icons/128/color/sol.png\" alt=\"Solana\" title=\"Solana\" loading=\"lazy\" /><img class=\"tmmf-net-avatar\" src=\"https://img.rwa.xyz/content/network-icons/128/color/xlm.png\" alt=\"Stellar\" title=\"Stellar\" loading=\"lazy\" /></div>",
         "Total Value": 454937931.3988147,
-        "7D \u0394 value": 0.06713104844735023,
+        "7D \u0394 value": 0.037030437611449384,
         "Eligible Investors": "Non-U.S. Professional Investor, U.S. Accredited Investor",
         "Holders": 9,
         "Domicile": "United States of America",
@@ -242,7 +242,7 @@
         "Platform Link": "https://app.rwa.xyz/platforms/ondo",
         "Networks": "<div class=\"tmmf-net-stack\" aria-label=\"XRP Ledger, Ethereum, Polygon, Solana\"><img class=\"tmmf-net-avatar\" src=\"https://rwa-partners-infra-prod-rwapartnersuploads740d2985-1c2klgo7i3ef.s3.us-east-1.amazonaws.com/uploads/images/XRPL%20-%20Black.png\" alt=\"XRP Ledger\" title=\"XRP Ledger\" loading=\"lazy\" /><img class=\"tmmf-net-avatar\" src=\"https://img.rwa.xyz/content/network-icons/128/color/eth.png\" alt=\"Ethereum\" title=\"Ethereum\" loading=\"lazy\" /><img class=\"tmmf-net-avatar\" src=\"https://rwa-partners-infra-prod-rwapartnersuploads740d2985-1c2klgo7i3ef.s3.us-east-1.amazonaws.com/uploads/images/Polygon%20Icon.png\" alt=\"Polygon\" title=\"Polygon\" loading=\"lazy\" /><img class=\"tmmf-net-avatar\" src=\"https://img.rwa.xyz/content/network-icons/128/color/sol.png\" alt=\"Solana\" title=\"Solana\" loading=\"lazy\" /></div>",
         "Total Value": 316069156.7912282,
-        "7D \u0394 value": 0.5840284727555853,
+        "7D \u0394 value": 0.36129412504898784,
         "Eligible Investors": "U.S. Qualified Purchaser",
         "Holders": 75,
         "Domicile": "British Virgin Islands",
@@ -260,7 +260,7 @@
         "Platform Link": "https://app.rwa.xyz/platforms/spiko",
         "Networks": "<div class=\"tmmf-net-stack\" aria-label=\"Ethereum, Stellar, Arbitrum, Polygon, Base, Solana\"><img class=\"tmmf-net-avatar\" src=\"https://img.rwa.xyz/content/network-icons/128/color/eth.png\" alt=\"Ethereum\" title=\"Ethereum\" loading=\"lazy\" /><img class=\"tmmf-net-avatar\" src=\"https://img.rwa.xyz/content/network-icons/128/color/xlm.png\" alt=\"Stellar\" title=\"Stellar\" loading=\"lazy\" /><img class=\"tmmf-net-avatar\" src=\"https://img.rwa.xyz/content/network-icons/128/color/arbitrum.png\" alt=\"Arbitrum\" title=\"Arbitrum\" loading=\"lazy\" /><img class=\"tmmf-net-avatar\" src=\"https://rwa-partners-infra-prod-rwapartnersuploads740d2985-1c2klgo7i3ef.s3.us-east-1.amazonaws.com/uploads/images/Polygon%20Icon.png\" alt=\"Polygon\" title=\"Polygon\" loading=\"lazy\" /><img class=\"tmmf-net-avatar\" src=\"https://www.base.org/document/favicon-32x32.png\" alt=\"Base\" title=\"Base\" loading=\"lazy\" /><img class=\"tmmf-net-avatar\" src=\"https://img.rwa.xyz/content/network-icons/128/color/sol.png\" alt=\"Solana\" title=\"Solana\" loading=\"lazy\" /></div>",
         "Total Value": 160886402.9413519,
-        "7D \u0394 value": -1.278311256715369,
+        "7D \u0394 value": -0.47258004779822327,
         "Eligible Investors": "Non-U.S. Investor, U.S. Investor",
         "Holders": 979,
         "Domicile": "European Union",
@@ -296,7 +296,7 @@
         "Platform Link": "https://app.rwa.xyz/platforms/securitize",
         "Networks": "<div class=\"tmmf-net-stack\" aria-label=\"Ethereum, Solana, Tempo\"><img class=\"tmmf-net-avatar\" src=\"https://img.rwa.xyz/content/network-icons/128/color/eth.png\" alt=\"Ethereum\" title=\"Ethereum\" loading=\"lazy\" /><img class=\"tmmf-net-avatar\" src=\"https://img.rwa.xyz/content/network-icons/128/color/sol.png\" alt=\"Solana\" title=\"Solana\" loading=\"lazy\" /><img class=\"tmmf-net-avatar\" src=\"https://rwa-partners-infra-prod-rwapartnersuploads740d2985-1c2klgo7i3ef.s3.us-east-1.amazonaws.com/uploads/images/Tempo%20Logo.jpg\" alt=\"Tempo\" title=\"Tempo\" loading=\"lazy\" /></div>",
         "Total Value": 50586791.94,
-        "7D \u0394 value": 0.07389548002412726,
+        "7D \u0394 value": 0.04231320557183093,
         "Eligible Investors": "Non-U.S. Institutional Investor, U.S. Qualified Institutional Buyer (QIB)",
         "Holders": 1,
         "Domicile": "United States of America",
@@ -314,7 +314,7 @@
         "Platform Link": "https://app.rwa.xyz/platforms/centrifuge",
         "Networks": "<div class=\"tmmf-net-stack\" aria-label=\"Ethereum, Stellar, Monad, Base, Plume, BNB Chain, Avalanche C-Chain, Celo, Arbitrum, Solana\"><img class=\"tmmf-net-avatar\" src=\"https://img.rwa.xyz/content/network-icons/128/color/eth.png\" alt=\"Ethereum\" title=\"Ethereum\" loading=\"lazy\" /><img class=\"tmmf-net-avatar\" src=\"https://img.rwa.xyz/content/network-icons/128/color/xlm.png\" alt=\"Stellar\" title=\"Stellar\" loading=\"lazy\" /><img class=\"tmmf-net-avatar\" src=\"https://rwa-partners-infra-prod-rwapartnersuploads740d2985-1c2klgo7i3ef.s3.us-east-1.amazonaws.com/uploads/images/Avatar1000x1000.png\" alt=\"Monad\" title=\"Monad\" loading=\"lazy\" /><img class=\"tmmf-net-avatar\" src=\"https://www.base.org/document/favicon-32x32.png\" alt=\"Base\" title=\"Base\" loading=\"lazy\" /><img class=\"tmmf-net-avatar\" src=\"https://img.rwa.xyz/content/entity-icons/128/color/plume.png\" alt=\"Plume\" title=\"Plume\" loading=\"lazy\" /><img class=\"tmmf-net-avatar\" src=\"https://rwa-partners-infra-prod-rwapartnersuploads740d2985-1c2klgo7i3ef.s3.us-east-1.amazonaws.com/uploads/images/BNB_Glyth_Yellow.svg\" alt=\"BNB Chain\" title=\"BNB Chain\" loading=\"lazy\" /><img class=\"tmmf-net-avatar\" src=\"https://img.rwa.xyz/content/network-icons/128/color/avalanche.png\" alt=\"Avalanche C-Chain\" title=\"Avalanche C-Chain\" loading=\"lazy\" /><img class=\"tmmf-net-avatar\" src=\"https://img.rwa.xyz/content/entity-icons/128/color/celo.png\" alt=\"Celo\" title=\"Celo\" loading=\"lazy\" /><img class=\"tmmf-net-avatar\" src=\"https://img.rwa.xyz/content/network-icons/128/color/arbitrum.png\" alt=\"Arbitrum\" title=\"Arbitrum\" loading=\"lazy\" /><img class=\"tmmf-net-avatar\" src=\"https://img.rwa.xyz/content/network-icons/128/color/sol.png\" alt=\"Solana\" title=\"Solana\" loading=\"lazy\" /></div>",
         "Total Value": 39057025.53853587,
-        "7D \u0394 value": -5.4480158953499425,
+        "7D \u0394 value": -3.129510293628271,
         "Eligible Investors": "Non-U.S. Professional Investor",
         "Holders": 28,
         "Domicile": "British Virgin Islands",
@@ -332,7 +332,7 @@
         "Platform Link": "https://app.rwa.xyz/platforms/sygnum-bank",
         "Networks": "<div class=\"tmmf-net-stack\" aria-label=\"Ethereum\"><img class=\"tmmf-net-avatar\" src=\"https://img.rwa.xyz/content/network-icons/128/color/eth.png\" alt=\"Ethereum\" title=\"Ethereum\" loading=\"lazy\" /></div>",
         "Total Value": 25656420.418719996,
-        "7D \u0394 value": 0.06948751972737258,
+        "7D \u0394 value": 0.05956884716125393,
         "Eligible Investors": "Non-U.S. Professional Investor",
         "Holders": 3,
         "Domicile": "Cayman Islands",
@@ -350,9 +350,9 @@
         "Platform Link": "https://app.rwa.xyz/platforms/digift",
         "Networks": "<div class=\"tmmf-net-stack\" aria-label=\"Ethereum, Solana, BNB Chain, Plume\"><img class=\"tmmf-net-avatar\" src=\"https://img.rwa.xyz/content/network-icons/128/color/eth.png\" alt=\"Ethereum\" title=\"Ethereum\" loading=\"lazy\" /><img class=\"tmmf-net-avatar\" src=\"https://img.rwa.xyz/content/network-icons/128/color/sol.png\" alt=\"Solana\" title=\"Solana\" loading=\"lazy\" /><img class=\"tmmf-net-avatar\" src=\"https://rwa-partners-infra-prod-rwapartnersuploads740d2985-1c2klgo7i3ef.s3.us-east-1.amazonaws.com/uploads/images/BNB_Glyth_Yellow.svg\" alt=\"BNB Chain\" title=\"BNB Chain\" loading=\"lazy\" /><img class=\"tmmf-net-avatar\" src=\"https://img.rwa.xyz/content/entity-icons/128/color/plume.png\" alt=\"Plume\" title=\"Plume\" loading=\"lazy\" /></div>",
         "Total Value": 4632956.376618317,
-        "7D \u0394 value": 2.2047213615872705,
+        "7D \u0394 value": -0.028874970410380296,
         "Eligible Investors": "Non-U.S. Professional Investor, U.S. Accredited Investor",
-        "Holders": 10,
+        "Holders": 11,
         "Domicile": "Singapore",
         "Regulatory Framework": "Singapore Securities and Futures Act Section 275 Exemption",
         "Custodian": "\u2014",
@@ -368,7 +368,7 @@
         "Platform Link": "https://app.rwa.xyz/platforms/asseto",
         "Networks": "<div class=\"tmmf-net-stack\" aria-label=\"Ethereum, BNB Chain\"><img class=\"tmmf-net-avatar\" src=\"https://img.rwa.xyz/content/network-icons/128/color/eth.png\" alt=\"Ethereum\" title=\"Ethereum\" loading=\"lazy\" /><img class=\"tmmf-net-avatar\" src=\"https://rwa-partners-infra-prod-rwapartnersuploads740d2985-1c2klgo7i3ef.s3.us-east-1.amazonaws.com/uploads/images/BNB_Glyth_Yellow.svg\" alt=\"BNB Chain\" title=\"BNB Chain\" loading=\"lazy\" /></div>",
         "Total Value": 567880.9175159992,
-        "7D \u0394 value": 0.08237306853256064,
+        "7D \u0394 value": 0.047959026703225306,
         "Eligible Investors": "Non-U.S. Investor",
         "Holders": 54,
         "Domicile": "Hong Kong",
@@ -408,60 +408,60 @@
         "Network": "BNB Chain",
         "Link": "https://app.rwa.xyz/networks/bnb-chain",
         "RWA Count": 6,
-        "Distributed Value": 4241275398.284928,
-        "7D \u0394 value": 4.193248869608912,
-        "Market Share": 33.602897604630236,
-        "30D \u0394 share": 1.4765071766990212
+        "Distributed Value": 4241452425.9870095,
+        "7D \u0394 value": 4.180300507075998,
+        "Market Share": 33.60084779980302,
+        "30D \u0394 share": 2.085557758036005
       },
       {
         "#": 2,
         "Network": "Ethereum",
         "Link": "https://app.rwa.xyz/networks/ethereum",
         "RWA Count": 17,
-        "Distributed Value": 3881055632.195722,
-        "7D \u0394 value": -1.8900281689118312,
-        "Market Share": 30.74893817536182,
-        "30D \u0394 share": -1.615732714742285
+        "Distributed Value": 3881945952.3157635,
+        "7D \u0394 value": -1.8866410913344198,
+        "Market Share": 30.752832287272447,
+        "30D \u0394 share": -1.9040428467016368
       },
       {
         "#": 3,
         "Network": "Stellar",
         "Link": "https://app.rwa.xyz/networks/stellar",
         "RWA Count": 6,
-        "Distributed Value": 1972071873.0463295,
-        "7D \u0394 value": 0.4297469882315554,
-        "Market Share": 15.624387241098306,
-        "30D \u0394 share": 5.898237348837052
+        "Distributed Value": 1972265605.991669,
+        "7D \u0394 value": 0.7161689986890276,
+        "Market Share": 15.624316812251168,
+        "30D \u0394 share": 5.810492286284291
       },
       {
         "#": 4,
         "Network": "Solana",
         "Link": "https://app.rwa.xyz/networks/solana",
         "RWA Count": 10,
-        "Distributed Value": 1451588611.179218,
-        "7D \u0394 value": -4.005313376366723,
-        "Market Share": 11.500687619867172,
-        "30D \u0394 share": -3.6378492026734586
+        "Distributed Value": 1451589453.9367564,
+        "7D \u0394 value": -3.9513219787319613,
+        "Market Share": 11.499512763762285,
+        "30D \u0394 share": -3.7752857111483324
       },
       {
         "#": 5,
         "Network": "Avalanche C-Chain",
         "Link": "https://app.rwa.xyz/networks/avalanche-c-chain",
         "RWA Count": 4,
-        "Distributed Value": 359961189.49497813,
-        "7D \u0394 value": 0.04293585036404293,
-        "Market Share": 2.8519107712580714,
-        "30D \u0394 share": -0.6681762369682944
+        "Distributed Value": 359961414.52701735,
+        "7D \u0394 value": 0.01179085471596552,
+        "Market Share": 2.851619560605949,
+        "30D \u0394 share": -0.6997612033765696
       },
       {
         "#": 6,
         "Network": "SEI",
         "Link": "https://app.rwa.xyz/networks/sei",
         "RWA Count": 1,
-        "Distributed Value": 260678948.8691562,
-        "7D \u0394 value": 0.0547758758204739,
-        "Market Share": 2.065314605619588,
-        "30D \u0394 share": 0.039846925430478755
+        "Distributed Value": 260705243.55454746,
+        "7D \u0394 value": 0.05477447405861369,
+        "Market Share": 2.065310730733575,
+        "30D \u0394 share": 0.021654698985346804
       },
       {
         "#": 7,
@@ -469,39 +469,39 @@
         "Link": "https://app.rwa.xyz/networks/xrp-ledger",
         "RWA Count": 1,
         "Distributed Value": 186018831.56499243,
-        "7D \u0394 value": 0.07012249073041114,
-        "Market Share": 1.473795300380415,
-        "30D \u0394 share": 0.0284944533763579
+        "7D \u0394 value": 0.03934699846419175,
+        "Market Share": 1.473643888828484,
+        "30D \u0394 share": 0.015511572912649783
       },
       {
         "#": 8,
         "Network": "Aptos",
         "Link": "https://app.rwa.xyz/networks/aptos",
         "RWA Count": 3,
-        "Distributed Value": 74311045.12297179,
-        "7D \u0394 value": 0.07137840780176878,
-        "Market Share": 0.5887536662132418,
-        "30D \u0394 share": -0.7509247875760328
+        "Distributed Value": 74312615.79341525,
+        "7D \u0394 value": 0.044184577114607576,
+        "Market Share": 0.5887056230033573,
+        "30D \u0394 share": -0.7628846804174847
       },
       {
         "#": 9,
         "Network": "Arbitrum",
         "Link": "https://app.rwa.xyz/networks/arbitrum",
         "RWA Count": 6,
-        "Distributed Value": 70305969.62030756,
-        "7D \u0394 value": -0.3318282194919383,
-        "Market Share": 0.5570221398734854,
-        "30D \u0394 share": -0.26032100867086305
+        "Distributed Value": 70308502.3256426,
+        "7D \u0394 value": -2.039363833779085,
+        "Market Share": 0.5569849778820197,
+        "30D \u0394 share": -0.2676822145204509
       },
       {
         "#": 10,
         "Network": "Base",
         "Link": "https://app.rwa.xyz/networks/base",
         "RWA Count": 4,
-        "Distributed Value": 34606597.61895874,
-        "7D \u0394 value": -0.8391726353930028,
-        "Market Share": 0.2741821379259534,
-        "30D \u0394 share": -0.2513760706854166
+        "Distributed Value": 34609535.51422882,
+        "7D \u0394 value": -0.7378591683583674,
+        "Market Share": 0.27417724365135704,
+        "30D \u0394 share": -0.2561203800765735
       },
       {
         "#": 11,
@@ -509,39 +509,39 @@
         "Link": "https://app.rwa.xyz/networks/optimism",
         "RWA Count": 2,
         "Distributed Value": 26618498.640000015,
-        "7D \u0394 value": 0.0675986860441783,
-        "Market Share": 0.21089379966945976,
-        "30D \u0394 share": 0.004078296603279765
+        "7D \u0394 value": 0.038705286543954824,
+        "Market Share": 0.21087213332441687,
+        "30D \u0394 share": 0.0022205096307785065
       },
       {
         "#": 12,
         "Network": "Polygon",
         "Link": "https://app.rwa.xyz/networks/polygon",
         "RWA Count": 4,
-        "Distributed Value": 22964162.02038272,
-        "7D \u0394 value": -0.16859279580385175,
-        "Market Share": 0.18194111734859314,
-        "30D \u0394 share": -0.26033726669811436
+        "Distributed Value": 22964162.594964385,
+        "7D \u0394 value": -0.15075467279270577,
+        "Market Share": 0.18192243003262465,
+        "30D \u0394 share": -0.26432215034334233
       },
       {
         "#": 13,
         "Network": "Tempo",
         "Link": "https://app.rwa.xyz/networks/tempo",
         "RWA Count": 2,
-        "Distributed Value": 17704736.54552518,
-        "7D \u0394 value": -1.6264601312009044,
-        "Market Share": 0.14027159129935615,
-        "30D \u0394 share": 0.0003681441547001823
+        "Distributed Value": 17704786.97677,
+        "7D \u0394 value": -1.6560709759559038,
+        "Market Share": 0.1402575799010519,
+        "30D \u0394 share": -0.0008885755959529926
       },
       {
         "#": 14,
         "Network": "Sui",
         "Link": "https://app.rwa.xyz/networks/sui",
         "RWA Count": 1,
-        "Distributed Value": 12487984.94,
-        "7D \u0394 value": 0.06053725892444935,
-        "Market Share": 0.09894016299829857,
-        "30D \u0394 share": -0.013046832012025226
+        "Distributed Value": 12489244.6,
+        "7D \u0394 value": 0.06053724207138313,
+        "Market Share": 0.09893997734548608,
+        "30D \u0394 share": -0.01405264162403061
       },
       {
         "#": 15,
@@ -549,9 +549,9 @@
         "Link": "https://app.rwa.xyz/networks/plume",
         "RWA Count": 3,
         "Distributed Value": 5082969.977308947,
-        "7D \u0394 value": 32.45623666713185,
-        "Market Share": 0.04027149940416289,
-        "30D \u0394 share": 0.009477550364771355
+        "7D \u0394 value": 32.43968154836075,
+        "Market Share": 0.0402673620791071,
+        "30D \u0394 share": 0.009200022485362218
       },
       {
         "#": 16,
@@ -559,29 +559,29 @@
         "Link": "https://app.rwa.xyz/networks/monad",
         "RWA Count": 1,
         "Distributed Value": 4583840.3000391,
-        "7D \u0394 value": 0.059480210759130125,
-        "Market Share": 0.03631698057156998,
-        "30D \u0394 share": 0.0006865138081459999
+        "7D \u0394 value": 0.032906733010959914,
+        "Market Share": 0.03631324951720417,
+        "30D \u0394 share": 0.000366453300618461
       },
       {
         "#": 17,
         "Network": "Mantle",
         "Link": "https://app.rwa.xyz/networks/mantle",
         "RWA Count": 1,
-        "Distributed Value": 366467.5592890642,
-        "7D \u0394 value": 0.060538665930639654,
-        "Market Share": 0.0029034596232984135,
-        "30D \u0394 share": 5.656471313950495e-05
+        "Distributed Value": 366504.52487151494,
+        "7D \u0394 value": 0.06053726408801917,
+        "Market Share": 0.0029034541759079507,
+        "30D \u0394 share": 3.0994638880741925e-05
       },
       {
         "#": 18,
         "Network": "Noble",
         "Link": "https://app.rwa.xyz/networks/noble",
         "RWA Count": 1,
-        "Distributed Value": 72212.45,
-        "7D \u0394 value": 0.06053865966382453,
-        "Market Share": 0.0005721268569616393,
-        "30D \u0394 share": 1.1146039528547903e-05
+        "Distributed Value": 72219.74,
+        "7D \u0394 value": 0.06054640847575762,
+        "Market Share": 0.0005721258305323683,
+        "30D \u0394 share": 6.107530440784671e-06
       },
       {
         "#": 19,
@@ -589,9 +589,9 @@
         "Link": "https://app.rwa.xyz/networks/celo",
         "RWA Count": 1,
         "Distributed Value": 1.1235569694727293e-06,
-        "7D \u0394 value": 0.05948021075915345,
-        "Market Share": 8.901749179840556e-15,
-        "30D \u0394 share": 1.6827317779267444e-16
+        "7D \u0394 value": 0.03290673301095022,
+        "Market Share": 8.900834651440395e-15,
+        "30D \u0394 share": 8.9822317739264e-17
       }
     ],
     "caption_html": "Networks table sums <strong>distributed value</strong> across the <strong>curated TMMF population</strong> token deployments on each chain. <strong>7D \u0394 value</strong> and <strong>market share</strong> use the same fund universe as the headline KPIs and fund population table.",
@@ -627,20 +627,20 @@
         "Platform": "Franklin Templeton",
         "Link": "https://app.rwa.xyz/asset-managers/franklin-templeton",
         "RWA Count": 2,
-        "Total Value": 3055343696.190495,
-        "7D \u0394 value": -1.4779553558993235,
-        "Market Share": 24.20696411545413,
-        "30D \u0394 share": 4.372971366324293
+        "Total Value": 3055652619.218864,
+        "7D \u0394 value": -1.3454802026544181,
+        "Market Share": 24.206924486144636,
+        "30D \u0394 share": 4.194544396327387
       },
       {
         "#": 2,
         "Platform": "Ondo Stocks",
         "Link": "https://app.rwa.xyz/",
         "RWA Count": 1,
-        "Total Value": 2376402686.1767893,
-        "7D \u0394 value": -0.08806382997859909,
-        "Market Share": 18.82783093105861,
-        "30D \u0394 share": 0.10678119921091744
+        "Total Value": 2376346020.947444,
+        "7D \u0394 value": 0.1518411004394842,
+        "Market Share": 18.825447735852347,
+        "30D \u0394 share": -0.06316650163448179
       },
       {
         "#": 3,
@@ -648,9 +648,9 @@
         "Link": "https://app.rwa.xyz/asset-managers/circle",
         "RWA Count": 1,
         "Total Value": 2181462010.071875,
-        "7D \u0394 value": 8.263187294128823,
-        "Market Share": 17.28334938647895,
-        "30D \u0394 share": -1.0504160762184052
+        "7D \u0394 value": 8.237140148550075,
+        "Market Share": 17.281573767603998,
+        "30D \u0394 share": -0.3174115487896201
       },
       {
         "#": 4,
@@ -658,9 +658,9 @@
         "Link": "https://app.rwa.xyz/asset-managers/blackrock",
         "RWA Count": 2,
         "Total Value": 1597905643.1176476,
-        "7D \u0394 value": -0.1551980065481906,
-        "Market Share": 12.659932370639225,
-        "30D \u0394 share": -3.5051675591005944
+        "7D \u0394 value": -0.12079857387752765,
+        "Market Share": 12.658631742250003,
+        "30D \u0394 share": -3.649982928821485
       },
       {
         "#": 5,
@@ -669,8 +669,8 @@
         "RWA Count": 2,
         "Total Value": 760917995.7699994,
         "7D \u0394 value": -7.357564409691726,
-        "Market Share": 6.028622783542723,
-        "30D \u0394 share": -0.9686651316003978
+        "Market Share": 6.0280034281061665,
+        "30D \u0394 share": -1.0328988419823029
       },
       {
         "#": 6,
@@ -678,9 +678,9 @@
         "Link": "https://app.rwa.xyz/asset-managers/wisdomtree-digital-management",
         "RWA Count": 1,
         "Total Value": 678077408.8923007,
-        "7D \u0394 value": 0.5408359979568824,
-        "Market Share": 5.372291020817661,
-        "30D \u0394 share": 0.16746863650410337
+        "7D \u0394 value": 0.08293087080136695,
+        "Market Share": 5.371739094155474,
+        "30D \u0394 share": 0.12070797983661646
       },
       {
         "#": 7,
@@ -689,18 +689,18 @@
         "RWA Count": 1,
         "Total Value": 506498974.30890805,
         "7D \u0394 value": 0.08186682995661525,
-        "Market Share": 4.012904509203741,
-        "30D \u0394 share": -0.31291774372463266
+        "Market Share": 4.012492240214057,
+        "30D \u0394 share": -0.352134303576198
       },
       {
         "#": 8,
         "Platform": "Invesco",
         "Link": "https://app.rwa.xyz/asset-managers/invesco",
         "RWA Count": 1,
-        "Total Value": 463338780.51930875,
-        "7D \u0394 value": -2.719209268596871,
-        "Market Share": 3.670953695754,
-        "30D \u0394 share": 0.2681162177243561
+        "Total Value": 464383362.15517265,
+        "7D \u0394 value": -3.43059726258559,
+        "Market Share": 3.678851748267741,
+        "30D \u0394 share": 0.2422732864589272
       },
       {
         "#": 9,
@@ -708,9 +708,9 @@
         "Link": "https://app.rwa.xyz/asset-managers/state-street-investment-management",
         "RWA Count": 1,
         "Total Value": 454937931.3988147,
-        "7D \u0394 value": 0.06713104844735023,
-        "Market Share": 3.604395208912504,
-        "30D \u0394 share": 1.392160133641589
+        "7D \u0394 value": 0.037030437611449384,
+        "Market Share": 3.604024908456115,
+        "30D \u0394 share": 1.3714867331220335
       },
       {
         "#": 10,
@@ -718,9 +718,9 @@
         "Link": "https://app.rwa.xyz/asset-managers/ondo",
         "RWA Count": 1,
         "Total Value": 316069156.7912282,
-        "7D \u0394 value": 0.5840284727555853,
-        "Market Share": 2.504161723601414,
-        "30D \u0394 share": 0.049390698653916515
+        "7D \u0394 value": 0.36129412504898784,
+        "Market Share": 2.5039044565218145,
+        "30D \u0394 share": 0.027339824964705065
       },
       {
         "#": 11,
@@ -728,9 +728,9 @@
         "Link": "https://app.rwa.xyz/asset-managers/twenty-first-capital",
         "RWA Count": 1,
         "Total Value": 160886402.9413519,
-        "7D \u0394 value": -1.278311256715369,
-        "Market Share": 1.274675378590527,
-        "30D \u0394 share": 0.04958702649894373
+        "7D \u0394 value": -0.47258004779820484,
+        "Market Share": 1.2745444237847743,
+        "30D \u0394 share": 0.03857966271811255
       },
       {
         "#": 12,
@@ -738,9 +738,9 @@
         "Link": "https://app.rwa.xyz/asset-managers/janus-henderson",
         "RWA Count": 1,
         "Total Value": 39057025.53853587,
-        "7D \u0394 value": -5.448016066054206,
-        "Market Share": 0.30944211508725994,
-        "30D \u0394 share": -0.5786989518529686
+        "7D \u0394 value": -3.1295094836519635,
+        "Market Share": 0.30941032430134413,
+        "30D \u0394 share": -0.5866157131025349
       },
       {
         "#": 13,
@@ -748,9 +748,9 @@
         "Link": "https://app.rwa.xyz/asset-managers/fidelity-international",
         "RWA Count": 1,
         "Total Value": 25656420.418719996,
-        "7D \u0394 value": 0.06948751972737258,
-        "Market Share": 0.2032714189180494,
-        "30D \u0394 share": 0.003948355225123811
+        "7D \u0394 value": 0.05956884716125393,
+        "Market Share": 0.20325053566445672,
+        "30D \u0394 share": 0.0021578696769793734
       },
       {
         "#": 14,
@@ -758,9 +758,9 @@
         "Link": "https://app.rwa.xyz/asset-managers/cmb-international-asset-management",
         "RWA Count": 1,
         "Total Value": 4632956.376618317,
-        "7D \u0394 value": 2.2047213615872705,
-        "Market Share": 0.036706118822931816,
-        "30D \u0394 share": 0.0053522894064033
+        "7D \u0394 value": -0.028874970410380296,
+        "Market Share": 0.036702347790133094,
+        "30D \u0394 share": 0.0050701571671766515
       },
       {
         "#": 15,
@@ -768,9 +768,9 @@
         "Link": "https://app.rwa.xyz/asset-managers/china-merchants-securities-hk",
         "RWA Count": 1,
         "Total Value": 567880.9175159992,
-        "7D \u0394 value": 0.08237306853256064,
-        "Market Share": 0.004499223118270056,
-        "30D \u0394 share": 8.953930735114136e-05
+        "7D \u0394 value": 0.047959026703225306,
+        "Market Share": 0.004498760886944821,
+        "30D \u0394 share": 4.992763468442826e-05
       }
     ],
     "caption_html": "Platforms table groups the <strong>same curated TMMF population</strong> by <strong>asset manager</strong> (issuer). <strong>RWA Count</strong> is the number of distinct funds in that population with exposure for the manager.",
