@@ -1,15 +1,20 @@
 {
-  "generated_at": "2026-12-01T03:27:56.733422+00:00",
+  "generated_at": "2026-12-01T08:55:32.807239+00:00",
   "errors": [
-    "ETF news RSS: ETFdb: HTTP Error 403: Forbidden",
     "ETF news RSS: ETF Trends (VettaFi): HTTP Error 403: Forbidden",
+    "ETF news RSS: ETFdb: HTTP Error 403: Forbidden",
+    "ETF news RSS: GlobeNewswire (ETF): HTTP Error 403: Forbidden",
     "ETF news RSS: Yahoo Finance (headlines): HTTP Error 404: Not Found",
-    "ETF news RSS: GlobeNewswire (ETF): HTTP Error 403: Forbidden"
+    "custodian RSS: GC search page https://www.globalcustodian.com/page/4/?s=digital+asset: The read operation timed out",
+    "custodian RSS: GC search page https://www.globalcustodian.com/?s=digital+asset+custody: The read operation timed out",
+    "custodian RSS: GC search page https://www.globalcustodian.com/page/2/?s=digital+asset+custody: The read operation timed out",
+    "custodian RSS: GC search page https://www.globalcustodian.com/page/3/?s=digital+asset+custody: The read operation timed out",
+    "custodian RSS: GC search page https://www.globalcustodian.com/page/4/?s=digital+asset+custody: The read operation timed out"
   ],
-  "etp_refreshed_at": "2026-12-01T03:18:08.662546+00:00",
-  "crypto_refreshed_at": "2026-12-01T03:24:15.030986+00:00",
+  "etp_refreshed_at": "2026-12-01T08:48:00.758462+00:00",
+  "crypto_refreshed_at": "2026-12-01T08:51:51.991035+00:00",
   "stale_sections": [],
-  "export_completed_at": "2026-12-01T03:27:56.733422+00:00",
+  "export_completed_at": "2026-12-01T08:55:32.807239+00:00",
   "refresh_interval_hours": 6,
   "stale_threshold_hours": {
     "etp": 9,
@@ -19,10 +24,10 @@
     "regulatory": 24
   },
   "sections": {
-    "news": "2026-12-01T03:18:12.533803+00:00",
-    "regulatory": "2026-12-01T03:18:12.533803+00:00",
-    "etp": "2026-12-01T03:18:08.662546+00:00",
-    "rwa": "2026-12-01T03:27:49.166742+00:00",
-    "crypto": "2026-12-01T03:24:15.030986+00:00"
+    "news": "2026-12-01T08:48:03.950650+00:00",
+    "regulatory": "2026-12-01T08:48:03.950650+00:00",
+    "etp": "2026-12-01T08:48:00.758462+00:00",
+    "rwa": "2026-12-01T08:55:26.472752+00:00",
+    "crypto": "2026-12-01T08:51:51.991035+00:00"
   }
 }
