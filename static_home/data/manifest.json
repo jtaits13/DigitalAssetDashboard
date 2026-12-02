@@ -1,15 +1,17 @@
 {
-  "generated_at": "2026-12-01T16:48:57.789481+00:00",
+  "generated_at": "2026-12-02T03:42:36.767508+00:00",
   "errors": [
     "ETF news RSS: ETF Trends (VettaFi): HTTP Error 403: Forbidden",
     "ETF news RSS: ETFdb: HTTP Error 403: Forbidden",
     "ETF news RSS: GlobeNewswire (ETF): HTTP Error 403: Forbidden",
-    "ETF news RSS: Yahoo Finance (headlines): HTTP Error 500: INKApi Error"
+    "ETF news RSS: Yahoo Finance (headlines): HTTP Error 404: Not Found",
+    "ETF news RSS: Decrypt: The read operation timed out",
+    "news RSS (home): Decrypt: The read operation timed out"
   ],
-  "etp_refreshed_at": "2026-12-01T16:43:35.095143+00:00",
-  "crypto_refreshed_at": "2026-12-01T16:45:02.944627+00:00",
+  "etp_refreshed_at": "2026-12-02T03:36:26.232462+00:00",
+  "crypto_refreshed_at": "2026-12-02T03:38:52.245771+00:00",
   "stale_sections": [],
-  "export_completed_at": "2026-12-01T16:48:57.789481+00:00",
+  "export_completed_at": "2026-12-02T03:42:36.767508+00:00",
   "refresh_interval_hours": 6,
   "stale_threshold_hours": {
     "etp": 9,
@@ -19,10 +21,10 @@
     "regulatory": 24
   },
   "sections": {
-    "news": "2026-12-01T16:43:39.600634+00:00",
-    "regulatory": "2026-12-01T16:43:39.600634+00:00",
-    "etp": "2026-12-01T16:43:35.095143+00:00",
-    "rwa": "2026-12-01T16:48:40.322464+00:00",
-    "crypto": "2026-12-01T16:45:02.944627+00:00"
+    "news": "2026-12-02T03:37:59.768811+00:00",
+    "regulatory": "2026-12-02T03:37:59.768811+00:00",
+    "etp": "2026-12-02T03:36:26.232462+00:00",
+    "rwa": "2026-12-02T03:42:26.820049+00:00",
+    "crypto": "2026-12-02T03:38:52.245771+00:00"
   }
 }
