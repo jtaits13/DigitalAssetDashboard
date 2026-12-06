@@ -1,53 +1,53 @@
 {
-  "generated_at": "2026-12-06T00:41:17.271991+00:00",
+  "generated_at": "2026-12-06T08:20:34.709520+00:00",
   "source": "CoinPaprika + CoinGecko",
   "error": "",
   "primary": {
     "label": "Total market cap",
-    "value_display": "$1.69T",
+    "value_display": "$1.72T",
     "delta": {
-      "pct": -36.8929,
+      "pct": -35.7148,
       "window": "1M"
     }
   },
   "btc": {
     "label": "BTC price",
-    "value_display": "$43,160",
+    "value_display": "$43,866",
     "delta": {
-      "pct": -43.0952,
+      "pct": -41.8306,
       "window": "1M"
     }
   },
   "eth": {
     "label": "ETH price",
-    "value_display": "$1,336",
+    "value_display": "$1,396",
     "delta": {
-      "pct": -40.3909,
+      "pct": -37.0323,
       "window": "1M"
     }
   },
   "btc_dominance": {
     "label": "BTC dominance",
-    "value_display": "51.5%",
+    "value_display": "51.4%",
     "delta": {
-      "pct": -9.7126,
+      "pct": -9.379,
       "window": "1M"
     }
   },
   "stablecoin_share": {
     "label": "Stablecoin share",
-    "value_display": "16.6%",
+    "value_display": "16.3%",
     "delta": {
-      "pct": 56.3185,
+      "pct": 52.8743,
       "window": "1M"
     }
   },
   "market_structure": {
-    "btc_dominance_pct": 51.46,
-    "stablecoin_share_top50_pct": 16.57,
-    "top50_market_cap_usd": 1611017394478.0,
-    "stablecoin_market_cap_usd": 266892359994.0,
-    "btc_market_cap_usd": 868225407380.0
+    "btc_dominance_pct": 51.42,
+    "stablecoin_share_top50_pct": 16.3,
+    "top50_market_cap_usd": 1636748461149.0,
+    "stablecoin_market_cap_usd": 266835768979.0,
+    "btc_market_cap_usd": 882506533760.0
   },
   "kpi_window_note": "All % changes in this row are approximately one-month (~30 calendar days). Total market cap from CoinPaprika; BTC dominance and stablecoin share from the top-50 list (CoinGecko, CoinCap fallback).",
   "story_callout": {
@@ -65,7 +65,7 @@
       {
         "symbol": "BTW",
         "name": "Bitway",
-        "pct_30d": 128.3902,
+        "pct_30d": 167.0379,
         "category": "other",
         "category_label": "Other",
         "detail_url": "https://www.coingecko.com/en/coins/bitway",
@@ -79,7 +79,7 @@
       {
         "symbol": "XMR",
         "name": "Monero",
-        "pct_30d": -60.0416,
+        "pct_30d": -56.0255,
         "category": "l1",
         "category_label": "Layer 1",
         "detail_url": "https://www.coingecko.com/en/coins/monero",
@@ -93,7 +93,7 @@
       {
         "symbol": "UNI",
         "name": "Uniswap",
-        "pct_30d": -44.7127,
+        "pct_30d": -44.5726,
         "category": "defi",
         "category_label": "DeFi",
         "detail_url": "https://www.coingecko.com/en/coins/uniswap",
@@ -107,5 +107,5 @@
     ]
   },
   "source_note": "Total market cap and its 1M change come from CoinPaprika global market data and 30-day market-overview history. BTC dominance uses Bitcoin\u2019s market cap vs that CoinPaprika total; its 1M % approximates how that ratio moved using the same total-cap window and BTC\u2019s 30d change from this list. Stablecoin share is stablecoin market cap vs the sum of this top-50 list; its 1M % uses row-level 30d cap changes (approximate). Coin price changes use CoinGecko spot data with CoinCap fallback for rows that do not include a 30-day change.",
-  "key_observations_html": "<div class=\"takeaways\"><ul class=\"crypto-story-callout__list\"><li><strong>Crypto total market cap fell 36.9% over 30D:</strong> Total crypto market cap at $1.69T (36.9% lower over 30D). Related: <a href=\"https://www.coindesk.com/policy/2026/12/04/kraken-parent-payward-clears-key-hurdle-to-become-u-s-crypto-trust-bank\" target=\"_blank\" rel=\"noopener noreferrer\">Kraken parent Payward clears key hurdle to become U.S. crypto trust bank</a> (CoinDesk).</li><li><strong>Losses broadened among top-50 alts:</strong> 2 names up more than ~0.5%, 32 down more than ~0.5%, and 6 roughly flat out of <strong>40</strong> non-stable coins with a valid 1M % (top-50 table). Related: <a href=\"https://www.theblock.co/news/markets/2026-12-04-strategy-mstr-stock-lowest-since-2024-bitcoin-unrealized-losses-450739\" target=\"_blank\" rel=\"noopener noreferrer\">Strategy\u2019s MSTR stock continues fall as unrealized bitcoin losses near $23 billion</a> (The Block).</li><li><strong>Market-structure signals still separate Bitcoin-led from alt-led tapes:</strong> Bitcoin-led tapes usually concentrate gains in majors, while alt-led breadth shows up as wider category participation across the top-50. Related: <a href=\"https://www.coindesk.com/markets/2026/12/04/custody-firm-anchorage-says-it-was-never-trump-media-s-bitcoin-custodian-despite-sec-filings\" target=\"_blank\" rel=\"noopener noreferrer\">Custody firm Anchorage says it was never Trump Media&#x27;s bitcoin custodian, despite SEC filings</a> (CoinDesk).</li><li><strong>Regulatory framing still decides product access:</strong> Enforcement and legislation shocks tend to pull risk into majors first, while higher-beta categories retrace until policy clarity returns. Related: <a href=\"https://cointelegraph.com/news/upbit-parent-cofounder-tenders-resignation-regulatory-hurdles?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound\" target=\"_blank\" rel=\"noopener noreferrer\">Upbit parent co-founder tenders resignation over regulatory hurdles</a> (CoinTelegraph).</li></ul><p class=\"takeaways__note\">Context only\u2014not investment advice. Observations rank the top-50 table and KPI math on this page against recent crypto and ETF headlines. Bullets combine on-page data with recent industry headlines.</p><p class=\"review-note ko-disclaimer\">Key observations are AI generated and should be reviewed for accuracy.</p></div>"
+  "key_observations_html": "<div class=\"takeaways\"><ul class=\"crypto-story-callout__list\"><li><strong>Crypto total market cap fell 35.7% over 30D:</strong> Total crypto market cap at $1.72T (35.7% lower over 30D). Related: <a href=\"https://www.coindesk.com/policy/2026/12/04/kraken-parent-payward-clears-key-hurdle-to-become-u-s-crypto-trust-bank\" target=\"_blank\" rel=\"noopener noreferrer\">Kraken parent Payward clears key hurdle to become U.S. crypto trust bank</a> (CoinDesk).</li><li><strong>Losses broadened among top-50 alts:</strong> 3 names up more than ~0.5%, 32 down more than ~0.5%, and 5 roughly flat out of <strong>40</strong> non-stable coins with a valid 1M % (top-50 table). Related: <a href=\"https://www.theblock.co/news/markets/2026-12-04-strategy-mstr-stock-lowest-since-2024-bitcoin-unrealized-losses-450739\" target=\"_blank\" rel=\"noopener noreferrer\">Strategy\u2019s MSTR stock continues fall as unrealized bitcoin losses near $23 billion</a> (The Block).</li><li><strong>Market-structure signals still separate Bitcoin-led from alt-led tapes:</strong> Bitcoin-led tapes usually concentrate gains in majors, while alt-led breadth shows up as wider category participation across the top-50. Related: <a href=\"https://www.coindesk.com/markets/2026/12/04/custody-firm-anchorage-says-it-was-never-trump-media-s-bitcoin-custodian-despite-sec-filings\" target=\"_blank\" rel=\"noopener noreferrer\">Custody firm Anchorage says it was never Trump Media&#x27;s bitcoin custodian, despite SEC filings</a> (CoinDesk).</li><li><strong>Regulatory framing still decides product access:</strong> Enforcement and legislation shocks tend to pull risk into majors first, while higher-beta categories retrace until policy clarity returns. Related: <a href=\"https://cointelegraph.com/news/upbit-parent-cofounder-tenders-resignation-regulatory-hurdles?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound\" target=\"_blank\" rel=\"noopener noreferrer\">Upbit parent co-founder tenders resignation over regulatory hurdles</a> (CoinTelegraph).</li></ul><p class=\"takeaways__note\">Context only\u2014not investment advice. Observations rank the top-50 table and KPI math on this page against recent crypto and ETF headlines. Bullets combine on-page data with recent industry headlines.</p><p class=\"review-note ko-disclaimer\">Key observations are AI generated and should be reviewed for accuracy.</p></div>"
 }

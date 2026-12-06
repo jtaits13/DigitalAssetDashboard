@@ -6,23 +6,23 @@
   "kpis": [
     {
       "label": "Distributed Asset Value",
-      "value_display": "$41.39B",
-      "delta_30d_pct": -0.023001826455349098
+      "value_display": "$41.30B",
+      "delta_30d_pct": -0.02524673976649371
     },
     {
       "label": "Represented Asset Value",
-      "value_display": "$467.18B",
-      "delta_30d_pct": 0.1981861762054931
+      "value_display": "$467.07B",
+      "delta_30d_pct": 0.1979148572256318
     },
     {
       "label": "Stablecoin Value",
-      "value_display": "$270.30B",
-      "delta_30d_pct": -0.04122366422856668
+      "value_display": "$269.52B",
+      "delta_30d_pct": -0.04399853367701044
     },
     {
       "label": "Total RWA Holders",
-      "value_display": "6,024,899",
-      "delta_30d_pct": 0.06253844601896764
+      "value_display": "6,025,087",
+      "delta_30d_pct": 0.0625716013013801
     },
     {
       "label": "Total Networks",
@@ -32,7 +32,7 @@
   ],
   "chart_max_bars": 12,
   "back_href": "rwa-explore-market-participant.html",
-  "footer_note": "2026-12-06 00:44:57 UTC \u00b7 Source: RWA.xyz",
+  "footer_note": "2026-12-06 08:24:13 UTC \u00b7 Source: RWA.xyz",
   "bottom_cta": {
     "href": "https://app.rwa.xyz/networks",
     "label": "See RWA Networks on RWA.xyz"
@@ -66,104 +66,104 @@
         "Network": "Ethereum",
         "Link": "https://app.rwa.xyz/networks/ethereum",
         "RWA Count": 3383,
-        "RWA value (distributed)": 14387964604.89336,
-        "RWA value (represented)": 111251421.77916348,
-        "% distributed": 99.23270733000663,
-        "RWA total (excl. stablecoins)": 14499216026.672522,
-        "7D \u0394 value": -7.295583645642403,
-        "Market Share": 34.706891911511285,
-        "30D \u0394 share": -1.8712751779187187
+        "RWA value (distributed)": 14454389357.96387,
+        "RWA value (represented)": 111251763.48096266,
+        "% distributed": 99.23620414265771,
+        "RWA total (excl. stablecoins)": 14565641121.444809,
+        "7D \u0394 value": -6.282111566169838,
+        "Market Share": 34.907370739621705,
+        "30D \u0394 share": -1.4518129472024965
       },
       {
         "#": 2,
         "Network": "BNB Chain",
         "Link": "https://app.rwa.xyz/networks/bnb-chain",
         "RWA Count": 3095,
-        "RWA value (distributed)": 6399453221.040949,
+        "RWA value (distributed)": 6352864080.792724,
         "RWA value (represented)": 0.0,
-        "% distributed": 99.99999999999996,
-        "RWA total (excl. stablecoins)": 6399453221.040952,
-        "7D \u0394 value": 0.8617361553684623,
-        "Market Share": 15.436869448504394,
-        "30D \u0394 share": 0.48348730923929717
+        "% distributed": 99.99999999999993,
+        "RWA total (excl. stablecoins)": 6352864080.792728,
+        "7D \u0394 value": 0.4044654238523282,
+        "Market Share": 15.3421757387817,
+        "30D \u0394 share": 0.42614033681271923
       },
       {
         "#": 3,
         "Network": "Solana",
         "Link": "https://app.rwa.xyz/networks/solana",
         "RWA Count": 3600,
-        "RWA value (distributed)": 5112248160.819947,
+        "RWA value (distributed)": 5088695097.339595,
         "RWA value (represented)": 125856305.05000009,
-        "% distributed": 97.5972929545404,
-        "RWA total (excl. stablecoins)": 5238104465.869938,
-        "7D \u0394 value": -0.471058075479693,
-        "Market Share": 12.331851600611811,
-        "30D \u0394 share": 0.226273251028776
+        "% distributed": 97.58644041762949,
+        "RWA total (excl. stablecoins)": 5214551402.389605,
+        "7D \u0394 value": -1.1890377456842527,
+        "Market Share": 12.289205856064681,
+        "30D \u0394 share": 0.14866119120736238
       },
       {
         "#": 4,
         "Network": "Stellar",
         "Link": "https://app.rwa.xyz/networks/stellar",
         "RWA Count": 85,
-        "RWA value (distributed)": 4987521878.850981,
+        "RWA value (distributed)": 4987736811.131348,
         "RWA value (represented)": 77380887.2,
-        "% distributed": 98.47221376649779,
-        "RWA total (excl. stablecoins)": 5064902766.050981,
-        "7D \u0394 value": 11.040862427281573,
-        "Market Share": 12.030984750734424,
-        "30D \u0394 share": 1.4451529209342826
+        "% distributed": 98.47227859630013,
+        "RWA total (excl. stablecoins)": 5065117698.3313465,
+        "7D \u0394 value": 8.894090379844764,
+        "Market Share": 12.045391452105346,
+        "30D \u0394 share": 1.2475713559370742
       },
       {
         "#": 5,
         "Network": "XRP Ledger",
         "Link": "https://app.rwa.xyz/networks/xrp-ledger",
         "RWA Count": 464,
-        "RWA value (distributed)": 3215682136.0448256,
-        "RWA value (represented)": 3830875250.231819,
-        "% distributed": 45.63479667826805,
-        "RWA total (excl. stablecoins)": 7046557386.276643,
-        "7D \u0394 value": 14.759318986746777,
-        "Market Share": 7.756922913163692,
-        "30D \u0394 share": 1.1529063566585507
+        "RWA value (distributed)": 3215686112.6445546,
+        "RWA value (represented)": 3831993216.8199716,
+        "% distributed": 45.627588349552184,
+        "RWA total (excl. stablecoins)": 7047679329.464528,
+        "7D \u0394 value": 14.758460280310013,
+        "Market Share": 7.765886509379927,
+        "30D \u0394 share": 1.1600806277113214
       },
       {
         "#": 6,
         "Network": "Avalanche C-Chain",
         "Link": "https://app.rwa.xyz/networks/avalanche-c-chain",
         "RWA Count": 864,
-        "RWA value (distributed)": 1321425037.6328018,
+        "RWA value (distributed)": 1301700948.800042,
         "RWA value (represented)": 11008776840.75724,
-        "% distributed": 10.716978121410458,
-        "RWA total (excl. stablecoins)": 12330201878.39004,
-        "7D \u0394 value": -12.173905947774365,
-        "Market Share": 3.187563856995345,
-        "30D \u0394 share": -0.3584625506857141
+        "% distributed": 10.573927113570257,
+        "RWA total (excl. stablecoins)": 12310477789.557281,
+        "7D \u0394 value": -12.388846106861866,
+        "Market Share": 3.1436096321042504,
+        "30D \u0394 share": -0.3589754290473819
       },
       {
         "#": 7,
         "Network": "Liquid Network",
         "Link": "https://app.rwa.xyz/networks/liquid-network",
         "RWA Count": 9,
-        "RWA value (distributed)": 1085613373.032685,
+        "RWA value (distributed)": 1077792682.5475879,
         "RWA value (represented)": 0.0,
         "% distributed": 99.99999999999997,
-        "RWA total (excl. stablecoins)": 1085613373.0326853,
-        "7D \u0394 value": -23.72559916027561,
-        "Market Share": 2.618734965661659,
-        "30D \u0394 share": -0.7357000466083934
+        "RWA total (excl. stablecoins)": 1077792682.547588,
+        "7D \u0394 value": -24.505948722968885,
+        "Market Share": 2.602870852472998,
+        "30D \u0394 share": -0.7627048904140722
       },
       {
         "#": 8,
         "Network": "Arbitrum",
         "Link": "https://app.rwa.xyz/networks/arbitrum",
         "RWA Count": 5784,
-        "RWA value (distributed)": 998798460.9245228,
+        "RWA value (distributed)": 987272724.7922481,
         "RWA value (represented)": 0.0,
-        "% distributed": 100.00000000000003,
-        "RWA total (excl. stablecoins)": 998798460.9245226,
-        "7D \u0394 value": -7.252257885212529,
-        "Market Share": 2.4093185642743085,
-        "30D \u0394 share": -0.1287159365326449
+        "% distributed": 99.9999999999997,
+        "RWA total (excl. stablecoins)": 987272724.7922511,
+        "7D \u0394 value": -9.093657208537302,
+        "Market Share": 2.3842650264884098,
+        "30D \u0394 share": -0.1759699284079229
       },
       {
         "#": 9,
@@ -171,142 +171,142 @@
         "Link": "https://app.rwa.xyz/networks/zksync-era",
         "RWA Count": 50,
         "RWA value (distributed)": 937144446.7672001,
-        "RWA value (represented)": 1717243515.6613457,
-        "% distributed": 35.30548134002952,
-        "RWA total (excl. stablecoins)": 2654387962.4285455,
+        "RWA value (represented)": 1717247760.5013456,
+        "% distributed": 35.305424880355254,
+        "RWA total (excl. stablecoins)": 2654392207.2685456,
         "7D \u0394 value": -0.2336732460392416,
-        "Market Share": 2.260595707078703,
-        "30D \u0394 share": 0.046759141699983034
+        "Market Share": 2.2632051641708726,
+        "30D \u0394 share": 0.04878807918950838
       },
       {
         "#": 10,
         "Network": "Base",
         "Link": "https://app.rwa.xyz/networks/base",
         "RWA Count": 1539,
-        "RWA value (distributed)": 762767874.0041955,
+        "RWA value (distributed)": 762997651.2877587,
         "RWA value (represented)": 24310609.89841988,
-        "% distributed": 96.91128516461562,
-        "RWA total (excl. stablecoins)": 787078483.9026139,
-        "7D \u0394 value": 4.501968071437039,
-        "Market Share": 1.8399615848118833,
-        "30D \u0394 share": 0.11971412004145518
+        "% distributed": 96.9121866114052,
+        "RWA total (excl. stablecoins)": 787308261.1861784,
+        "7D \u0394 value": 4.7153193972902026,
+        "Market Share": 1.8426404068247852,
+        "30D \u0394 share": 0.12493038589261492
       },
       {
         "#": 11,
         "Network": "Polygon",
         "Link": "https://app.rwa.xyz/networks/polygon",
         "RWA Count": 409,
-        "RWA value (distributed)": 426300453.0212242,
-        "RWA value (represented)": 461926214.65255356,
-        "% distributed": 47.99455685536715,
-        "RWA total (excl. stablecoins)": 888226667.6737776,
-        "7D \u0394 value": -5.679697721362436,
-        "Market Share": 1.0283291731065238,
-        "30D \u0394 share": -0.036876848789073324
+        "RWA value (distributed)": 426297038.6156098,
+        "RWA value (represented)": 461913904.7794223,
+        "% distributed": 47.9950221043397,
+        "RWA total (excl. stablecoins)": 888210943.3950322,
+        "7D \u0394 value": -5.684074896803804,
+        "Market Share": 1.0295079510888543,
+        "30D \u0394 share": -0.03601830727255426
       },
       {
         "#": 12,
         "Network": "Monad",
         "Link": "https://app.rwa.xyz/networks/monad",
         "RWA Count": 1666,
-        "RWA value (distributed)": 355298950.5661827,
+        "RWA value (distributed)": 350602038.99803454,
         "RWA value (represented)": 0.0,
-        "% distributed": 99.9999999999998,
-        "RWA total (excl. stablecoins)": 355298950.5661834,
-        "7D \u0394 value": -15.570567702566409,
-        "Market Share": 0.8570581463190421,
-        "30D \u0394 share": -0.13473946583898827
+        "% distributed": 99.99999999999991,
+        "RWA total (excl. stablecoins)": 350602038.99803483,
+        "7D \u0394 value": -16.12336274623586,
+        "Market Share": 0.8467044199711319,
+        "30D \u0394 share": -0.13869044966367572
       },
       {
         "#": 13,
         "Network": "Robinhood",
         "Link": "https://app.rwa.xyz/networks/robinhood",
         "RWA Count": 394,
-        "RWA value (distributed)": 342713927.38911146,
+        "RWA value (distributed)": 342237069.4883929,
         "RWA value (represented)": 0.0,
-        "% distributed": 99.99999999999987,
-        "RWA total (excl. stablecoins)": 342713927.3891119,
-        "7D \u0394 value": 6.6873896081281305,
-        "Market Share": 0.8267003402564721,
-        "30D \u0394 share": 0.06962052494916565
+        "% distributed": 100.0,
+        "RWA total (excl. stablecoins)": 342237069.4883929,
+        "7D \u0394 value": 5.031031531204536,
+        "Market Share": 0.8265030067763357,
+        "30D \u0394 share": 0.058352559813065925
       },
       {
         "#": 14,
         "Network": "SEI",
         "Link": "https://app.rwa.xyz/networks/sei",
         "RWA Count": 21,
-        "RWA value (distributed)": 292245334.110581,
+        "RWA value (distributed)": 292272331.2486192,
         "RWA value (represented)": 0.0,
         "% distributed": 100.0,
-        "RWA total (excl. stablecoins)": 292245334.110581,
-        "7D \u0394 value": 0.2674637791420157,
-        "Market Share": 0.7049591447542077,
-        "30D \u0394 share": 0.018032188816077387
+        "RWA total (excl. stablecoins)": 292272331.2486192,
+        "7D \u0394 value": 0.26785626912126187,
+        "Market Share": 0.7058380932714995,
+        "30D \u0394 share": 0.01867022511816375
       },
       {
         "#": 15,
         "Network": "Mantle",
         "Link": "https://app.rwa.xyz/networks/mantle",
         "RWA Count": 1522,
-        "RWA value (distributed)": 190326994.7763343,
+        "RWA value (distributed)": 190328370.76595947,
         "RWA value (represented)": 0.0,
-        "% distributed": 99.99999999999993,
-        "RWA total (excl. stablecoins)": 190326994.77633443,
-        "7D \u0394 value": -16.260540297837757,
-        "Market Share": 0.4591100004025876,
-        "30D \u0394 share": -0.07655495979168053
+        "% distributed": 99.99999999999926,
+        "RWA total (excl. stablecoins)": 190328370.76596087,
+        "7D \u0394 value": -16.144913276810946,
+        "Market Share": 0.45964328454560316,
+        "30D \u0394 share": -0.07542719056633351
       },
       {
         "#": 16,
         "Network": "Plume",
         "Link": "https://app.rwa.xyz/networks/plume",
         "RWA Count": 986,
-        "RWA value (distributed)": 154631479.58955434,
+        "RWA value (distributed)": 154366569.67163977,
         "RWA value (represented)": 25255958.35999999,
-        "% distributed": 85.96013226499866,
-        "RWA total (excl. stablecoins)": 179887437.94955438,
-        "7D \u0394 value": 1.9890386491984027,
-        "Market Share": 0.373004674087569,
-        "30D \u0394 share": 0.01567637176165073
+        "% distributed": 85.93942606377786,
+        "RWA total (excl. stablecoins)": 179622528.03163984,
+        "7D \u0394 value": 1.7347989941101685,
+        "Market Share": 0.37279548404877294,
+        "30D \u0394 share": 0.01509412354881918
       },
       {
         "#": 17,
         "Network": "Pharos",
         "Link": "https://app.rwa.xyz/networks/pharos",
         "RWA Count": 6,
-        "RWA value (distributed)": 98022141.01779391,
+        "RWA value (distributed)": 98032430.52837595,
         "RWA value (represented)": 0.0,
-        "% distributed": 100.0,
-        "RWA total (excl. stablecoins)": 98022141.01779391,
-        "7D \u0394 value": -2.479907487682424,
-        "Market Share": 0.2364506687820494,
-        "30D \u0394 share": -0.0004427973062684238
+        "% distributed": 100.00000000000003,
+        "RWA total (excl. stablecoins)": 98032430.52837594,
+        "7D \u0394 value": -2.574677955101431,
+        "Market Share": 0.23674845835495598,
+        "30D \u0394 share": -0.0004625229666004819
       },
       {
         "#": 18,
         "Network": "Aptos",
         "Link": "https://app.rwa.xyz/networks/aptos",
         "RWA Count": 14,
-        "RWA value (distributed)": 92940188.74188273,
-        "RWA value (represented)": 583724375.522257,
-        "% distributed": 13.735045937118558,
-        "RWA total (excl. stablecoins)": 676664564.2641398,
-        "7D \u0394 value": -52.065947349717646,
-        "Market Share": 0.22419189742814144,
-        "30D \u0394 share": -0.23277254124416594
+        "RWA value (distributed)": 92941772.2045567,
+        "RWA value (represented)": 583548231.0218685,
+        "% distributed": 13.738824189756512,
+        "RWA total (excl. stablecoins)": 676490003.226425,
+        "7D \u0394 value": -52.069391846589674,
+        "Market Share": 0.22445451130416674,
+        "30D \u0394 share": -0.2326703902253212
       },
       {
         "#": 19,
         "Network": "Hedera",
         "Link": "https://app.rwa.xyz/networks/hedera",
         "RWA Count": 82,
-        "RWA value (distributed)": 82026715.84123662,
+        "RWA value (distributed)": 82026716.26086539,
         "RWA value (represented)": 69180817.23999998,
-        "% distributed": 54.24777070939155,
-        "RWA total (excl. stablecoins)": 151207533.08123663,
-        "7D \u0394 value": -9.128343693850526,
-        "Market Share": 0.19786623325371672,
-        "30D \u0394 share": -0.014874123169033096
+        "% distributed": 54.24777083636242,
+        "RWA total (excl. stablecoins)": 151207533.5008654,
+        "7D \u0394 value": -9.0303246647907,
+        "Market Share": 0.1980946357650304,
+        "30D \u0394 share": -0.014472221249823463
       },
       {
         "#": 20,
@@ -314,25 +314,25 @@
         "Link": "https://app.rwa.xyz/networks/provenance",
         "RWA Count": 2,
         "RWA value (distributed)": 58972178.22,
-        "RWA value (represented)": 27675651935.318,
-        "% distributed": 0.2126301693456668,
-        "RWA total (excl. stablecoins)": 27734624113.538002,
-        "7D \u0394 value": 18.593527685883267,
-        "Market Share": 0.14225368712485026,
-        "30D \u0394 share": 0.025058659894403555
+        "RWA value (represented)": 27731458290.938,
+        "% distributed": 0.21220318370184188,
+        "RWA total (excl. stablecoins)": 27790430469.158,
+        "7D \u0394 value": 9.069515011439371,
+        "Market Share": 0.14241789379462003,
+        "30D \u0394 share": 0.01495591475456459
       },
       {
         "#": 21,
         "Network": "Ink",
         "Link": "https://app.rwa.xyz/networks/ink",
         "RWA Count": 1529,
-        "RWA value (distributed)": 33507756.213025704,
+        "RWA value (distributed)": 33451748.09011385,
         "RWA value (represented)": 0.0,
-        "% distributed": 100.00000000000009,
-        "RWA total (excl. stablecoins)": 33507756.213025674,
-        "7D \u0394 value": -8.5404025471103,
-        "Market Share": 0.08082797706405487,
-        "30D \u0394 share": -0.0055173947974297855
+        "% distributed": 100.00000000000003,
+        "RWA total (excl. stablecoins)": 33451748.09011384,
+        "7D \u0394 value": -8.8888063611258,
+        "Market Share": 0.08078601894217462,
+        "30D \u0394 share": -0.005767344927098841
       },
       {
         "#": 22,
@@ -343,48 +343,48 @@
         "RWA value (represented)": 0.0,
         "% distributed": 100.0,
         "RWA total (excl. stablecoins)": 30009900.0,
-        "7D \u0394 value": -14.795918367346939,
-        "Market Share": 0.07239038906316396,
-        "30D \u0394 share": -0.010618987318158739
+        "7D \u0394 value": -17.936117936117938,
+        "Market Share": 0.07247395093738777,
+        "30D \u0394 share": -0.013734404558275444
       },
       {
         "#": 23,
         "Network": "Optimism",
         "Link": "https://app.rwa.xyz/networks/optimism",
         "RWA Count": 1542,
-        "RWA value (distributed)": 28604847.352367762,
+        "RWA value (distributed)": 28604827.882165108,
         "RWA value (represented)": 0.0,
-        "% distributed": 99.99999999999976,
-        "RWA total (excl. stablecoins)": 28604847.352367833,
-        "7D \u0394 value": 4.615629484175782,
-        "Market Share": 0.06900109726891185,
-        "30D \u0394 share": 0.0045595343935190494
+        "% distributed": 99.9999999999998,
+        "RWA total (excl. stablecoins)": 28604827.882165164,
+        "7D \u0394 value": 1.8726402029359248,
+        "Market Share": 0.06908069978588585,
+        "30D \u0394 share": 0.002886696516718316
       },
       {
         "#": 24,
         "Network": "Tempo",
         "Link": "https://app.rwa.xyz/networks/tempo",
         "RWA Count": 10,
-        "RWA value (distributed)": 18733388.389545072,
+        "RWA value (distributed)": 18733711.67016675,
         "RWA value (represented)": 0.0,
         "% distributed": 100.0,
-        "RWA total (excl. stablecoins)": 18733388.389545072,
-        "7D \u0394 value": -12.635688013822657,
-        "Market Share": 0.045188996764085394,
-        "30D \u0394 share": -0.005347516977187276
+        "RWA total (excl. stablecoins)": 18733711.67016675,
+        "7D \u0394 value": -8.637308281393178,
+        "Market Share": 0.045241940175036695,
+        "30D \u0394 share": -0.003096409100156113
       },
       {
         "#": 25,
         "Network": "Sui",
         "Link": "https://app.rwa.xyz/networks/sui",
         "RWA Count": 2,
-        "RWA value (distributed)": 18603124.78445354,
+        "RWA value (distributed)": 18604418.16068538,
         "RWA value (represented)": 0.0,
         "% distributed": 100.0,
-        "RWA total (excl. stablecoins)": 18603124.78445354,
-        "7D \u0394 value": -8.143054293146395,
-        "Market Share": 0.044874772689585105,
-        "30D \u0394 share": -0.0028558281232985176
+        "RWA total (excl. stablecoins)": 18604418.16068538,
+        "7D \u0394 value": -8.166720580791935,
+        "Market Share": 0.044929696166803555,
+        "30D \u0394 share": -0.002829044747410377
       },
       {
         "#": 26,
@@ -395,22 +395,22 @@
         "RWA value (represented)": 0.0,
         "% distributed": 100.0,
         "RWA total (excl. stablecoins)": 13161860.680369982,
-        "7D \u0394 value": 0.2375295848597188,
-        "Market Share": 0.03174926325802961,
-        "30D \u0394 share": 0.000802877313934848
+        "7D \u0394 value": 0.23047019440812763,
+        "Market Share": 0.03178591215545094,
+        "30D \u0394 share": 0.000829231172470873
       },
       {
         "#": 27,
         "Network": "HyperEVM",
         "Link": "https://app.rwa.xyz/networks/hyperevm",
         "RWA Count": 2399,
-        "RWA value (distributed)": 9655035.421754265,
+        "RWA value (distributed)": 9652549.891252054,
         "RWA value (represented)": 0.0,
-        "% distributed": 100.0,
-        "RWA total (excl. stablecoins)": 9655035.421754265,
-        "7D \u0394 value": 36.66716624548541,
-        "Market Share": 0.023290039973456113,
-        "30D \u0394 share": 0.006640099521538857
+        "% distributed": 100.00000000000003,
+        "RWA total (excl. stablecoins)": 9652549.891252052,
+        "7D \u0394 value": 28.460354234339846,
+        "Market Share": 0.023310921637169368,
+        "30D \u0394 share": 0.005597200242593795
       },
       {
         "#": 28,
@@ -422,21 +422,21 @@
         "% distributed": 0.0002789083071273813,
         "RWA total (excl. stablecoins)": 419479438260.57,
         "7D \u0394 value": 0.0,
-        "Market Share": 0.0028222045644772827,
-        "30D \u0394 share": 6.48340314113503e-05
+        "Market Share": 0.002825462299459822,
+        "30D \u0394 share": 6.736871950270028e-05
       },
       {
         "#": 29,
         "Network": "Noble",
         "Link": "https://app.rwa.xyz/networks/noble",
         "RWA Count": 1,
-        "RWA value (distributed)": 72256.93,
+        "RWA value (distributed)": 72264.41,
         "RWA value (represented)": 0.0,
         "% distributed": 100.0,
-        "RWA total (excl. stablecoins)": 72256.93,
-        "7D \u0394 value": 0.2939963178630248,
-        "Market Share": 0.0001742993903748364,
-        "30D \u0394 share": 4.5033447398904115e-06
+        "RWA total (excl. stablecoins)": 72264.41,
+        "7D \u0394 value": 0.2942581085790549,
+        "Market Share": 0.00017451865234003694,
+        "30D \u0394 share": 4.660943780393606e-06
       },
       {
         "#": 30,
@@ -447,9 +447,9 @@
         "RWA value (represented)": 0.0,
         "% distributed": 100.0,
         "RWA total (excl. stablecoins)": 25492.31160368916,
-        "7D \u0394 value": 0.05444076143797038,
-        "Market Share": 6.149298581836218e-05,
-        "30D \u0394 share": 1.4453584197511253e-06
+        "7D \u0394 value": 0.042322496327407144,
+        "Market Share": 6.15639685719169e-05,
+        "30D \u0394 share": 1.4933197247064362e-06
       },
       {
         "#": 31,
@@ -460,9 +460,9 @@
         "RWA value (represented)": 0.0,
         "% distributed": 100.0,
         "RWA total (excl. stablecoins)": 82.13,
-        "7D \u0394 value": 19.482673339346498,
-        "Market Share": 1.9811537705082842e-07,
-        "30D \u0394 share": 3.6113556735241214e-08
+        "7D \u0394 value": 14.636257048740983,
+        "Market Share": 1.9834406614109533e-07,
+        "30D \u0394 share": 2.9449104127384363e-08
       },
       {
         "#": 32,
@@ -473,9 +473,9 @@
         "RWA value (represented)": 0.0,
         "% distributed": 100.0,
         "RWA total (excl. stablecoins)": 1.1241976417748282e-06,
-        "7D \u0394 value": 0.23060677142128197,
-        "Market Share": 2.711808592230272e-15,
-        "30D \u0394 share": 6.839381675323717e-17
+        "7D \u0394 value": 0.2075891735740311,
+        "Market Share": 2.714938894628637e-15,
+        "30D \u0394 share": 7.022360477805317e-17
       },
       {
         "#": 33,
