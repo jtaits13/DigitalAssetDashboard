@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T00:45:04.749317+00:00",
+  "generated_at": "2026-12-07T09:00:39.929988+00:00",
   "rows": [
     {
       "symbol": "IBIT",
@@ -106,19 +106,6 @@
       "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=ETH%20S-1"
     },
     {
-      "symbol": "BITO",
-      "name": "ProShares Bitcoin ETF",
-      "price": "12.92",
-      "pct_52w": -49.32,
-      "assets_usd": 1210000000.0,
-      "flow_1y_usd": null,
-      "flow_1y_window": "",
-      "issuer": "ProShares",
-      "custodian": "",
-      "inception": "Oct 18, 2021",
-      "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=BITO%20S-1"
-    },
-    {
       "symbol": "ETHE",
       "name": "Grayscale Ethereum Staking ETF",
       "price": "12.26",
@@ -130,6 +117,19 @@
       "custodian": "Coinbase, BNY (Cash, TA)",
       "inception": "Dec 14, 2017",
       "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=ETHE%20S-1"
+    },
+    {
+      "symbol": "BITO",
+      "name": "ProShares Bitcoin ETF",
+      "price": "12.92",
+      "pct_52w": -49.32,
+      "assets_usd": 937150000.0,
+      "flow_1y_usd": null,
+      "flow_1y_window": "",
+      "issuer": "ProShares",
+      "custodian": "",
+      "inception": "Oct 18, 2021",
+      "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=BITO%20S-1"
     },
     {
       "symbol": "FETH",
@@ -574,6 +574,19 @@
       "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=ETHT%20S-1"
     },
     {
+      "symbol": "BITI",
+      "name": "ProShares Short Bitcoin ETF",
+      "price": "56.68",
+      "pct_52w": 65.21,
+      "assets_usd": 122200000.0,
+      "flow_1y_usd": null,
+      "flow_1y_window": "",
+      "issuer": "ProShares",
+      "custodian": "",
+      "inception": "Jun 21, 2022",
+      "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=BITI%20S-1"
+    },
+    {
       "symbol": "LEGR",
       "name": "First Trust Indxx Innovative Transaction & Process ETF",
       "price": "64.15",
@@ -702,19 +715,6 @@
       "custodian": "",
       "inception": "Jan 18, 2024",
       "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=YBTC%20S-1"
-    },
-    {
-      "symbol": "BITI",
-      "name": "ProShares Short Bitcoin ETF",
-      "price": "56.68",
-      "pct_52w": 65.21,
-      "assets_usd": 81750000.0,
-      "flow_1y_usd": null,
-      "flow_1y_window": "",
-      "issuer": "ProShares",
-      "custodian": "",
-      "inception": "Jun 21, 2022",
-      "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=BITI%20S-1"
     },
     {
       "symbol": "RSSX",
@@ -1783,19 +1783,6 @@
       "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=GAVA%20S-1"
     },
     {
-      "symbol": "SATO",
-      "name": "Invesco Alerian Galaxy Crypto Economy ETF",
-      "price": "10.00",
-      "pct_52w": -51.76,
-      "assets_usd": 5190000.0,
-      "flow_1y_usd": null,
-      "flow_1y_window": "",
-      "issuer": "Invesco",
-      "custodian": "",
-      "inception": "Oct 7, 2021",
-      "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=SATO%20S-1"
-    },
-    {
       "symbol": "CBOY",
       "name": "Calamos Bitcoin Structured Alt Protection ETF - July",
       "price": "24.23",
@@ -1807,6 +1794,19 @@
       "custodian": "",
       "inception": "Jul 8, 2025",
       "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=CBOY%20S-1"
+    },
+    {
+      "symbol": "SATO",
+      "name": "Invesco Alerian Galaxy Crypto Economy ETF",
+      "price": "10.00",
+      "pct_52w": -51.76,
+      "assets_usd": 4860000.0,
+      "flow_1y_usd": null,
+      "flow_1y_window": "",
+      "issuer": "Invesco",
+      "custodian": "",
+      "inception": "Oct 7, 2021",
+      "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=SATO%20S-1"
     },
     {
       "symbol": "CBOA",
@@ -2056,19 +2056,6 @@
       "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=CBOL%20S-1"
     },
     {
-      "symbol": "TXXS",
-      "name": "21Shares 2x Long Sui ETF",
-      "price": "11.14",
-      "pct_52w": null,
-      "assets_usd": 2280000.0,
-      "flow_1y_usd": null,
-      "flow_1y_window": "",
-      "issuer": "",
-      "custodian": "",
-      "inception": "Dec 4, 2025",
-      "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=TXXS%20S-1"
-    },
-    {
       "symbol": "SUIL",
       "name": "Volatility Shares 2x Sui ETF",
       "price": "3.145",
@@ -2119,6 +2106,19 @@
       "custodian": "",
       "inception": "Apr 2, 2025",
       "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=BPI%20S-1"
+    },
+    {
+      "symbol": "TXXS",
+      "name": "21Shares 2x Long Sui ETF",
+      "price": "11.14",
+      "pct_52w": null,
+      "assets_usd": 1930000.0,
+      "flow_1y_usd": null,
+      "flow_1y_window": "",
+      "issuer": "",
+      "custodian": "",
+      "inception": "Dec 4, 2025",
+      "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=TXXS%20S-1"
     },
     {
       "symbol": "ETTY",
@@ -2320,7 +2320,7 @@
       "name": "Global X Ethereum Covered Call ETF",
       "price": "14.69",
       "pct_52w": null,
-      "assets_usd": 1100000.0,
+      "assets_usd": 1070000.0,
       "flow_1y_usd": null,
       "flow_1y_window": "",
       "issuer": "Global X",
@@ -2346,7 +2346,7 @@
       "name": "Volatility Shares 2x Stellar ETF",
       "price": "5.10",
       "pct_52w": null,
-      "assets_usd": 990880.0,
+      "assets_usd": 1020000.0,
       "flow_1y_usd": null,
       "flow_1y_window": "",
       "issuer": "",
