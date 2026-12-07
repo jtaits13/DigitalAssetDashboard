@@ -944,7 +944,7 @@ def _fetch_article_blurb(url: str, *, timeout: float = 6.0) -> str:
 def _tmmf_no_launch_takeaway(context: WeekContext | None = None) -> WeeklyTakeaway:
     # Renderer appends the terminal period; keep leads unpunctuated like WoW/flat.
     del context
-    lead = "No TMMF fund launches this week"
+    lead = "No TMMF launches this week"
     body = "No new fund launch was in this week's coverage."
     return WeeklyTakeaway(
         lead=lead,

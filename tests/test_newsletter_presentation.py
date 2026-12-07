@@ -163,7 +163,9 @@ def test_directional_sentence_then_uses_the_prior_reading() -> None:
 
 
 def test_no_launch_line_stays_on_the_launch_headline() -> None:
-    body = _tmmf_no_launch_takeaway(_week_context()).body
+    takeaway = _tmmf_no_launch_takeaway(_week_context())
+    assert takeaway.lead == "No TMMF launches this week"
+    body = takeaway.body
     assert "No new fund launch" in body
     assert "12 Oct" not in body
     assert "$13.60B" not in body
