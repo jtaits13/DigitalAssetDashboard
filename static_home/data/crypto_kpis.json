@@ -1,53 +1,53 @@
 {
-  "generated_at": "2026-12-08T19:08:27.004670+00:00",
+  "generated_at": "2026-12-08T23:52:28.308024+00:00",
   "source": "CoinPaprika + CoinGecko",
   "error": "",
   "primary": {
     "label": "Total market cap",
-    "value_display": "$1.81T",
+    "value_display": "$1.80T",
     "delta": {
-      "pct": -32.696,
+      "pct": -31.1476,
       "window": "1M"
     }
   },
   "btc": {
     "label": "BTC price",
-    "value_display": "$47,533",
+    "value_display": "$47,279",
     "delta": {
-      "pct": -37.1404,
+      "pct": -35.7659,
       "window": "1M"
     }
   },
   "eth": {
     "label": "ETH price",
-    "value_display": "$1,440",
+    "value_display": "$1,430",
     "delta": {
-      "pct": -35.4801,
+      "pct": -32.423,
       "window": "1M"
     }
   },
   "btc_dominance": {
     "label": "BTC dominance",
-    "value_display": "52.9%",
+    "value_display": "52.8%",
     "delta": {
-      "pct": -7.6748,
+      "pct": -6.5205,
       "window": "1M"
     }
   },
   "stablecoin_share": {
     "label": "Stablecoin share",
-    "value_display": "15.4%",
+    "value_display": "15.5%",
     "delta": {
-      "pct": 45.4676,
+      "pct": 42.1735,
       "window": "1M"
     }
   },
   "market_structure": {
-    "btc_dominance_pct": 52.87,
-    "stablecoin_share_top50_pct": 15.39,
-    "top50_market_cap_usd": 1725756672865.0,
-    "stablecoin_market_cap_usd": 265603057235.0,
-    "btc_market_cap_usd": 957105572145.0
+    "btc_dominance_pct": 52.8,
+    "stablecoin_share_top50_pct": 15.46,
+    "top50_market_cap_usd": 1718257815532.0,
+    "stablecoin_market_cap_usd": 265589994711.0,
+    "btc_market_cap_usd": 951697055138.0
   },
   "kpi_window_note": "All % changes in this row are approximately one-month (~30 calendar days). Total market cap from CoinPaprika; BTC dominance and stablecoin share from the top-50 list (CoinGecko, CoinCap fallback).",
   "story_callout": {
@@ -63,23 +63,9 @@
     "footnote": "Largest 1-month % moves in the top-50 table (stablecoins excluded). Context lines match recent headlines from dashboard news feeds, with Google News as fallback.",
     "movers": [
       {
-        "symbol": "UNI",
-        "name": "Uniswap",
-        "pct_30d": -44.0928,
-        "category": "defi",
-        "category_label": "DeFi",
-        "detail_url": "https://www.coingecko.com/en/coins/uniswap",
-        "direction": "down",
-        "context": {
-          "title": "Tempo forms post-quantum alliance with Stripe, Coinbase, Uniswap",
-          "source": "CoinTelegraph",
-          "link": "https://cointelegraph.com/news/tempo-forms-post-quantum-alliance-with-stripe-coinbase-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-        }
-      },
-      {
         "symbol": "XMR",
         "name": "Monero",
-        "pct_30d": -43.8091,
+        "pct_30d": -42.2893,
         "category": "l1",
         "category_label": "Layer 1",
         "detail_url": "https://www.coingecko.com/en/coins/monero",
@@ -91,21 +77,35 @@
         }
       },
       {
+        "symbol": "UNI",
+        "name": "Uniswap",
+        "pct_30d": -42.086,
+        "category": "defi",
+        "category_label": "DeFi",
+        "detail_url": "https://www.coingecko.com/en/coins/uniswap",
+        "direction": "down",
+        "context": {
+          "title": "Tempo forms post-quantum alliance with Stripe, Coinbase, Uniswap",
+          "source": "CoinTelegraph",
+          "link": "https://cointelegraph.com/news/tempo-forms-post-quantum-alliance-with-stripe-coinbase-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      },
+      {
         "symbol": "QNT",
         "name": "Quant",
-        "pct_30d": -39.2402,
+        "pct_30d": -37.7845,
         "category": "other",
         "category_label": "Other",
         "detail_url": "https://www.coingecko.com/en/coins/quant-network",
         "direction": "down",
         "context": {
-          "title": "Morning Minute: The Institutions Back Bitcoin\u2019s Quantum Defense Plan",
+          "title": "Bitcoin Developers Have a Plan B if AI or Quantum Computers Break Its Future Security",
           "source": "Decrypt",
-          "link": "https://decrypt.co/384812/morning-minute-the-institutions-back-bitcoins-quantum-defense-plan"
+          "link": "https://decrypt.co/384846/bitcoin-developers-plan-b-quantum-computers-break-future-security"
         }
       }
     ]
   },
   "source_note": "Total market cap and its 1M change come from CoinPaprika global market data and 30-day market-overview history. BTC dominance uses Bitcoin\u2019s market cap vs that CoinPaprika total; its 1M % approximates how that ratio moved using the same total-cap window and BTC\u2019s 30d change from this list. Stablecoin share is stablecoin market cap vs the sum of this top-50 list; its 1M % uses row-level 30d cap changes (approximate). Coin price changes use CoinGecko spot data with CoinCap fallback for rows that do not include a 30-day change.",
-  "key_observations_html": "<div class=\"takeaways\"><ul class=\"crypto-story-callout__list\"><li><strong>Crypto total market cap fell 32.7% over 30D:</strong> Total crypto market cap at $1.81T (32.7% lower over 30D). Related: <a href=\"https://cointelegraph.com/news/sec-proposes-new-rules-broker-dealers-crypto-tokenized-securities?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound\" target=\"_blank\" rel=\"noopener noreferrer\">SEC proposes broker-dealer overhaul to bring crypto, securities under one roof</a> (CoinTelegraph).</li><li><strong>Losses broadened among top-50 alts:</strong> 0 names up more than ~0.5%, 35 down more than ~0.5%, and 6 roughly flat out of <strong>41</strong> non-stable coins with a valid 1M % (top-50 table). Related: <a href=\"https://thedefiant.io/news/markets/us-spot-bitcoin-etf-paper-losses-top-30b-glassnode-says\" target=\"_blank\" rel=\"noopener noreferrer\">US Spot Bitcoin ETF Paper Losses Top $30B, Glassnode Says</a> (The Defiant).</li><li><strong>Regulatory framing still decides product access:</strong> Enforcement and legislation shocks tend to pull risk into majors first, while higher-beta categories retrace until policy clarity returns. Related: <a href=\"https://cointelegraph.com/news/should-bitcoin-honor-old-keys-if-quantum-computers-can-forge-signatures?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound\" target=\"_blank\" rel=\"noopener noreferrer\">Should Bitcoin honor old keys if quantum computers can forge signatures?</a> (CoinTelegraph).</li><li><strong>Listed ETF flows remain the cleanest demand gauge:</strong> Listed-product demand usually hits Bitcoin first, then filters into broader market beta if primary-market creations stay firm. Related: <a href=\"https://cointelegraph.com/markets/fidelitys-340m-haul-bitcoin-etfs-out-slump?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound\" target=\"_blank\" rel=\"noopener noreferrer\">Fidelity\u2019s $340M haul drags Bitcoin ETFs out of slump</a> (CoinTelegraph).</li></ul><p class=\"takeaways__note\">Context only\u2014not investment advice. Observations rank the top-50 table and KPI math on this page against recent crypto and ETF headlines. Bullets combine on-page data with recent industry headlines.</p><p class=\"review-note ko-disclaimer\">Key observations are AI generated and should be reviewed for accuracy.</p></div>"
+  "key_observations_html": "<div class=\"takeaways\"><ul class=\"crypto-story-callout__list\"><li><strong>Crypto total market cap fell 31.1% over 30D:</strong> Total crypto market cap at $1.80T (31.1% lower over 30D). Related: <a href=\"https://cointelegraph.com/news/sec-proposes-new-rules-broker-dealers-crypto-tokenized-securities?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound\" target=\"_blank\" rel=\"noopener noreferrer\">SEC proposes broker-dealer overhaul to bring crypto, securities under one roof</a> (CoinTelegraph).</li><li><strong>Losses broadened among top-50 alts:</strong> 0 names up more than ~0.5%, 35 down more than ~0.5%, and 6 roughly flat out of <strong>41</strong> non-stable coins with a valid 1M % (top-50 table). Related: <a href=\"https://thedefiant.io/news/markets/us-spot-bitcoin-etf-paper-losses-top-30b-glassnode-says\" target=\"_blank\" rel=\"noopener noreferrer\">US Spot Bitcoin ETF Paper Losses Top $30B, Glassnode Says</a> (The Defiant).</li><li><strong>Market-structure signals still separate Bitcoin-led from alt-led tapes:</strong> Bitcoin-led tapes usually concentrate gains in majors, while alt-led breadth shows up as wider category participation across the top-50. Related: <a href=\"https://cointelegraph.com/news/bitcoin-treasury-firms-split-strategy-market-downturn?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound\" target=\"_blank\" rel=\"noopener noreferrer\">Bitcoin treasury firms split on strategy amid market downturn</a> (CoinTelegraph).</li><li><strong>Regulatory framing still decides product access:</strong> Enforcement and legislation shocks tend to pull risk into majors first, while higher-beta categories retrace until policy clarity returns. Related: <a href=\"https://www.theblock.co/news/regulation/2026-12-08-department-of-labor-clears-regulatory-path-for-crypto-in-401ks-despite-volatility-concerns-451607\" target=\"_blank\" rel=\"noopener noreferrer\">Department of Labor clears regulatory path for crypto in 401(k)s despite volatility concerns</a> (The Block).</li></ul><p class=\"takeaways__note\">Context only\u2014not investment advice. Observations rank the top-50 table and KPI math on this page against recent crypto and ETF headlines. Bullets combine on-page data with recent industry headlines.</p><p class=\"review-note ko-disclaimer\">Key observations are AI generated and should be reviewed for accuracy.</p></div>"
 }
