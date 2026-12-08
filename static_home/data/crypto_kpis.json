@@ -1,53 +1,53 @@
 {
-  "generated_at": "2026-12-07T20:17:46.946300+00:00",
+  "generated_at": "2026-12-08T02:42:20.930343+00:00",
   "source": "CoinPaprika + CoinGecko",
   "error": "",
   "primary": {
     "label": "Total market cap",
-    "value_display": "$1.81T",
+    "value_display": "$1.80T",
     "delta": {
-      "pct": -31.7695,
+      "pct": -32.531,
       "window": "1M"
     }
   },
   "btc": {
     "label": "BTC price",
-    "value_display": "$47,592",
+    "value_display": "$47,286",
     "delta": {
-      "pct": -37.0289,
+      "pct": -38.1298,
       "window": "1M"
     }
   },
   "eth": {
     "label": "ETH price",
-    "value_display": "$1,456",
+    "value_display": "$1,440",
     "delta": {
-      "pct": -34.8667,
+      "pct": -36.019,
       "window": "1M"
     }
   },
   "btc_dominance": {
     "label": "BTC dominance",
-    "value_display": "52.9%",
+    "value_display": "52.8%",
     "delta": {
-      "pct": -7.5725,
+      "pct": -8.6544,
       "window": "1M"
     }
   },
   "stablecoin_share": {
     "label": "Stablecoin share",
-    "value_display": "15.4%",
+    "value_display": "15.5%",
     "delta": {
-      "pct": 45.4884,
+      "pct": 47.4039,
       "window": "1M"
     }
   },
   "market_structure": {
-    "btc_dominance_pct": 52.89,
-    "stablecoin_share_top50_pct": 15.37,
-    "top50_market_cap_usd": 1725555447520.0,
-    "stablecoin_market_cap_usd": 265187873850.0,
-    "btc_market_cap_usd": 957608850660.0
+    "btc_dominance_pct": 52.81,
+    "stablecoin_share_top50_pct": 15.47,
+    "top50_market_cap_usd": 1717105546704.0,
+    "stablecoin_market_cap_usd": 265556620828.0,
+    "btc_market_cap_usd": 951404503761.0
   },
   "kpi_window_note": "All % changes in this row are approximately one-month (~30 calendar days). Total market cap from CoinPaprika; BTC dominance and stablecoin share from the top-50 list (CoinGecko, CoinCap fallback).",
   "story_callout": {
@@ -65,7 +65,7 @@
       {
         "symbol": "BTW",
         "name": "Bitway",
-        "pct_30d": 68.5885,
+        "pct_30d": 80.6494,
         "category": "other",
         "category_label": "Other",
         "detail_url": "https://www.coingecko.com/en/coins/bitway",
@@ -79,7 +79,7 @@
       {
         "symbol": "XMR",
         "name": "Monero",
-        "pct_30d": -47.8939,
+        "pct_30d": -45.7355,
         "category": "l1",
         "category_label": "Layer 1",
         "detail_url": "https://www.coingecko.com/en/coins/monero",
@@ -93,7 +93,7 @@
       {
         "symbol": "UNI",
         "name": "Uniswap",
-        "pct_30d": -45.1587,
+        "pct_30d": -45.4091,
         "category": "defi",
         "category_label": "DeFi",
         "detail_url": "https://www.coingecko.com/en/coins/uniswap",
@@ -107,5 +107,5 @@
     ]
   },
   "source_note": "Total market cap and its 1M change come from CoinPaprika global market data and 30-day market-overview history. BTC dominance uses Bitcoin\u2019s market cap vs that CoinPaprika total; its 1M % approximates how that ratio moved using the same total-cap window and BTC\u2019s 30d change from this list. Stablecoin share is stablecoin market cap vs the sum of this top-50 list; its 1M % uses row-level 30d cap changes (approximate). Coin price changes use CoinGecko spot data with CoinCap fallback for rows that do not include a 30-day change.",
-  "key_observations_html": "<div class=\"takeaways\"><ul class=\"crypto-story-callout__list\"><li><strong>Crypto total market cap fell 31.8% over 30D:</strong> Total crypto market cap at $1.81T (31.8% lower over 30D). Related: <a href=\"https://cointelegraph.com/news/nyse-parent-ice-usdc-as-collateral-crypto-futures?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound\" target=\"_blank\" rel=\"noopener noreferrer\">NYSE parent ICE to allow USDC as collateral for crypto futures</a> (CoinTelegraph).</li><li><strong>Losses broadened among top-50 alts:</strong> 1 names up more than ~0.5%, 35 down more than ~0.5%, and 6 roughly flat out of <strong>42</strong> non-stable coins with a valid 1M % (top-50 table). Related: <a href=\"https://thedefiant.io/frontier/markets/sandisk-drops-nearly-12-as-nvidia-extends-friday-s-losses\" target=\"_blank\" rel=\"noopener noreferrer\">Sandisk Drops Nearly 12% as Nvidia Extends Friday\u2019s Losses</a> (The Defiant).</li><li><strong>Listed ETF flows remain the cleanest demand gauge:</strong> Listed-product demand usually hits Bitcoin first, then filters into broader market beta if primary-market creations stay firm. Related: <a href=\"https://cointelegraph.com/markets/bitcoin-etf-assets-56-billion-quantum-fears?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound\" target=\"_blank\" rel=\"noopener noreferrer\">Bitcoin ETF assets plunge 21% in a week amid quantum, AI scare</a> (CoinTelegraph).</li><li><strong>Regulatory framing still decides product access:</strong> Enforcement and legislation shocks tend to pull risk into majors first, while higher-beta categories retrace until policy clarity returns. Related: <a href=\"https://cointelegraph.com/news/blackrock-fidelity-back-plan-bitcoin-quantum-attack?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound\" target=\"_blank\" rel=\"noopener noreferrer\">BlackRock, Fidelity back plan to shield Bitcoin from quantum attacks</a> (CoinTelegraph).</li></ul><p class=\"takeaways__note\">Context only\u2014not investment advice. Observations rank the top-50 table and KPI math on this page against recent crypto and ETF headlines. Bullets combine on-page data with recent industry headlines.</p><p class=\"review-note ko-disclaimer\">Key observations are AI generated and should be reviewed for accuracy.</p></div>"
+  "key_observations_html": "<div class=\"takeaways\"><ul class=\"crypto-story-callout__list\"><li><strong>Crypto total market cap fell 32.5% over 30D:</strong> Total crypto market cap at $1.80T (32.5% lower over 30D). Related: <a href=\"https://cointelegraph.com/news/nyse-parent-ice-usdc-as-collateral-crypto-futures?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound\" target=\"_blank\" rel=\"noopener noreferrer\">NYSE parent ICE to allow USDC as collateral for crypto futures</a> (CoinTelegraph).</li><li><strong>Losses broadened among top-50 alts:</strong> 1 names up more than ~0.5%, 34 down more than ~0.5%, and 6 roughly flat out of <strong>41</strong> non-stable coins with a valid 1M % (top-50 table). Related: <a href=\"https://thedefiant.io/frontier/markets/sandisk-drops-nearly-12-as-nvidia-extends-friday-s-losses\" target=\"_blank\" rel=\"noopener noreferrer\">Sandisk Drops Nearly 12% as Nvidia Extends Friday\u2019s Losses</a> (The Defiant).</li><li><strong>Market-structure signals still separate Bitcoin-led from alt-led tapes:</strong> Bitcoin-led tapes usually concentrate gains in majors, while alt-led breadth shows up as wider category participation across the top-50. Related: <a href=\"https://cointelegraph.com/news/bitcoin-treasury-firms-split-strategy-market-downturn?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound\" target=\"_blank\" rel=\"noopener noreferrer\">Bitcoin treasury firms split on strategy amid market downturn</a> (CoinTelegraph).</li><li><strong>Regulatory framing still decides product access:</strong> Enforcement and legislation shocks tend to pull risk into majors first, while higher-beta categories retrace until policy clarity returns. Related: <a href=\"https://cointelegraph.com/news/bank-backs-maxine-waters-house-committee-chair?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound\" target=\"_blank\" rel=\"noopener noreferrer\">Bank lobby backs Maxine Waters\u2019 bid to reclaim House committee chair: Bloomberg</a> (CoinTelegraph).</li></ul><p class=\"takeaways__note\">Context only\u2014not investment advice. Observations rank the top-50 table and KPI math on this page against recent crypto and ETF headlines. Bullets combine on-page data with recent industry headlines.</p><p class=\"review-note ko-disclaimer\">Key observations are AI generated and should be reviewed for accuracy.</p></div>"
 }
