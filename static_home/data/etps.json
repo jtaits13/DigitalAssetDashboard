@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T23:51:20.448040+00:00",
+  "generated_at": "2026-12-09T03:59:04.275667+00:00",
   "rows": [
     {
       "symbol": "IBIT",
@@ -19,7 +19,7 @@
       "name": "Fidelity Wise Origin Bitcoin Fund",
       "price": "41.26",
       "pct_52w": -47.01,
-      "assets_usd": 8640000000.0,
+      "assets_usd": 7960000000.0,
       "flow_1y_usd": 7023300000.0,
       "flow_1y_window": "1Y",
       "issuer": "Fidelity",
@@ -32,7 +32,7 @@
       "name": "Grayscale Bitcoin Trust ETF",
       "price": "36.56",
       "pct_52w": -47.7,
-      "assets_usd": 6300000000.0,
+      "assets_usd": 5840000000.0,
       "flow_1y_usd": 390700000.0,
       "flow_1y_window": "1Y",
       "issuer": "Grayscale",
@@ -45,7 +45,7 @@
       "name": "iShares Ethereum Trust ETF",
       "price": "32.41",
       "pct_52w": -52.72,
-      "assets_usd": 3800000000.0,
+      "assets_usd": 3570000000.0,
       "flow_1y_usd": 4688600000.0,
       "flow_1y_window": "1Y",
       "issuer": "BlackRock",
@@ -80,30 +80,30 @@
       "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=BITB%20S-1"
     },
     {
-      "symbol": "ARKB",
-      "name": "ARK 21Shares Bitcoin ETF",
-      "price": "15.72",
-      "pct_52w": -47.04,
-      "assets_usd": 1380000000.0,
-      "flow_1y_usd": 2447700000.0,
-      "flow_1y_window": "1Y",
-      "issuer": "",
-      "custodian": "Coinbase, BNY (Cash, TA)",
-      "inception": "Jan 10, 2024",
-      "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=ARKB%20S-1"
-    },
-    {
       "symbol": "ETH",
       "name": "Grayscale Ethereum Staking Mini ETF",
       "price": "13.67",
       "pct_52w": -51.75,
-      "assets_usd": 1370000000.0,
+      "assets_usd": 1300000000.0,
       "flow_1y_usd": 1117900000.0,
       "flow_1y_window": "1Y",
       "issuer": "Grayscale",
       "custodian": "Coinbase, BNY (Cash, TA)",
       "inception": "Apr 23, 2024",
       "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=ETH%20S-1"
+    },
+    {
+      "symbol": "ARKB",
+      "name": "ARK 21Shares Bitcoin ETF",
+      "price": "15.72",
+      "pct_52w": -47.04,
+      "assets_usd": 1280000000.0,
+      "flow_1y_usd": 2447700000.0,
+      "flow_1y_window": "1Y",
+      "issuer": "",
+      "custodian": "Coinbase, BNY (Cash, TA)",
+      "inception": "Jan 10, 2024",
+      "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=ARKB%20S-1"
     },
     {
       "symbol": "ETHE",
@@ -119,11 +119,24 @@
       "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=ETHE%20S-1"
     },
     {
+      "symbol": "BTCI",
+      "name": "NEOS Bitcoin High Income ETF",
+      "price": "18.78",
+      "pct_52w": -46.28,
+      "assets_usd": 908240000.0,
+      "flow_1y_usd": null,
+      "flow_1y_window": "",
+      "issuer": "Neos",
+      "custodian": "",
+      "inception": "Oct 17, 2024",
+      "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=BTCI%20S-1"
+    },
+    {
       "symbol": "BITO",
       "name": "ProShares Bitcoin ETF",
       "price": "12.58",
       "pct_52w": -48.71,
-      "assets_usd": 937150000.0,
+      "assets_usd": 907130000.0,
       "flow_1y_usd": null,
       "flow_1y_window": "",
       "issuer": "ProShares",
@@ -136,26 +149,13 @@
       "name": "Fidelity Ethereum Fund ETF",
       "price": "14.29",
       "pct_52w": -52.62,
-      "assets_usd": 927740000.0,
+      "assets_usd": 880510000.0,
       "flow_1y_usd": 1806500000.0,
       "flow_1y_window": "1Y",
       "issuer": "Fidelity",
       "custodian": "Coinbase, State Street (Cash, TA)",
       "inception": "Jul 22, 2024",
       "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=FETH%20S-1"
-    },
-    {
-      "symbol": "BTCI",
-      "name": "NEOS Bitcoin High Income ETF",
-      "price": "18.78",
-      "pct_52w": -46.28,
-      "assets_usd": 908240000.0,
-      "flow_1y_usd": null,
-      "flow_1y_window": "",
-      "issuer": "Neos",
-      "custodian": "",
-      "inception": "Oct 17, 2024",
-      "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=BTCI%20S-1"
     },
     {
       "symbol": "BLOK",
@@ -197,19 +197,6 @@
       "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=ARKF%20S-1"
     },
     {
-      "symbol": "BSOL",
-      "name": "Bitwise Solana Staking ETF",
-      "price": "8.33",
-      "pct_52w": -52.26,
-      "assets_usd": 675760000.0,
-      "flow_1y_usd": null,
-      "flow_1y_window": "",
-      "issuer": "Bitwise",
-      "custodian": "",
-      "inception": "Oct 28, 2025",
-      "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=BSOL%20S-1"
-    },
-    {
       "symbol": "MSBT",
       "name": "Morgan Stanley Bitcoin Trust ETF",
       "price": "13.61",
@@ -223,6 +210,32 @@
       "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=MSBT%20S-1"
     },
     {
+      "symbol": "BSOL",
+      "name": "Bitwise Solana Staking ETF",
+      "price": "8.33",
+      "pct_52w": -52.26,
+      "assets_usd": 615300000.0,
+      "flow_1y_usd": null,
+      "flow_1y_window": "",
+      "issuer": "Bitwise",
+      "custodian": "",
+      "inception": "Oct 28, 2025",
+      "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=BSOL%20S-1"
+    },
+    {
+      "symbol": "ZCSH",
+      "name": "Zcash ETF",
+      "price": "20.09",
+      "pct_52w": null,
+      "assets_usd": 560150000.0,
+      "flow_1y_usd": null,
+      "flow_1y_window": "",
+      "issuer": "Grayscale",
+      "custodian": "",
+      "inception": "Aug 25, 2026",
+      "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=ZCSH%20S-1"
+    },
+    {
       "symbol": "ETHB",
       "name": "iShares Staked Ethereum Trust ETF",
       "price": "18.42",
@@ -234,19 +247,6 @@
       "custodian": "",
       "inception": "Feb 18, 2026",
       "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=ETHB%20S-1"
-    },
-    {
-      "symbol": "ZCSH",
-      "name": "Zcash ETF",
-      "price": "20.09",
-      "pct_52w": null,
-      "assets_usd": 518760000.0,
-      "flow_1y_usd": null,
-      "flow_1y_window": "",
-      "issuer": "Grayscale",
-      "custodian": "",
-      "inception": "Aug 25, 2026",
-      "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=ZCSH%20S-1"
     },
     {
       "symbol": "BITX",
@@ -279,26 +279,13 @@
       "name": "Bitwise 10 Crypto Index ETF",
       "price": "30.86",
       "pct_52w": -49.1,
-      "assets_usd": 448370000.0,
+      "assets_usd": 416960000.0,
       "flow_1y_usd": null,
       "flow_1y_window": "",
       "issuer": "Bitwise",
       "custodian": "",
       "inception": "Nov 22, 2017",
       "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=BITW%20S-1"
-    },
-    {
-      "symbol": "XRP",
-      "name": "Bitwise XRP ETF",
-      "price": "8.83",
-      "pct_52w": -61.08,
-      "assets_usd": 344120000.0,
-      "flow_1y_usd": null,
-      "flow_1y_window": "",
-      "issuer": "Bitwise",
-      "custodian": "",
-      "inception": "Nov 19, 2025",
-      "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=XRP%20S-1"
     },
     {
       "symbol": "NCIQ",
@@ -312,6 +299,19 @@
       "custodian": "",
       "inception": "Feb 13, 2025",
       "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=NCIQ%20S-1"
+    },
+    {
+      "symbol": "XRP",
+      "name": "Bitwise XRP ETF",
+      "price": "8.83",
+      "pct_52w": -61.08,
+      "assets_usd": 310230000.0,
+      "flow_1y_usd": null,
+      "flow_1y_window": "",
+      "issuer": "Bitwise",
+      "custodian": "",
+      "inception": "Nov 19, 2025",
+      "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=XRP%20S-1"
     },
     {
       "symbol": "BRRR",
@@ -366,19 +366,6 @@
       "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=GDLC%20S-1"
     },
     {
-      "symbol": "BTCO",
-      "name": "Invesco Galaxy Bitcoin ETF",
-      "price": "47.20",
-      "pct_52w": -47.01,
-      "assets_usd": 259610000.0,
-      "flow_1y_usd": 92600000.0,
-      "flow_1y_window": "1Y",
-      "issuer": "Invesco",
-      "custodian": "Coinbase, BNY (Cash, TA)",
-      "inception": "Jan 11, 2024",
-      "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=BTCO%20S-1"
-    },
-    {
       "symbol": "BITQ",
       "name": "Bitwise Crypto Industry Innovators ETF",
       "price": "14.36",
@@ -403,6 +390,19 @@
       "custodian": "",
       "inception": "Apr 2, 2024",
       "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=BITU%20S-1"
+    },
+    {
+      "symbol": "BTCO",
+      "name": "Invesco Galaxy Bitcoin ETF",
+      "price": "47.20",
+      "pct_52w": -47.01,
+      "assets_usd": 241090000.0,
+      "flow_1y_usd": 92600000.0,
+      "flow_1y_window": "1Y",
+      "issuer": "Invesco",
+      "custodian": "Coinbase, BNY (Cash, TA)",
+      "inception": "Jan 11, 2024",
+      "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=BTCO%20S-1"
     },
     {
       "symbol": "XRPC",
@@ -461,7 +461,7 @@
       "name": "VanEck Digital Transformation ETF",
       "price": "10.85",
       "pct_52w": -42.89,
-      "assets_usd": 162790000.0,
+      "assets_usd": 161190000.0,
       "flow_1y_usd": null,
       "flow_1y_window": "",
       "issuer": "VanEck",
@@ -474,26 +474,13 @@
       "name": "ProShares UltraShort Bitcoin ETF",
       "price": "83.61",
       "pct_52w": 107.17,
-      "assets_usd": 158820000.0,
+      "assets_usd": 158320000.0,
       "flow_1y_usd": null,
       "flow_1y_window": "",
       "issuer": "ProShares",
       "custodian": "",
       "inception": "Apr 2, 2024",
       "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=SBIT%20S-1"
-    },
-    {
-      "symbol": "XBCI",
-      "name": "NEOS Boosted Bitcoin High Income ETF",
-      "price": "15.86",
-      "pct_52w": null,
-      "assets_usd": 155410000.0,
-      "flow_1y_usd": null,
-      "flow_1y_window": "",
-      "issuer": "Neos",
-      "custodian": "",
-      "inception": "Feb 3, 2026",
-      "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=XBCI%20S-1"
     },
     {
       "symbol": "HYPG",
@@ -522,43 +509,17 @@
       "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=BLOX%20S-1"
     },
     {
-      "symbol": "BKCH",
-      "name": "Global X Blockchain ETF",
-      "price": "35.34",
-      "pct_52w": -53.7,
-      "assets_usd": 130180000.0,
+      "symbol": "XBCI",
+      "name": "NEOS Boosted Bitcoin High Income ETF",
+      "price": "15.86",
+      "pct_52w": null,
+      "assets_usd": 138360000.0,
       "flow_1y_usd": null,
       "flow_1y_window": "",
-      "issuer": "Global X",
+      "issuer": "Neos",
       "custodian": "",
-      "inception": "Jul 12, 2021",
-      "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=BKCH%20S-1"
-    },
-    {
-      "symbol": "FSOL",
-      "name": "Fidelity Solana Fund",
-      "price": "7.12",
-      "pct_52w": -52.72,
-      "assets_usd": 128690000.0,
-      "flow_1y_usd": null,
-      "flow_1y_window": "",
-      "issuer": "Fidelity",
-      "custodian": "",
-      "inception": "Nov 17, 2025",
-      "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=FSOL%20S-1"
-    },
-    {
-      "symbol": "STCE",
-      "name": "Schwab Crypto Thematic Natural Language Processing ETF",
-      "price": "34.90",
-      "pct_52w": -50.67,
-      "assets_usd": 128400000.0,
-      "flow_1y_usd": null,
-      "flow_1y_window": "",
-      "issuer": "Charles Schwab",
-      "custodian": "",
-      "inception": "Aug 4, 2022",
-      "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=STCE%20S-1"
+      "inception": "Feb 3, 2026",
+      "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=XBCI%20S-1"
     },
     {
       "symbol": "ETHT",
@@ -587,11 +548,37 @@
       "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=BITI%20S-1"
     },
     {
+      "symbol": "BKCH",
+      "name": "Global X Blockchain ETF",
+      "price": "35.34",
+      "pct_52w": -53.7,
+      "assets_usd": 119870000.0,
+      "flow_1y_usd": null,
+      "flow_1y_window": "",
+      "issuer": "Global X",
+      "custodian": "",
+      "inception": "Jul 12, 2021",
+      "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=BKCH%20S-1"
+    },
+    {
+      "symbol": "STCE",
+      "name": "Schwab Crypto Thematic Natural Language Processing ETF",
+      "price": "34.90",
+      "pct_52w": -50.67,
+      "assets_usd": 119060000.0,
+      "flow_1y_usd": null,
+      "flow_1y_window": "",
+      "issuer": "Charles Schwab",
+      "custodian": "",
+      "inception": "Aug 4, 2022",
+      "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=STCE%20S-1"
+    },
+    {
       "symbol": "LEGR",
       "name": "First Trust Indxx Innovative Transaction & Process ETF",
       "price": "64.05",
       "pct_52w": 11.54,
-      "assets_usd": 119310000.0,
+      "assets_usd": 118900000.0,
       "flow_1y_usd": null,
       "flow_1y_window": "",
       "issuer": "First Trust",
@@ -600,17 +587,17 @@
       "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=LEGR%20S-1"
     },
     {
-      "symbol": "GLNK",
-      "name": "Grayscale Chainlink Trust ETF",
-      "price": "6.51",
-      "pct_52w": -45.98,
-      "assets_usd": 108360000.0,
+      "symbol": "FSOL",
+      "name": "Fidelity Solana Fund",
+      "price": "7.12",
+      "pct_52w": -52.72,
+      "assets_usd": 116890000.0,
       "flow_1y_usd": null,
       "flow_1y_window": "",
-      "issuer": "Grayscale",
+      "issuer": "Fidelity",
       "custodian": "",
-      "inception": "Dec 2, 2025",
-      "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=GLNK%20S-1"
+      "inception": "Nov 17, 2025",
+      "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=FSOL%20S-1"
     },
     {
       "symbol": "BHYP",
@@ -626,11 +613,24 @@
       "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=BHYP%20S-1"
     },
     {
+      "symbol": "GLNK",
+      "name": "Grayscale Chainlink Trust ETF",
+      "price": "6.51",
+      "pct_52w": -45.98,
+      "assets_usd": 103470000.0,
+      "flow_1y_usd": null,
+      "flow_1y_window": "",
+      "issuer": "Grayscale",
+      "custodian": "",
+      "inception": "Dec 2, 2025",
+      "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=GLNK%20S-1"
+    },
+    {
       "symbol": "BTCW",
       "name": "WisdomTree Bitcoin Fund",
       "price": "50.14",
       "pct_52w": -47.04,
-      "assets_usd": 104940000.0,
+      "assets_usd": 97010000.0,
       "flow_1y_usd": 53500000.0,
       "flow_1y_window": "1Y",
       "issuer": "WisdomTree",
@@ -643,26 +643,13 @@
       "name": "REX Crypto Equity Premium Income ETF",
       "price": "23.20",
       "pct_52w": -2.41,
-      "assets_usd": 100170000.0,
+      "assets_usd": 96070000.0,
       "flow_1y_usd": null,
       "flow_1y_window": "",
       "issuer": "REX Shares",
       "custodian": "",
       "inception": "Dec 4, 2024",
       "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=CEPI%20S-1"
-    },
-    {
-      "symbol": "TOXR",
-      "name": "21Shares XRP ETF Beneficial INT SH",
-      "price": "7.69",
-      "pct_52w": null,
-      "assets_usd": 91260000.0,
-      "flow_1y_usd": null,
-      "flow_1y_window": "",
-      "issuer": "",
-      "custodian": "",
-      "inception": "Dec 11, 2025",
-      "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=TOXR%20S-1"
     },
     {
       "symbol": "NRR",
@@ -678,19 +665,6 @@
       "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=NRR%20S-1"
     },
     {
-      "symbol": "GSOL",
-      "name": "Grayscale Solana Staking ETF",
-      "price": "4.530",
-      "pct_52w": -52.35,
-      "assets_usd": 89270000.0,
-      "flow_1y_usd": null,
-      "flow_1y_window": "",
-      "issuer": "Grayscale",
-      "custodian": "",
-      "inception": "Nov 18, 2021",
-      "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=GSOL%20S-1"
-    },
-    {
       "symbol": "SOLT",
       "name": "2x Solana ETF",
       "price": "17.66",
@@ -704,17 +678,30 @@
       "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=SOLT%20S-1"
     },
     {
-      "symbol": "YBTC",
-      "name": "Roundhill Bitcoin Covered Call Strategy ETF",
-      "price": "10.75",
-      "pct_52w": -47.73,
-      "assets_usd": 83590000.0,
+      "symbol": "TOXR",
+      "name": "21Shares XRP ETF Beneficial INT SH",
+      "price": "7.69",
+      "pct_52w": null,
+      "assets_usd": 82340000.0,
       "flow_1y_usd": null,
       "flow_1y_window": "",
-      "issuer": "Roundhill",
+      "issuer": "",
       "custodian": "",
-      "inception": "Jan 18, 2024",
-      "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=YBTC%20S-1"
+      "inception": "Dec 11, 2025",
+      "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=TOXR%20S-1"
+    },
+    {
+      "symbol": "GSOL",
+      "name": "Grayscale Solana Staking ETF",
+      "price": "4.530",
+      "pct_52w": -52.35,
+      "assets_usd": 81470000.0,
+      "flow_1y_usd": null,
+      "flow_1y_window": "",
+      "issuer": "Grayscale",
+      "custodian": "",
+      "inception": "Nov 18, 2021",
+      "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=GSOL%20S-1"
     },
     {
       "symbol": "RSSX",
@@ -743,6 +730,19 @@
       "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=BITA%20S-1"
     },
     {
+      "symbol": "YBTC",
+      "name": "Roundhill Bitcoin Covered Call Strategy ETF",
+      "price": "10.75",
+      "pct_52w": -47.73,
+      "assets_usd": 77840000.0,
+      "flow_1y_usd": null,
+      "flow_1y_window": "",
+      "issuer": "Roundhill",
+      "custodian": "",
+      "inception": "Jan 18, 2024",
+      "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=YBTC%20S-1"
+    },
+    {
       "symbol": "NEHI",
       "name": "NEOS Ethereum High Income ETF",
       "price": "17.68",
@@ -754,19 +754,6 @@
       "custodian": "",
       "inception": "Dec 3, 2025",
       "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=NEHI%20S-1"
-    },
-    {
-      "symbol": "ETHV",
-      "name": "VanEck Ethereum ETF",
-      "price": "20.94",
-      "pct_52w": -52.68,
-      "assets_usd": 69480000.0,
-      "flow_1y_usd": 71400000.0,
-      "flow_1y_window": "1Y",
-      "issuer": "VanEck",
-      "custodian": "Gemini, State Street (Cash, TA)",
-      "inception": "Jun 25, 2024",
-      "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=ETHV%20S-1"
     },
     {
       "symbol": "VBNB",
@@ -782,30 +769,17 @@
       "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=VBNB%20S-1"
     },
     {
-      "symbol": "SOLZ",
-      "name": "Solana ETF",
-      "price": "5.91",
-      "pct_52w": -55.74,
-      "assets_usd": 66700000.0,
-      "flow_1y_usd": null,
-      "flow_1y_window": "",
-      "issuer": "",
-      "custodian": "",
-      "inception": "Mar 20, 2025",
-      "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=SOLZ%20S-1"
-    },
-    {
-      "symbol": "XRPI",
-      "name": "Volatility Shares Trust XRP ETF",
-      "price": "4.200",
-      "pct_52w": -63.51,
-      "assets_usd": 63310000.0,
-      "flow_1y_usd": null,
-      "flow_1y_window": "",
-      "issuer": "",
-      "custodian": "",
-      "inception": "May 22, 2025",
-      "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=XRPI%20S-1"
+      "symbol": "ETHV",
+      "name": "VanEck Ethereum ETF",
+      "price": "20.94",
+      "pct_52w": -52.68,
+      "assets_usd": 66489999.99999999,
+      "flow_1y_usd": 71400000.0,
+      "flow_1y_window": "1Y",
+      "issuer": "VanEck",
+      "custodian": "Gemini, State Street (Cash, TA)",
+      "inception": "Jun 25, 2024",
+      "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=ETHV%20S-1"
     },
     {
       "symbol": "CRPT",
@@ -821,17 +795,30 @@
       "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=CRPT%20S-1"
     },
     {
-      "symbol": "XXRP",
-      "name": "Teucrium 2x Long Daily XRP ETF",
-      "price": "8.68",
-      "pct_52w": -92.83,
-      "assets_usd": 56300000.0,
+      "symbol": "SOLZ",
+      "name": "Solana ETF",
+      "price": "5.91",
+      "pct_52w": -55.74,
+      "assets_usd": 60890000.0,
       "flow_1y_usd": null,
       "flow_1y_window": "",
-      "issuer": "Teucrium",
+      "issuer": "",
       "custodian": "",
-      "inception": "Apr 8, 2025",
-      "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=XXRP%20S-1"
+      "inception": "Mar 20, 2025",
+      "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=SOLZ%20S-1"
+    },
+    {
+      "symbol": "XRPI",
+      "name": "Volatility Shares Trust XRP ETF",
+      "price": "4.200",
+      "pct_52w": -63.51,
+      "assets_usd": 58700000.0,
+      "flow_1y_usd": null,
+      "flow_1y_window": "",
+      "issuer": "",
+      "custodian": "",
+      "inception": "May 22, 2025",
+      "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=XRPI%20S-1"
     },
     {
       "symbol": "IBLC",
@@ -899,10 +886,23 @@
       "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=BPRO%20S-1"
     },
     {
+      "symbol": "XXRP",
+      "name": "Teucrium 2x Long Daily XRP ETF",
+      "price": "8.68",
+      "pct_52w": -92.83,
+      "assets_usd": 46130000.0,
+      "flow_1y_usd": null,
+      "flow_1y_window": "",
+      "issuer": "Teucrium",
+      "custodian": "",
+      "inception": "Apr 8, 2025",
+      "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=XXRP%20S-1"
+    },
+    {
       "symbol": "NODE",
       "name": "VanEck Onchain Economy ETF",
       "price": "23.87",
-      "pct_52w": -39.27,
+      "pct_52w": -37.86,
       "assets_usd": 45020000.0,
       "flow_1y_usd": null,
       "flow_1y_window": "",
@@ -915,7 +915,7 @@
       "symbol": "GXRP",
       "name": "Grayscale XRP Trust ETF",
       "price": "15.26",
-      "pct_52w": -60.67,
+      "pct_52w": -61.18,
       "assets_usd": 44050000.0,
       "flow_1y_usd": null,
       "flow_1y_window": "",
@@ -964,32 +964,6 @@
       "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=CLNK%20S-1"
     },
     {
-      "symbol": "HBR",
-      "name": "Canary HBAR ETF",
-      "price": "6.57",
-      "pct_52w": -64.25,
-      "assets_usd": 39710000.0,
-      "flow_1y_usd": null,
-      "flow_1y_window": "",
-      "issuer": "",
-      "custodian": "",
-      "inception": "Oct 28, 2025",
-      "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=HBR%20S-1"
-    },
-    {
-      "symbol": "EETH",
-      "name": "ProShares Ether ETF",
-      "price": "17.12",
-      "pct_52w": -54.4,
-      "assets_usd": 38340000.0,
-      "flow_1y_usd": null,
-      "flow_1y_window": "",
-      "issuer": "ProShares",
-      "custodian": "",
-      "inception": "Oct 2, 2023",
-      "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=EETH%20S-1"
-    },
-    {
       "symbol": "SPBC",
       "name": "Simplify US Equity PLUS Bitcoin Strategy ETF",
       "price": "45.19",
@@ -1016,17 +990,30 @@
       "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=YETH%20S-1"
     },
     {
-      "symbol": "MSSE",
-      "name": "Morgan Stanley Ethereum Trust ETF",
-      "price": "15.42",
-      "pct_52w": null,
-      "assets_usd": 37170000.0,
-      "flow_1y_usd": 49900000.0,
-      "flow_1y_window": "1Y*",
-      "issuer": "Morgan Stanley",
+      "symbol": "HBR",
+      "name": "Canary HBAR ETF",
+      "price": "6.57",
+      "pct_52w": -64.25,
+      "assets_usd": 37130000.0,
+      "flow_1y_usd": null,
+      "flow_1y_window": "",
+      "issuer": "",
       "custodian": "",
-      "inception": "Jul 27, 2026",
-      "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=MSSE%20S-1"
+      "inception": "Oct 28, 2025",
+      "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=HBR%20S-1"
+    },
+    {
+      "symbol": "EETH",
+      "name": "ProShares Ether ETF",
+      "price": "17.12",
+      "pct_52w": -54.4,
+      "assets_usd": 36490000.0,
+      "flow_1y_usd": null,
+      "flow_1y_window": "",
+      "issuer": "ProShares",
+      "custodian": "",
+      "inception": "Oct 2, 2023",
+      "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=EETH%20S-1"
     },
     {
       "symbol": "GSUI",
@@ -1055,30 +1042,30 @@
       "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=XRPT%20S-1"
     },
     {
+      "symbol": "MSSE",
+      "name": "Morgan Stanley Ethereum Trust ETF",
+      "price": "15.42",
+      "pct_52w": null,
+      "assets_usd": 35500000.0,
+      "flow_1y_usd": 49900000.0,
+      "flow_1y_window": "1Y*",
+      "issuer": "Morgan Stanley",
+      "custodian": "",
+      "inception": "Jul 27, 2026",
+      "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=MSSE%20S-1"
+    },
+    {
       "symbol": "THYP",
       "name": "21Shares Hyperliquid Staking ETF",
       "price": "34.63",
       "pct_52w": null,
-      "assets_usd": 32090000.000000004,
+      "assets_usd": 31540000.0,
       "flow_1y_usd": null,
       "flow_1y_window": "",
       "issuer": "",
       "custodian": "",
       "inception": "May 11, 2026",
       "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=THYP%20S-1"
-    },
-    {
-      "symbol": "EZET",
-      "name": "Franklin Ethereum ETF",
-      "price": "10.86",
-      "pct_52w": -53.6,
-      "assets_usd": 31480000.0,
-      "flow_1y_usd": 11500000.0,
-      "flow_1y_window": "1Y",
-      "issuer": "Franklin Templeton",
-      "custodian": "Coinbase, BNY (Cash, TA)",
-      "inception": "Jul 23, 2024",
-      "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=EZET%20S-1"
     },
     {
       "symbol": "MSOL",
@@ -1094,30 +1081,30 @@
       "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=MSOL%20S-1"
     },
     {
+      "symbol": "EZET",
+      "name": "Franklin Ethereum ETF",
+      "price": "10.86",
+      "pct_52w": -52.66,
+      "assets_usd": 30110000.0,
+      "flow_1y_usd": 11500000.0,
+      "flow_1y_window": "1Y",
+      "issuer": "Franklin Templeton",
+      "custodian": "Coinbase, BNY (Cash, TA)",
+      "inception": "Jul 23, 2024",
+      "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=EZET%20S-1"
+    },
+    {
       "symbol": "YBIT",
       "name": "YieldMax Bitcoin Option Income Strategy ETF",
       "price": "11.62",
       "pct_52w": -45.74,
-      "assets_usd": 28770000.0,
+      "assets_usd": 26750000.0,
       "flow_1y_usd": null,
       "flow_1y_window": "",
       "issuer": "YieldMax",
       "custodian": "",
       "inception": "Apr 22, 2024",
       "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=YBIT%20S-1"
-    },
-    {
-      "symbol": "XRPR",
-      "name": "REX-Osprey XRP ETF",
-      "price": "6.42",
-      "pct_52w": -61.44,
-      "assets_usd": 28020000.0,
-      "flow_1y_usd": null,
-      "flow_1y_window": "",
-      "issuer": "",
-      "custodian": "",
-      "inception": "Sep 18, 2025",
-      "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=XRPR%20S-1"
     },
     {
       "symbol": "BTGD",
@@ -1133,11 +1120,24 @@
       "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=BTGD%20S-1"
     },
     {
+      "symbol": "XRPR",
+      "name": "REX-Osprey XRP ETF",
+      "price": "6.42",
+      "pct_52w": -61.44,
+      "assets_usd": 25640000.0,
+      "flow_1y_usd": null,
+      "flow_1y_window": "",
+      "issuer": "",
+      "custodian": "",
+      "inception": "Sep 18, 2025",
+      "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=XRPR%20S-1"
+    },
+    {
       "symbol": "BCDF",
       "name": "Horizon Kinetics Blockchain Development ETF",
       "price": "34.80",
-      "pct_52w": 15.1,
-      "assets_usd": 24960000.0,
+      "pct_52w": 15.55,
+      "assets_usd": 25020000.0,
       "flow_1y_usd": null,
       "flow_1y_window": "",
       "issuer": "Horizon Kinetics",
@@ -1149,7 +1149,7 @@
       "symbol": "GLDB",
       "name": "IDX Alternative FIAT ETF",
       "price": "15.70",
-      "pct_52w": -33.38,
+      "pct_52w": -32.95,
       "assets_usd": 24650000.0,
       "flow_1y_usd": null,
       "flow_1y_window": "",
@@ -1163,7 +1163,7 @@
       "name": "Calamos Bitcoin 80 Series Structured Alt Protection ETF - January",
       "price": "16.44",
       "pct_52w": -28.02,
-      "assets_usd": 20780000.0,
+      "assets_usd": 20640000.0,
       "flow_1y_usd": null,
       "flow_1y_window": "",
       "issuer": "Calamos",
@@ -1209,19 +1209,6 @@
       "custodian": "",
       "inception": "Feb 17, 2026",
       "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=SUIS%20S-1"
-    },
-    {
-      "symbol": "UXRP",
-      "name": "ProShares Ultra XRP ETF",
-      "price": "4.300",
-      "pct_52w": -92.46,
-      "assets_usd": 18130000.0,
-      "flow_1y_usd": null,
-      "flow_1y_window": "",
-      "issuer": "ProShares",
-      "custodian": "",
-      "inception": "Jul 14, 2025",
-      "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=UXRP%20S-1"
     },
     {
       "symbol": "BTCZ",
@@ -1289,10 +1276,23 @@
       "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=BAVA%20S-1"
     },
     {
+      "symbol": "UXRP",
+      "name": "ProShares Ultra XRP ETF",
+      "price": "4.300",
+      "pct_52w": -92.46,
+      "assets_usd": 15810000.0,
+      "flow_1y_usd": null,
+      "flow_1y_window": "",
+      "issuer": "ProShares",
+      "custodian": "",
+      "inception": "Jul 14, 2025",
+      "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=UXRP%20S-1"
+    },
+    {
       "symbol": "QETH",
       "name": "Invesco Galaxy Ethereum ETF",
       "price": "14.25",
-      "pct_52w": -53.05,
+      "pct_52w": -52.7,
       "assets_usd": 15670000.0,
       "flow_1y_usd": 20700000.0,
       "flow_1y_window": "1Y",
@@ -1357,7 +1357,7 @@
       "symbol": "CBXJ",
       "name": "Calamos Bitcoin 90 Series Structured Alt Protection ETF - January",
       "price": "19.47",
-      "pct_52w": -17.07,
+      "pct_52w": -17.09,
       "assets_usd": 14690000.0,
       "flow_1y_usd": null,
       "flow_1y_window": "",
@@ -1406,19 +1406,6 @@
       "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=NGHT%20S-1"
     },
     {
-      "symbol": "DFII",
-      "name": "FT Vest Bitcoin Strategy & Target Income ETF",
-      "price": "7.97",
-      "pct_52w": -46.86,
-      "assets_usd": 12730000.0,
-      "flow_1y_usd": null,
-      "flow_1y_window": "",
-      "issuer": "First Trust",
-      "custodian": "",
-      "inception": "Apr 2, 2025",
-      "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=DFII%20S-1"
-    },
-    {
       "symbol": "VSOL",
       "name": "VanEck Solana ETF",
       "price": "7.82",
@@ -1458,17 +1445,17 @@
       "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=SLON%20S-1"
     },
     {
-      "symbol": "EZPZ",
-      "name": "Franklin Crypto Index ETF",
-      "price": "11.92",
-      "pct_52w": -49.27,
-      "assets_usd": 11770000.0,
+      "symbol": "DFII",
+      "name": "FT Vest Bitcoin Strategy & Target Income ETF",
+      "price": "7.97",
+      "pct_52w": -46.97,
+      "assets_usd": 11820000.0,
       "flow_1y_usd": null,
       "flow_1y_window": "",
-      "issuer": "Franklin Templeton",
+      "issuer": "First Trust",
       "custodian": "",
-      "inception": "Feb 20, 2025",
-      "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=EZPZ%20S-1"
+      "inception": "Apr 2, 2025",
+      "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=DFII%20S-1"
     },
     {
       "symbol": "BTCC",
@@ -1482,6 +1469,19 @@
       "custodian": "",
       "inception": "Apr 2, 2025",
       "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=BTCC%20S-1"
+    },
+    {
+      "symbol": "EZPZ",
+      "name": "Franklin Crypto Index ETF",
+      "price": "11.92",
+      "pct_52w": -49.27,
+      "assets_usd": 10940000.0,
+      "flow_1y_usd": null,
+      "flow_1y_window": "",
+      "issuer": "Franklin Templeton",
+      "custodian": "",
+      "inception": "Feb 20, 2025",
+      "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=EZPZ%20S-1"
     },
     {
       "symbol": "OWNB",
@@ -1513,7 +1513,7 @@
       "symbol": "SOEZ",
       "name": "Franklin Solana ETF",
       "price": "10.37",
-      "pct_52w": -52.02,
+      "pct_52w": -52.44,
       "assets_usd": 9320000.0,
       "flow_1y_usd": null,
       "flow_1y_window": "",
@@ -1539,7 +1539,7 @@
       "symbol": "LTCC",
       "name": "Canary Litecoin ETF",
       "price": "8.55",
-      "pct_52w": -56.5,
+      "pct_52w": -56.44,
       "assets_usd": 8430000.0,
       "flow_1y_usd": null,
       "flow_1y_window": "",
@@ -1565,7 +1565,7 @@
       "symbol": "GDOG",
       "name": "Grayscale Dogecoin Trust ETF Accred Inv",
       "price": "5.76",
-      "pct_52w": -64.71,
+      "pct_52w": -64.59,
       "assets_usd": 7420000.0,
       "flow_1y_usd": null,
       "flow_1y_window": "",
@@ -1578,7 +1578,7 @@
       "symbol": "DOJE",
       "name": "REX-Osprey DOGE ETF",
       "price": "4.500",
-      "pct_52w": -65.31,
+      "pct_52w": -65.38,
       "assets_usd": 7400000.0,
       "flow_1y_usd": null,
       "flow_1y_window": "",
@@ -1599,19 +1599,6 @@
       "custodian": "",
       "inception": "Oct 2, 2023",
       "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=BETH%20S-1"
-    },
-    {
-      "symbol": "BESO",
-      "name": "GSR Crypto Core3 ETF",
-      "price": "19.60",
-      "pct_52w": null,
-      "assets_usd": 7020000.0,
-      "flow_1y_usd": null,
-      "flow_1y_window": "",
-      "issuer": "",
-      "custodian": "",
-      "inception": "Apr 21, 2026",
-      "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=BESO%20S-1"
     },
     {
       "symbol": "XBTY",
@@ -1718,6 +1705,19 @@
       "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=BITY%20S-1"
     },
     {
+      "symbol": "BESO",
+      "name": "GSR Crypto Core3 ETF",
+      "price": "19.60",
+      "pct_52w": null,
+      "assets_usd": 6100000.0,
+      "flow_1y_usd": null,
+      "flow_1y_window": "",
+      "issuer": "",
+      "custodian": "",
+      "inception": "Apr 21, 2026",
+      "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=BESO%20S-1"
+    },
+    {
       "symbol": "CBOO",
       "name": "Calamos Bitcoin Structured Alt Protection ETF - October",
       "price": "23.78",
@@ -1786,7 +1786,7 @@
       "symbol": "CBOY",
       "name": "Calamos Bitcoin Structured Alt Protection ETF - July",
       "price": "24.19",
-      "pct_52w": -1.96,
+      "pct_52w": -1.76,
       "assets_usd": 4870000.0,
       "flow_1y_usd": null,
       "flow_1y_window": "",
@@ -1916,7 +1916,7 @@
       "symbol": "CBXO",
       "name": "Calamos Bitcoin 90 Series Structured Alt Protection ETF - October",
       "price": "19.76",
-      "pct_52w": -14.52,
+      "pct_52w": -14.37,
       "assets_usd": 3990000.0,
       "flow_1y_usd": null,
       "flow_1y_window": "",
@@ -1929,7 +1929,7 @@
       "symbol": "TSOL",
       "name": "21Shares Solana Staking ETF",
       "price": "5.87",
-      "pct_52w": -53.17,
+      "pct_52w": -53.38,
       "assets_usd": 3370000.0,
       "flow_1y_usd": null,
       "flow_1y_window": "",
@@ -1942,7 +1942,7 @@
       "symbol": "ORO",
       "name": "Arrow Valtoro ETF",
       "price": "18.26",
-      "pct_52w": 2.2,
+      "pct_52w": 2.03,
       "assets_usd": 3240000.0,
       "flow_1y_usd": null,
       "flow_1y_window": "",
@@ -1994,7 +1994,7 @@
       "symbol": "SOLC",
       "name": "Canary Marinade Solana ETF",
       "price": "12.21",
-      "pct_52w": -51.66,
+      "pct_52w": -52.28,
       "assets_usd": 2610000.0,
       "flow_1y_usd": null,
       "flow_1y_window": "",
@@ -2008,39 +2008,13 @@
       "name": "Grayscale Ethereum High Income ETF",
       "price": "5.20",
       "pct_52w": -53.06,
-      "assets_usd": 2460000.0,
+      "assets_usd": 2390000.0,
       "flow_1y_usd": null,
       "flow_1y_window": "",
       "issuer": "Grayscale",
       "custodian": "",
       "inception": "Sep 4, 2025",
       "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=ETCO%20S-1"
-    },
-    {
-      "symbol": "BNAV",
-      "name": "Amplify Fairlead Tactical Bitcoin ETF",
-      "price": "21.85",
-      "pct_52w": null,
-      "assets_usd": 2340000.0,
-      "flow_1y_usd": null,
-      "flow_1y_window": "",
-      "issuer": "Amplify Investments",
-      "custodian": "",
-      "inception": "Jul 29, 2026",
-      "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=BNAV%20S-1"
-    },
-    {
-      "symbol": "DCAP",
-      "name": "T-Strive Digital Credit Preferred Income ETF",
-      "price": "18.82",
-      "pct_52w": null,
-      "assets_usd": 2340000.0,
-      "flow_1y_usd": null,
-      "flow_1y_window": "",
-      "issuer": "",
-      "custodian": "",
-      "inception": "Sep 24, 2026",
-      "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=DCAP%20S-1"
     },
     {
       "symbol": "CBOL",
@@ -2054,6 +2028,19 @@
       "custodian": "",
       "inception": "Oct 14, 2025",
       "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=CBOL%20S-1"
+    },
+    {
+      "symbol": "BNAV",
+      "name": "Amplify Fairlead Tactical Bitcoin ETF",
+      "price": "21.85",
+      "pct_52w": null,
+      "assets_usd": 2220000.0,
+      "flow_1y_usd": null,
+      "flow_1y_window": "",
+      "issuer": "Amplify Investments",
+      "custodian": "",
+      "inception": "Jul 29, 2026",
+      "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=BNAV%20S-1"
     },
     {
       "symbol": "SUIL",
@@ -2080,6 +2067,19 @@
       "custodian": "",
       "inception": "Apr 30, 2026",
       "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=TXXH%20S-1"
+    },
+    {
+      "symbol": "DCAP",
+      "name": "T-Strive Digital Credit Preferred Income ETF",
+      "price": "18.82",
+      "pct_52w": null,
+      "assets_usd": 2080000.0,
+      "flow_1y_usd": null,
+      "flow_1y_window": "",
+      "issuer": "",
+      "custodian": "",
+      "inception": "Sep 24, 2026",
+      "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=DCAP%20S-1"
     },
     {
       "symbol": "BCOR",
@@ -2121,19 +2121,6 @@
       "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=TXXS%20S-1"
     },
     {
-      "symbol": "ETTY",
-      "name": "Amplify Ethereum 3% Monthly Option Income ETF",
-      "price": "4.590",
-      "pct_52w": -59.58,
-      "assets_usd": 1900000.0,
-      "flow_1y_usd": null,
-      "flow_1y_window": "",
-      "issuer": "Amplify Investments",
-      "custodian": "",
-      "inception": "Oct 8, 2025",
-      "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=ETTY%20S-1"
-    },
-    {
       "symbol": "KRYP",
       "name": "ProShares CoinDesk 20 Crypto ETF",
       "price": "13.16",
@@ -2145,6 +2132,19 @@
       "custodian": "",
       "inception": "Feb 2, 2026",
       "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=KRYP%20S-1"
+    },
+    {
+      "symbol": "ETTY",
+      "name": "Amplify Ethereum 3% Monthly Option Income ETF",
+      "price": "4.590",
+      "pct_52w": -59.58,
+      "assets_usd": 1820000.0,
+      "flow_1y_usd": null,
+      "flow_1y_window": "",
+      "issuer": "Amplify Investments",
+      "custodian": "",
+      "inception": "Oct 8, 2025",
+      "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=ETTY%20S-1"
     },
     {
       "symbol": "TXXD",
@@ -2189,7 +2189,7 @@
       "symbol": "CBTL",
       "name": "Calamos Laddered Bitcoin 80 Series Structured Alt Protection ETF",
       "price": "15.53",
-      "pct_52w": -26.77,
+      "pct_52w": -26.82,
       "assets_usd": 1580000.0,
       "flow_1y_usd": null,
       "flow_1y_window": "",
@@ -2223,19 +2223,6 @@
       "custodian": "",
       "inception": "Nov 3, 2025",
       "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=SOLM%20S-1"
-    },
-    {
-      "symbol": "CHNU",
-      "name": "Volatility Shares 2x Chainlink ETF",
-      "price": "9.55",
-      "pct_52w": null,
-      "assets_usd": 1430000.0,
-      "flow_1y_usd": null,
-      "flow_1y_window": "",
-      "issuer": "",
-      "custodian": "",
-      "inception": "Apr 1, 2026",
-      "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=CHNU%20S-1"
     },
     {
       "symbol": "CBXL",
@@ -2277,6 +2264,19 @@
       "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=TDOG%20S-1"
     },
     {
+      "symbol": "CHNU",
+      "name": "Volatility Shares 2x Chainlink ETF",
+      "price": "9.55",
+      "pct_52w": null,
+      "assets_usd": 1310000.0,
+      "flow_1y_usd": null,
+      "flow_1y_window": "",
+      "issuer": "",
+      "custodian": "",
+      "inception": "Apr 1, 2026",
+      "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=CHNU%20S-1"
+    },
+    {
       "symbol": "HBIT",
       "name": "Hedgeye Hedged Bitcoin ETF",
       "price": "16.73",
@@ -2293,7 +2293,7 @@
       "symbol": "BFOC",
       "name": "FT Vest Bitcoin Strategy Floor15 ETF - October",
       "price": "11.95",
-      "pct_52w": -20.91,
+      "pct_52w": -20.77,
       "assets_usd": 1200000.0,
       "flow_1y_usd": null,
       "flow_1y_window": "",
@@ -2316,19 +2316,6 @@
       "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=EVMU%20S-1"
     },
     {
-      "symbol": "EHCC",
-      "name": "Global X Ethereum Covered Call ETF",
-      "price": "13.79",
-      "pct_52w": null,
-      "assets_usd": 1070000.0,
-      "flow_1y_usd": null,
-      "flow_1y_window": "",
-      "issuer": "Global X",
-      "custodian": "",
-      "inception": "Apr 1, 2026",
-      "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=EHCC%20S-1"
-    },
-    {
       "symbol": "CRDD",
       "name": "Volatility Shares Cardano ETF",
       "price": "9.44",
@@ -2340,6 +2327,19 @@
       "custodian": "",
       "inception": "Apr 1, 2026",
       "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=CRDD%20S-1"
+    },
+    {
+      "symbol": "EHCC",
+      "name": "Global X Ethereum Covered Call ETF",
+      "price": "13.79",
+      "pct_52w": null,
+      "assets_usd": 1020000.0,
+      "flow_1y_usd": null,
+      "flow_1y_window": "",
+      "issuer": "Global X",
+      "custodian": "",
+      "inception": "Apr 1, 2026",
+      "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=EHCC%20S-1"
     },
     {
       "symbol": "STLU",
@@ -2371,7 +2371,7 @@
       "symbol": "TXBC",
       "name": "21Shares FTSE Crypto 10 ex-BTC Index ETF",
       "price": "10.21",
-      "pct_52w": -53.39,
+      "pct_52w": -53.52,
       "assets_usd": 912100.0,
       "flow_1y_usd": null,
       "flow_1y_window": "",
@@ -2436,7 +2436,7 @@
       "symbol": "TTOP",
       "name": "21Shares FTSE Crypto 10 Index ETF",
       "price": "11.23",
-      "pct_52w": -49.69,
+      "pct_52w": -49.0,
       "assets_usd": 624060.0,
       "flow_1y_usd": null,
       "flow_1y_window": "",
@@ -2449,8 +2449,8 @@
       "symbol": "BFAP",
       "name": "FT Vest Bitcoin Strategy Floor15 ETF April",
       "price": "11.05",
-      "pct_52w": -30.41,
-      "assets_usd": 560920.0,
+      "pct_52w": -30.48,
+      "assets_usd": 558120.0,
       "flow_1y_usd": null,
       "flow_1y_window": "",
       "issuer": "First Trust",
@@ -2528,7 +2528,7 @@
       "name": "21Shares Active Crypto ETF",
       "price": "17.08",
       "pct_52w": null,
-      "assets_usd": 383240.0,
+      "assets_usd": 359500.0,
       "flow_1y_usd": null,
       "flow_1y_window": "",
       "issuer": "",
