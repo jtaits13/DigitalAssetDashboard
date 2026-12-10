@@ -1,53 +1,53 @@
 {
-  "generated_at": "2026-12-10T03:49:25.942777+00:00",
+  "generated_at": "2026-12-10T07:59:59.241018+00:00",
   "source": "CoinPaprika + CoinGecko",
   "error": "",
   "primary": {
     "label": "Total market cap",
-    "value_display": "$1.85T",
+    "value_display": "$1.84T",
     "delta": {
-      "pct": -28.5723,
+      "pct": -28.9391,
       "window": "1M"
     }
   },
   "btc": {
     "label": "BTC price",
-    "value_display": "$48,982",
+    "value_display": "$48,494",
     "delta": {
-      "pct": -34.7749,
+      "pct": -34.7366,
       "window": "1M"
     }
   },
   "eth": {
     "label": "ETH price",
-    "value_display": "$1,483",
+    "value_display": "$1,482",
     "delta": {
-      "pct": -30.2061,
+      "pct": -30.0341,
       "window": "1M"
     }
   },
   "btc_dominance": {
     "label": "BTC dominance",
-    "value_display": "53.3%",
+    "value_display": "53.0%",
     "delta": {
-      "pct": -8.1991,
+      "pct": -7.9664,
       "window": "1M"
     }
   },
   "stablecoin_share": {
     "label": "Stablecoin share",
-    "value_display": "15.1%",
+    "value_display": "15.2%",
     "delta": {
-      "pct": 40.4212,
+      "pct": 40.1757,
       "window": "1M"
     }
   },
   "market_structure": {
-    "btc_dominance_pct": 53.32,
-    "stablecoin_share_top50_pct": 15.09,
-    "top50_market_cap_usd": 1764411360629.0,
-    "stablecoin_market_cap_usd": 266261848771.0,
-    "btc_market_cap_usd": 985660276052.0
+    "btc_dominance_pct": 52.99,
+    "stablecoin_share_top50_pct": 15.17,
+    "top50_market_cap_usd": 1754450256371.0,
+    "stablecoin_market_cap_usd": 266202535484.0,
+    "btc_market_cap_usd": 975655786414.0
   },
   "kpi_window_note": "All % changes in this row are approximately one-month (~30 calendar days). Total market cap from CoinPaprika; BTC dominance and stablecoin share from the top-50 list (CoinGecko, CoinCap fallback).",
   "story_callout": {
@@ -65,7 +65,7 @@
       {
         "symbol": "BTW",
         "name": "Bitway",
-        "pct_30d": 114.1124,
+        "pct_30d": 141.8035,
         "category": "other",
         "category_label": "Other",
         "detail_url": "https://www.coingecko.com/en/coins/bitway",
@@ -79,7 +79,7 @@
       {
         "symbol": "UNI",
         "name": "Uniswap",
-        "pct_30d": -44.3823,
+        "pct_30d": -43.8646,
         "category": "defi",
         "category_label": "DeFi",
         "detail_url": "https://www.coingecko.com/en/coins/uniswap",
@@ -91,21 +91,21 @@
         }
       },
       {
-        "symbol": "QNT",
-        "name": "Quant",
-        "pct_30d": -39.3871,
-        "category": "other",
-        "category_label": "Other",
-        "detail_url": "https://www.coingecko.com/en/coins/quant-network",
+        "symbol": "XMR",
+        "name": "Monero",
+        "pct_30d": -37.4599,
+        "category": "l1",
+        "category_label": "Layer 1",
+        "detail_url": "https://www.coingecko.com/en/coins/monero",
         "direction": "down",
         "context": {
-          "title": "Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade",
+          "title": "Nestl\u00e9 Probes Breach as Hackers Demand $80 Million in Bitcoin or Monero",
           "source": "Decrypt",
-          "link": "https://decrypt.co/384923/ethereum-foundation-war-mode-quantum-threat-2027-upgrade"
+          "link": "https://decrypt.co/384761/nestle-probes-breach-hackers-demand-80-million-bitcoin-monero"
         }
       }
     ]
   },
   "source_note": "Total market cap and its 1M change come from CoinPaprika global market data and 30-day market-overview history. BTC dominance uses Bitcoin\u2019s market cap vs that CoinPaprika total; its 1M % approximates how that ratio moved using the same total-cap window and BTC\u2019s 30d change from this list. Stablecoin share is stablecoin market cap vs the sum of this top-50 list; its 1M % uses row-level 30d cap changes (approximate). Coin price changes use CoinGecko spot data with CoinCap fallback for rows that do not include a 30-day change.",
-  "key_observations_html": "<div class=\"takeaways\"><ul class=\"crypto-story-callout__list\"><li><strong>Crypto total market cap fell 28.6% over 30D:</strong> Total crypto market cap at $1.85T (28.6% lower over 30D). Related: <a href=\"https://cointelegraph.com/news/hong-kong-passes-crypto-tax-break-courting-funds-and-family-offices?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound\" target=\"_blank\" rel=\"noopener noreferrer\">Hong Kong passes crypto tax break, courting funds and family offices</a> (CoinTelegraph).</li><li><strong>Losses broadened among top-50 alts:</strong> 2 names up more than ~0.5%, 33 down more than ~0.5%, and 6 roughly flat out of <strong>41</strong> non-stable coins with a valid 1M % (top-50 table). Related: <a href=\"https://thedefiant.io/news/hacks/firefly-says-service-is-back-promises-1-2x-repayments\" target=\"_blank\" rel=\"noopener noreferrer\">Firefly Says Service Is Back, Promises 1.2x Repayments</a> (The Defiant).</li><li><strong>Regulatory framing still decides product access:</strong> Enforcement and legislation shocks tend to pull risk into majors first, while higher-beta categories retrace until policy clarity returns. Related: <a href=\"https://cointelegraph.com/news/lummis-us-sec-cftc-stalled-clarity-act-regulatory-blueprint?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound\" target=\"_blank\" rel=\"noopener noreferrer\">Lummis says US regulators could use stalled CLARITY Act as regulatory blueprint</a> (CoinTelegraph).</li><li><strong>Listed ETF flows remain the cleanest demand gauge:</strong> Listed-product demand usually hits Bitcoin first, then filters into broader market beta if primary-market creations stay firm. Related: <a href=\"https://www.theblock.co/news/markets/2026-12-09-spot-bitcoin-etfs-418-million-inflow-452566\" target=\"_blank\" rel=\"noopener noreferrer\">Spot bitcoin ETFs scoop up $418 million in biggest daily inflow in over a month</a> (The Block).</li></ul><p class=\"takeaways__note\">Context only\u2014not investment advice. Observations rank the top-50 table and KPI math on this page against recent crypto and ETF headlines. Bullets combine on-page data with recent industry headlines.</p><p class=\"review-note ko-disclaimer\">Key observations are AI generated and should be reviewed for accuracy.</p></div>"
+  "key_observations_html": "<div class=\"takeaways\"><ul class=\"crypto-story-callout__list\"><li><strong>Crypto total market cap fell 28.9% over 30D:</strong> Total crypto market cap at $1.84T (28.9% lower over 30D). Related: <a href=\"https://cointelegraph.com/news/hong-kong-passes-crypto-tax-break-courting-funds-and-family-offices?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound\" target=\"_blank\" rel=\"noopener noreferrer\">Hong Kong passes crypto tax break, courting funds and family offices</a> (CoinTelegraph).</li><li><strong>Losses broadened among top-50 alts:</strong> 1 names up more than ~0.5%, 33 down more than ~0.5%, and 7 roughly flat out of <strong>41</strong> non-stable coins with a valid 1M % (top-50 table). Related: <a href=\"https://thedefiant.io/news/hacks/firefly-says-service-is-back-promises-1-2x-repayments\" target=\"_blank\" rel=\"noopener noreferrer\">Firefly Says Service Is Back, Promises 1.2x Repayments</a> (The Defiant).</li><li><strong>Listed ETF flows remain the cleanest demand gauge:</strong> Listed-product demand usually hits Bitcoin first, then filters into broader market beta if primary-market creations stay firm. Related: <a href=\"https://www.theblock.co/news/markets/2026-12-09-spot-bitcoin-etfs-418-million-inflow-452566\" target=\"_blank\" rel=\"noopener noreferrer\">Spot bitcoin ETFs scoop up $418 million in biggest daily inflow in over a month</a> (The Block).</li><li><strong>Regulatory framing still decides product access:</strong> Enforcement and legislation shocks tend to pull risk into majors first, while higher-beta categories retrace until policy clarity returns. Related: <a href=\"https://cointelegraph.com/news/lummis-us-sec-cftc-stalled-clarity-act-regulatory-blueprint?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound\" target=\"_blank\" rel=\"noopener noreferrer\">Lummis says US regulators could use stalled CLARITY Act as regulatory blueprint</a> (CoinTelegraph).</li></ul><p class=\"takeaways__note\">Context only\u2014not investment advice. Observations rank the top-50 table and KPI math on this page against recent crypto and ETF headlines. Bullets combine on-page data with recent industry headlines.</p><p class=\"review-note ko-disclaimer\">Key observations are AI generated and should be reviewed for accuracy.</p></div>"
 }
