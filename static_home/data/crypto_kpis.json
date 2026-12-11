@@ -1,36 +1,36 @@
 {
-  "generated_at": "2026-12-11T06:18:00.498837+00:00",
+  "generated_at": "2026-12-11T09:33:57.466552+00:00",
   "source": "CoinPaprika + CoinGecko",
   "error": "",
   "primary": {
     "label": "Total market cap",
     "value_display": "$1.79T",
     "delta": {
-      "pct": -30.0147,
+      "pct": -30.4622,
       "window": "1M"
     }
   },
   "btc": {
     "label": "BTC price",
-    "value_display": "$46,583",
+    "value_display": "$46,559",
     "delta": {
-      "pct": -36.7421,
+      "pct": -37.2023,
       "window": "1M"
     }
   },
   "eth": {
     "label": "ETH price",
-    "value_display": "$1,442",
+    "value_display": "$1,443",
     "delta": {
-      "pct": -29.974,
+      "pct": -30.4341,
       "window": "1M"
     }
   },
   "btc_dominance": {
     "label": "BTC dominance",
-    "value_display": "52.4%",
+    "value_display": "52.3%",
     "delta": {
-      "pct": -9.3151,
+      "pct": -9.8452,
       "window": "1M"
     }
   },
@@ -38,16 +38,16 @@
     "label": "Stablecoin share",
     "value_display": "15.6%",
     "delta": {
-      "pct": 42.7493,
+      "pct": 43.6185,
       "window": "1M"
     }
   },
   "market_structure": {
-    "btc_dominance_pct": 52.36,
+    "btc_dominance_pct": 52.32,
     "stablecoin_share_top50_pct": 15.64,
-    "top50_market_cap_usd": 1700271512415.0,
-    "stablecoin_market_cap_usd": 265903992549.0,
-    "btc_market_cap_usd": 937159346773.0
+    "top50_market_cap_usd": 1699850370009.0,
+    "stablecoin_market_cap_usd": 265932194062.0,
+    "btc_market_cap_usd": 936914419995.0
   },
   "kpi_window_note": "All % changes in this row are approximately one-month (~30 calendar days). Total market cap from CoinPaprika; BTC dominance and stablecoin share from the top-50 list (CoinGecko, CoinCap fallback).",
   "story_callout": {
@@ -65,7 +65,7 @@
       {
         "symbol": "BTW",
         "name": "Bitway",
-        "pct_30d": 186.1843,
+        "pct_30d": 288.2457,
         "category": "other",
         "category_label": "Other",
         "detail_url": "https://www.coingecko.com/en/coins/bitway",
@@ -79,7 +79,7 @@
       {
         "symbol": "UNI",
         "name": "Uniswap",
-        "pct_30d": -44.7633,
+        "pct_30d": -42.8843,
         "category": "defi",
         "category_label": "DeFi",
         "detail_url": "https://www.coingecko.com/en/coins/uniswap",
@@ -93,7 +93,7 @@
       {
         "symbol": "XMR",
         "name": "Monero",
-        "pct_30d": -38.9524,
+        "pct_30d": -39.8719,
         "category": "l1",
         "category_label": "Layer 1",
         "detail_url": "https://www.coingecko.com/en/coins/monero",
@@ -107,5 +107,5 @@
     ]
   },
   "source_note": "Total market cap and its 1M change come from CoinPaprika global market data and 30-day market-overview history. BTC dominance uses Bitcoin\u2019s market cap vs that CoinPaprika total; its 1M % approximates how that ratio moved using the same total-cap window and BTC\u2019s 30d change from this list. Stablecoin share is stablecoin market cap vs the sum of this top-50 list; its 1M % uses row-level 30d cap changes (approximate). Coin price changes use CoinGecko spot data with CoinCap fallback for rows that do not include a 30-day change.",
-  "key_observations_html": "<div class=\"takeaways\"><ul class=\"crypto-story-callout__list\"><li><strong>Crypto total market cap fell 30.0% over 30D:</strong> Total crypto market cap at $1.79T (30.0% lower over 30D). Related: <a href=\"https://www.theblock.co/learn/campus/crypto-regulation-explained-450172\" target=\"_blank\" rel=\"noopener noreferrer\">Crypto Regulation Explained</a> (The Block).</li><li><strong>Losses broadened among top-50 alts:</strong> 2 names up more than ~0.5%, 33 down more than ~0.5%, and 6 roughly flat out of <strong>41</strong> non-stable coins with a valid 1M % (top-50 table). Related: <a href=\"https://www.theblock.co/news/markets/2026-12-10-bitwise-sees-path-new-crypto-highs-bitcoin-christmas-crash-bets-ease-453364\" target=\"_blank\" rel=\"noopener noreferrer\">Bitwise CIO sees path to new crypto highs as bitcoin Christmas crash bets fall</a> (The Block).</li><li><strong>Regulatory framing still decides product access:</strong> Enforcement and legislation shocks tend to pull risk into majors first, while higher-beta categories retrace until policy clarity returns. Related: <a href=\"https://cointelegraph.com/news/lummis-us-sec-cftc-stalled-clarity-act-regulatory-blueprint?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound\" target=\"_blank\" rel=\"noopener noreferrer\">Lummis says US regulators could use stalled CLARITY Act as regulatory blueprint</a> (CoinTelegraph).</li><li><strong>ETH outpaced BTC over 1M:</strong> about <strong>6.8pp</strong> on spot from the top-50 table. Related: <a href=\"https://www.theblock.co/news/markets/2026-12-10-dormant-bitcoin-whale-moves-28-million-in-btc-for-first-time-in-over-15-years-453214\" target=\"_blank\" rel=\"noopener noreferrer\">Dormant bitcoin whale moves $28 million in BTC for first time in over 15 years</a> (The Block).</li></ul><p class=\"takeaways__note\">Context only\u2014not investment advice. Observations rank the top-50 table and KPI math on this page against recent crypto and ETF headlines. Bullets combine on-page data with recent industry headlines.</p><p class=\"review-note ko-disclaimer\">Key observations are AI generated and should be reviewed for accuracy.</p></div>"
+  "key_observations_html": "<div class=\"takeaways\"><ul class=\"crypto-story-callout__list\"><li><strong>Crypto total market cap fell 30.5% over 30D:</strong> Total crypto market cap at $1.79T (30.5% lower over 30D). Related: <a href=\"https://www.theblock.co/learn/campus/crypto-regulation-explained-450172\" target=\"_blank\" rel=\"noopener noreferrer\">Crypto Regulation Explained</a> (The Block).</li><li><strong>Losses broadened among top-50 alts:</strong> 1 names up more than ~0.5%, 33 down more than ~0.5%, and 7 roughly flat out of <strong>41</strong> non-stable coins with a valid 1M % (top-50 table). Related: <a href=\"https://cointelegraph.com/markets/bitcoin-losses-ai-financing-fears-asian-stocks?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound\" target=\"_blank\" rel=\"noopener noreferrer\">Bitcoin extends losses as AI financing fears hit Asian stocks</a> (CoinTelegraph).</li><li><strong>Regulatory framing still decides product access:</strong> Enforcement and legislation shocks tend to pull risk into majors first, while higher-beta categories retrace until policy clarity returns. Related: <a href=\"https://cointelegraph.com/news/lummis-us-sec-cftc-stalled-clarity-act-regulatory-blueprint?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound\" target=\"_blank\" rel=\"noopener noreferrer\">Lummis says US regulators could use stalled CLARITY Act as regulatory blueprint</a> (CoinTelegraph).</li><li><strong>ETH outpaced BTC over 1M:</strong> about <strong>6.8pp</strong> on spot from the top-50 table. Related: <a href=\"https://www.theblock.co/news/regulation/2026-12-11-fdic-board-approves-final-rule-genius-act-454693\" target=\"_blank\" rel=\"noopener noreferrer\">FDIC board approves final rule implementing GENIUS Act for payment stablecoins</a> (The Block).</li></ul><p class=\"takeaways__note\">Context only\u2014not investment advice. Observations rank the top-50 table and KPI math on this page against recent crypto and ETF headlines. Bullets combine on-page data with recent industry headlines.</p><p class=\"review-note ko-disclaimer\">Key observations are AI generated and should be reviewed for accuracy.</p></div>"
 }
