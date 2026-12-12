@@ -1,53 +1,53 @@
 {
-  "generated_at": "2026-12-11T23:59:02.703274+00:00",
+  "generated_at": "2026-12-12T06:15:15.696720+00:00",
   "source": "CoinPaprika + CoinGecko",
   "error": "",
   "primary": {
     "label": "Total market cap",
-    "value_display": "$1.80T",
+    "value_display": "$1.81T",
     "delta": {
-      "pct": -30.2944,
+      "pct": -29.1321,
       "window": "1M"
     }
   },
   "btc": {
     "label": "BTC price",
-    "value_display": "$46,960",
+    "value_display": "$47,477",
     "delta": {
-      "pct": -37.0426,
+      "pct": -35.5907,
       "window": "1M"
     }
   },
   "eth": {
     "label": "ETH price",
-    "value_display": "$1,449",
+    "value_display": "$1,458",
     "delta": {
-      "pct": -30.1221,
+      "pct": -28.8642,
       "window": "1M"
     }
   },
   "btc_dominance": {
     "label": "BTC dominance",
-    "value_display": "52.6%",
+    "value_display": "52.8%",
     "delta": {
-      "pct": -10.0838,
+      "pct": -9.0345,
       "window": "1M"
     }
   },
   "stablecoin_share": {
     "label": "Stablecoin share",
-    "value_display": "15.5%",
+    "value_display": "15.4%",
     "delta": {
-      "pct": 43.2829,
+      "pct": 40.6686,
       "window": "1M"
     }
   },
   "market_structure": {
-    "btc_dominance_pct": 52.62,
-    "stablecoin_share_top50_pct": 15.54,
-    "top50_market_cap_usd": 1711240981040.0,
-    "stablecoin_market_cap_usd": 265865497647.0,
-    "btc_market_cap_usd": 945100127259.0
+    "btc_dominance_pct": 52.81,
+    "stablecoin_share_top50_pct": 15.43,
+    "top50_market_cap_usd": 1725583650524.0,
+    "stablecoin_market_cap_usd": 266274694112.0,
+    "btc_market_cap_usd": 955442894058.0
   },
   "kpi_window_note": "All % changes in this row are approximately one-month (~30 calendar days). Total market cap from CoinPaprika; BTC dominance and stablecoin share from the top-50 list (CoinGecko, CoinCap fallback).",
   "story_callout": {
@@ -65,7 +65,7 @@
       {
         "symbol": "BTW",
         "name": "Bitway",
-        "pct_30d": 335.7717,
+        "pct_30d": 276.6718,
         "category": "other",
         "category_label": "Other",
         "detail_url": "https://www.coingecko.com/en/coins/bitway",
@@ -79,7 +79,7 @@
       {
         "symbol": "XMR",
         "name": "Monero",
-        "pct_30d": -42.9238,
+        "pct_30d": -41.3282,
         "category": "l1",
         "category_label": "Layer 1",
         "detail_url": "https://www.coingecko.com/en/coins/monero",
@@ -93,7 +93,7 @@
       {
         "symbol": "UNI",
         "name": "Uniswap",
-        "pct_30d": -42.0675,
+        "pct_30d": -39.0474,
         "category": "defi",
         "category_label": "DeFi",
         "detail_url": "https://www.coingecko.com/en/coins/uniswap",
@@ -107,5 +107,5 @@
     ]
   },
   "source_note": "Total market cap and its 1M change come from CoinPaprika global market data and 30-day market-overview history. BTC dominance uses Bitcoin\u2019s market cap vs that CoinPaprika total; its 1M % approximates how that ratio moved using the same total-cap window and BTC\u2019s 30d change from this list. Stablecoin share is stablecoin market cap vs the sum of this top-50 list; its 1M % uses row-level 30d cap changes (approximate). Coin price changes use CoinGecko spot data with CoinCap fallback for rows that do not include a 30-day change.",
-  "key_observations_html": "<div class=\"takeaways\"><ul class=\"crypto-story-callout__list\"><li><strong>Crypto total market cap fell 30.3% over 30D:</strong> Total crypto market cap at $1.80T (30.3% lower over 30D). Related: <a href=\"https://cointelegraph.com/news/blockchaincom-secures-nigerian-sec-registration?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound\" target=\"_blank\" rel=\"noopener noreferrer\">Blockchain.com among first crypto exchanges registered by Nigerian SEC</a> (CoinTelegraph).</li><li><strong>Losses broadened among top-50 alts:</strong> 2 names up more than ~0.5%, 33 down more than ~0.5%, and 6 roughly flat out of <strong>41</strong> non-stable coins with a valid 1M % (top-50 table). Related: <a href=\"https://cointelegraph.com/markets/bitcoin-losses-ai-financing-fears-asian-stocks?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound\" target=\"_blank\" rel=\"noopener noreferrer\">Bitcoin extends losses as AI financing fears hit Asian stocks</a> (CoinTelegraph).</li><li><strong>Regulatory framing still decides product access:</strong> Enforcement and legislation shocks tend to pull risk into majors first, while higher-beta categories retrace until policy clarity returns. Related: <a href=\"https://www.theblock.co/news/markets/2026-12-11-goldman-sachs-drops-plans-bitcoin-premium-income-etf-after-neos-acquisition-454762\" target=\"_blank\" rel=\"noopener noreferrer\">Goldman Sachs drops plans for Bitcoin Premium Income ETF after NEOS acquisition</a> (The Block).</li><li><strong>Listed ETF flows remain the cleanest demand gauge:</strong> Listed-product demand usually hits Bitcoin first, then filters into broader market beta if primary-market creations stay firm. Related: <a href=\"https://cointelegraph.com/news/triple-leveraged-bitcoin-etf-sheds-first-day-trading?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound\" target=\"_blank\" rel=\"noopener noreferrer\">Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading</a> (CoinTelegraph).</li></ul><p class=\"takeaways__note\">Context only\u2014not investment advice. Observations rank the top-50 table and KPI math on this page against recent crypto and ETF headlines. Bullets combine on-page data with recent industry headlines.</p><p class=\"review-note ko-disclaimer\">Key observations are AI generated and should be reviewed for accuracy.</p></div>"
+  "key_observations_html": "<div class=\"takeaways\"><ul class=\"crypto-story-callout__list\"><li><strong>Crypto total market cap fell 29.1% over 30D:</strong> Total crypto market cap at $1.81T (29.1% lower over 30D). Related: <a href=\"https://cointelegraph.com/news/blockchaincom-secures-nigerian-sec-registration?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound\" target=\"_blank\" rel=\"noopener noreferrer\">Blockchain.com among first crypto exchanges registered by Nigerian SEC</a> (CoinTelegraph).</li><li><strong>Losses broadened among top-50 alts:</strong> 2 names up more than ~0.5%, 33 down more than ~0.5%, and 6 roughly flat out of <strong>41</strong> non-stable coins with a valid 1M % (top-50 table). Related: <a href=\"https://cointelegraph.com/markets/bitcoin-losses-ai-financing-fears-asian-stocks?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound\" target=\"_blank\" rel=\"noopener noreferrer\">Bitcoin extends losses as AI financing fears hit Asian stocks</a> (CoinTelegraph).</li><li><strong>Regulatory framing still decides product access:</strong> Enforcement and legislation shocks tend to pull risk into majors first, while higher-beta categories retrace until policy clarity returns. Related: <a href=\"https://www.theblock.co/news/markets/2026-12-11-goldman-sachs-drops-plans-bitcoin-premium-income-etf-after-neos-acquisition-454762\" target=\"_blank\" rel=\"noopener noreferrer\">Goldman Sachs drops plans for Bitcoin Premium Income ETF after NEOS acquisition</a> (The Block).</li><li><strong>Listed ETF flows remain the cleanest demand gauge:</strong> Listed-product demand usually hits Bitcoin first, then filters into broader market beta if primary-market creations stay firm. Related: <a href=\"https://cointelegraph.com/news/triple-leveraged-bitcoin-etf-sheds-first-day-trading?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound\" target=\"_blank\" rel=\"noopener noreferrer\">Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading</a> (CoinTelegraph).</li></ul><p class=\"takeaways__note\">Context only\u2014not investment advice. Observations rank the top-50 table and KPI math on this page against recent crypto and ETF headlines. Bullets combine on-page data with recent industry headlines.</p><p class=\"review-note ko-disclaimer\">Key observations are AI generated and should be reviewed for accuracy.</p></div>"
 }
