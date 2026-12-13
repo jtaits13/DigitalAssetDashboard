@@ -12,6 +12,7 @@ if str(ROOT) not in sys.path:
 
 from newsletter_weekly_charts import (
     _series_lag_issue,
+    _sum_aligned_protocol_days,
     _weekly_points_from_daily,
     _with_previous_series,
     chart_plot_points,
@@ -91,6 +92,27 @@ def test_monday_value_is_that_day_and_series_ends_on_latest_day() -> None:
     assert out[-1]["week_end"] == "2026-11-01"
 
 
+def test_rwa_sum_carries_forward_a_partial_latest_day() -> None:
+    series = [
+        {date(2026, 11, 30): 100.0, date(2026, 12, 7): 110.0},
+        {date(2026, 11, 30): 50.0, date(2026, 12, 7): 55.0},
+        {date(2026, 11, 30): 1000.0, date(2026, 12, 6): 1000.0},
+    ]
+    out = _sum_aligned_protocol_days(series, date(2026, 12, 7))
+    assert out[date(2026, 11, 30)] == 1150.0
+    assert out[date(2026, 12, 7)] == 1165.0
+
+
+def test_rwa_sum_drops_a_day_when_a_protocol_gap_is_too_long() -> None:
+    series = [
+        {date(2026, 11, 30): 100.0, date(2026, 12, 7): 110.0},
+        {date(2026, 11, 30): 1000.0},
+    ]
+    out = _sum_aligned_protocol_days(series, date(2026, 12, 7))
+    assert out[date(2026, 11, 30)] == 1100.0
+    assert date(2026, 12, 7) not in out
+
+
 def test_tmmf_chart_is_one_month_and_weekly() -> None:
     series = {
         "points": [
@@ -117,5 +139,7 @@ if __name__ == "__main__":
     test_live_miss_reuses_last_week_and_flags()
     test_fresh_live_series_has_no_flag()
     test_monday_value_is_that_day_and_series_ends_on_latest_day()
+    test_rwa_sum_carries_forward_a_partial_latest_day()
+    test_rwa_sum_drops_a_day_when_a_protocol_gap_is_too_long()
     test_tmmf_chart_is_one_month_and_weekly()
     print("test_newsletter_chart_refresh: ok")

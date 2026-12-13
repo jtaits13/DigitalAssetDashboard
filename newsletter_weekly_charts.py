@@ -5,7 +5,7 @@ committed series is reused and a do-not-send issue is raised.
 
 - TMMF: freeze printed RWA.xyz figures. The chart shows the last 30 days, one dot per saved week.
 - Stablecoins: DefiLlama circulating USD on each Monday, plus the latest day.
-- RWA chart: DefiLlama largest-protocol TVL on each Monday, plus the latest day. Headline KPI is RWA.xyz distributed asset value.
+- RWA chart: DefiLlama largest-protocol TVL on each Monday, plus the latest day once every selected protocol has a reading. A missing candle is carried forward for up to 2 days so a new UTC day does not print a partial sum. Headline KPI is RWA.xyz distributed asset value.
 - Crypto: CoinPaprika total market cap on each Monday, plus the latest day.
 - U.S. crypto ETPs: Yahoo-scaled AUM on each weekly bar, plus the latest reported level.
 
@@ -53,6 +53,9 @@ CHART_MAX_LAG_DAYS = {
 }
 _CHART_ISSUES: list[str] = []
 RWA_LLAMA_TOP_N = 20
+# A protocol that has not published the newest daily candle yet keeps its last
+# value this many days. Longer gaps drop the day instead of shrinking the sum.
+RWA_TVL_CARRY_FORWARD_DAYS = 2
 # Recovered curated TMMF totals: git dashboard exports, plus Wayback copies of
 # app.rwa.xyz/treasuries (same fund allowlist). Archive timestamps: 20260727104342,
 # 20260731124452, 20260805094824.
@@ -737,6 +740,56 @@ def _fetch_protocol_tvl_days(slug: str) -> list[tuple[date, float]]:
     return list(by_day.items())
 
 
+def _protocol_value_on(
+    series: dict[date, float],
+    day: date,
+    *,
+    carry_days: int,
+) -> float | None:
+    """Value on ``day``, or the latest reading within ``carry_days`` before it."""
+    if day in series:
+        return series[day]
+    prior = [d for d in series if d < day and (day - d).days <= carry_days]
+    if not prior:
+        return None
+    return series[max(prior)]
+
+
+def _sum_aligned_protocol_days(
+    series_list: list[dict[date, float]],
+    week_end: date,
+    *,
+    carry_days: int = RWA_TVL_CARRY_FORWARD_DAYS,
+) -> dict[date, float]:
+    """Sum protocol TVL only on days when every series can contribute.
+
+    DefiLlama daily candles do not roll at the same moment. Adding whatever
+    has already published the newest calendar day drops the protocols still on
+    yesterday and prints a false decline. Those protocols keep their last
+    value for up to ``carry_days``. A longer gap omits the day.
+    """
+    usable: list[dict[date, float]] = []
+    for series in series_list:
+        clipped = {d: v for d, v in series.items() if d <= week_end and v > 0}
+        if clipped:
+            usable.append(clipped)
+    if not usable:
+        return {}
+    out: dict[date, float] = {}
+    for day in sorted({d for series in usable for d in series}):
+        total = 0.0
+        complete = True
+        for series in usable:
+            value = _protocol_value_on(series, day, carry_days=carry_days)
+            if value is None:
+                complete = False
+                break
+            total += value
+        if complete:
+            out[day] = total
+    return out
+
+
 def _defillama_rwa_weekly_series(week_end: date) -> dict[str, Any]:
     resp = requests.get(DEFILLAMA_PROTOCOLS_URL, headers=_llama_headers(), timeout=40)
     resp.raise_for_status()
@@ -750,7 +803,7 @@ def _defillama_rwa_weekly_series(week_end: date) -> dict[str, Any]:
     ]
     rwa.sort(key=lambda p: float(p.get("tvl") or 0), reverse=True)
     slugs = [str(p.get("slug")) for p in rwa[:RWA_LLAMA_TOP_N]]
-    by_day: dict[date, float] = {}
+    series_list: list[dict[date, float]] = []
     with ThreadPoolExecutor(max_workers=8) as pool:
         futs = [pool.submit(_fetch_protocol_tvl_days, slug) for slug in slugs]
         for fut in as_completed(futs):
@@ -758,10 +811,8 @@ def _defillama_rwa_weekly_series(week_end: date) -> dict[str, Any]:
                 days = fut.result()
             except (requests.RequestException, ValueError, json.JSONDecodeError):
                 continue
-            for day, value in days:
-                if day > week_end:
-                    continue
-                by_day[day] = by_day.get(day, 0.0) + value
+            series_list.append({day: value for day, value in days})
+    by_day = _sum_aligned_protocol_days(series_list, week_end)
     return {
         "title": "Largest RWA protocol TVL",
         "unit": "usd",
