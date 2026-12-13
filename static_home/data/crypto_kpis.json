@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-12T22:46:57.197889+00:00",
+  "generated_at": "2026-12-13T04:59:40.913936+00:00",
   "source": "CoinPaprika + CoinGecko",
   "error": "",
   "primary": {
     "label": "Total market cap",
-    "value_display": "$1.82T",
+    "value_display": "$1.83T",
     "delta": {
-      "pct": -27.1625,
+      "pct": -24.729,
       "window": "1M"
     }
   },
   "btc": {
     "label": "BTC price",
-    "value_display": "$48,060",
+    "value_display": "$48,083",
     "delta": {
-      "pct": -32.7442,
+      "pct": -31.678,
       "window": "1M"
     }
   },
   "eth": {
     "label": "ETH price",
-    "value_display": "$1,469",
+    "value_display": "$1,475",
     "delta": {
-      "pct": -27.1508,
+      "pct": -26.0539,
       "window": "1M"
     }
   },
@@ -30,7 +30,7 @@
     "label": "BTC dominance",
     "value_display": "53.0%",
     "delta": {
-      "pct": -7.8585,
+      "pct": -9.3812,
       "window": "1M"
     }
   },
@@ -38,16 +38,16 @@
     "label": "Stablecoin share",
     "value_display": "15.3%",
     "delta": {
-      "pct": 36.1301,
+      "pct": 34.3573,
       "window": "1M"
     }
   },
   "market_structure": {
-    "btc_dominance_pct": 53.03,
-    "stablecoin_share_top50_pct": 15.3,
-    "top50_market_cap_usd": 1740454792723.0,
-    "stablecoin_market_cap_usd": 266340329769.0,
-    "btc_market_cap_usd": 967183829761.0
+    "btc_dominance_pct": 52.98,
+    "stablecoin_share_top50_pct": 15.28,
+    "top50_market_cap_usd": 1742777490488.0,
+    "stablecoin_market_cap_usd": 266307077373.0,
+    "btc_market_cap_usd": 967640434994.0
   },
   "kpi_window_note": "All % changes in this row are approximately one-month (~30 calendar days). Total market cap from CoinPaprika; BTC dominance and stablecoin share from the top-50 list (CoinGecko, CoinCap fallback).",
   "story_callout": {
@@ -65,7 +65,7 @@
       {
         "symbol": "BTW",
         "name": "Bitway",
-        "pct_30d": 353.1447,
+        "pct_30d": 379.827,
         "category": "other",
         "category_label": "Other",
         "detail_url": "https://www.coingecko.com/en/coins/bitway",
@@ -79,7 +79,7 @@
       {
         "symbol": "XMR",
         "name": "Monero",
-        "pct_30d": -38.4277,
+        "pct_30d": -36.5256,
         "category": "l1",
         "category_label": "Layer 1",
         "detail_url": "https://www.coingecko.com/en/coins/monero",
@@ -93,7 +93,7 @@
       {
         "symbol": "UNI",
         "name": "Uniswap",
-        "pct_30d": -36.594,
+        "pct_30d": -33.5558,
         "category": "defi",
         "category_label": "DeFi",
         "detail_url": "https://www.coingecko.com/en/coins/uniswap",
@@ -107,5 +107,5 @@
     ]
   },
   "source_note": "Total market cap and its 1M change come from CoinPaprika global market data and 30-day market-overview history. BTC dominance uses Bitcoin\u2019s market cap vs that CoinPaprika total; its 1M % approximates how that ratio moved using the same total-cap window and BTC\u2019s 30d change from this list. Stablecoin share is stablecoin market cap vs the sum of this top-50 list; its 1M % uses row-level 30d cap changes (approximate). Coin price changes use CoinGecko spot data with CoinCap fallback for rows that do not include a 30-day change.",
-  "key_observations_html": "<div class=\"takeaways\"><ul class=\"crypto-story-callout__list\"><li><strong>Crypto total market cap fell 27.2% over 30D:</strong> Total crypto market cap at $1.82T (27.2% lower over 30D). Related: <a href=\"https://cointelegraph.com/news/blockchaincom-secures-nigerian-sec-registration?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound\" target=\"_blank\" rel=\"noopener noreferrer\">Blockchain.com among first crypto exchanges registered by Nigerian SEC</a> (CoinTelegraph).</li><li><strong>Losses broadened among top-50 alts:</strong> 3 names up more than ~0.5%, 32 down more than ~0.5%, and 6 roughly flat out of <strong>41</strong> non-stable coins with a valid 1M % (top-50 table). Related: <a href=\"https://cointelegraph.com/markets/bitcoin-losses-ai-financing-fears-asian-stocks?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound\" target=\"_blank\" rel=\"noopener noreferrer\">Bitcoin extends losses as AI financing fears hit Asian stocks</a> (CoinTelegraph).</li><li><strong>Regulatory framing still decides product access:</strong> Enforcement and legislation shocks tend to pull risk into majors first, while higher-beta categories retrace until policy clarity returns. Related: <a href=\"https://www.theblock.co/news/markets/2026-12-11-goldman-sachs-drops-plans-bitcoin-premium-income-etf-after-neos-acquisition-454762\" target=\"_blank\" rel=\"noopener noreferrer\">Goldman Sachs drops plans for Bitcoin Premium Income ETF after NEOS acquisition</a> (The Block).</li><li><strong>Listed ETF flows remain the cleanest demand gauge:</strong> Listed-product demand usually hits Bitcoin first, then filters into broader market beta if primary-market creations stay firm. Related: <a href=\"https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042\" target=\"_blank\" rel=\"noopener noreferrer\">Bitcoin ETFs snap six-week outflow streak with $571 million weekly inflow, despite Friday losses</a> (The Block).</li></ul><p class=\"takeaways__note\">Context only\u2014not investment advice. Observations rank the top-50 table and KPI math on this page against recent crypto and ETF headlines. Bullets combine on-page data with recent industry headlines.</p><p class=\"review-note ko-disclaimer\">Key observations are AI generated and should be reviewed for accuracy.</p></div>"
+  "key_observations_html": "<div class=\"takeaways\"><ul class=\"crypto-story-callout__list\"><li><strong>Crypto total market cap fell 24.7% over 30D:</strong> Total crypto market cap at $1.83T (24.7% lower over 30D). Related: <a href=\"https://cointelegraph.com/news/blockchaincom-secures-nigerian-sec-registration?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound\" target=\"_blank\" rel=\"noopener noreferrer\">Blockchain.com among first crypto exchanges registered by Nigerian SEC</a> (CoinTelegraph).</li><li><strong>Losses broadened among top-50 alts:</strong> 3 names up more than ~0.5%, 32 down more than ~0.5%, and 6 roughly flat out of <strong>41</strong> non-stable coins with a valid 1M % (top-50 table). Related: <a href=\"https://cointelegraph.com/markets/bitcoin-losses-ai-financing-fears-asian-stocks?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound\" target=\"_blank\" rel=\"noopener noreferrer\">Bitcoin extends losses as AI financing fears hit Asian stocks</a> (CoinTelegraph).</li><li><strong>Regulatory framing still decides product access:</strong> Enforcement and legislation shocks tend to pull risk into majors first, while higher-beta categories retrace until policy clarity returns. Related: <a href=\"https://www.theblock.co/news/markets/2026-12-11-goldman-sachs-drops-plans-bitcoin-premium-income-etf-after-neos-acquisition-454762\" target=\"_blank\" rel=\"noopener noreferrer\">Goldman Sachs drops plans for Bitcoin Premium Income ETF after NEOS acquisition</a> (The Block).</li><li><strong>Listed ETF flows remain the cleanest demand gauge:</strong> Listed-product demand usually hits Bitcoin first, then filters into broader market beta if primary-market creations stay firm. Related: <a href=\"https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042\" target=\"_blank\" rel=\"noopener noreferrer\">Bitcoin ETFs snap six-week outflow streak with $571 million weekly inflow, despite Friday losses</a> (The Block).</li></ul><p class=\"takeaways__note\">Context only\u2014not investment advice. Observations rank the top-50 table and KPI math on this page against recent crypto and ETF headlines. Bullets combine on-page data with recent industry headlines.</p><p class=\"review-note ko-disclaimer\">Key observations are AI generated and should be reviewed for accuracy.</p></div>"
 }
