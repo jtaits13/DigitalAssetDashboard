@@ -1,36 +1,36 @@
 {
-  "generated_at": "2026-12-15T02:46:44.496772+00:00",
+  "generated_at": "2026-12-15T10:24:36.997697+00:00",
   "source": "CoinPaprika + CoinGecko",
   "error": "",
   "primary": {
     "label": "Total market cap",
-    "value_display": "$1.75T",
+    "value_display": "$1.74T",
     "delta": {
-      "pct": -23.781,
+      "pct": -25.4757,
       "window": "1M"
     }
   },
   "btc": {
     "label": "BTC price",
-    "value_display": "$45,414",
+    "value_display": "$45,123",
     "delta": {
-      "pct": -28.2269,
+      "pct": -31.0213,
       "window": "1M"
     }
   },
   "eth": {
     "label": "ETH price",
-    "value_display": "$1,386",
+    "value_display": "$1,380",
     "delta": {
-      "pct": -20.2282,
+      "pct": -24.0753,
       "window": "1M"
     }
   },
   "btc_dominance": {
     "label": "BTC dominance",
-    "value_display": "52.2%",
+    "value_display": "52.1%",
     "delta": {
-      "pct": -5.6161,
+      "pct": -8.2988,
       "window": "1M"
     }
   },
@@ -38,16 +38,16 @@
     "label": "Stablecoin share",
     "value_display": "16.1%",
     "delta": {
-      "pct": 27.6801,
+      "pct": 32.1584,
       "window": "1M"
     }
   },
   "market_structure": {
-    "btc_dominance_pct": 52.2,
-    "stablecoin_share_top50_pct": 16.06,
-    "top50_market_cap_usd": 1665930337765.0,
-    "stablecoin_market_cap_usd": 267585310083.0,
-    "btc_market_cap_usd": 913927845153.0
+    "btc_dominance_pct": 52.11,
+    "stablecoin_share_top50_pct": 16.05,
+    "top50_market_cap_usd": 1657590067983.0,
+    "stablecoin_market_cap_usd": 265996522365.0,
+    "btc_market_cap_usd": 908063059543.0
   },
   "kpi_window_note": "All % changes in this row are approximately one-month (~30 calendar days). Total market cap from CoinPaprika; BTC dominance and stablecoin share from the top-50 list (CoinGecko, CoinCap fallback).",
   "story_callout": {
@@ -65,7 +65,7 @@
       {
         "symbol": "BTW",
         "name": "Bitway",
-        "pct_30d": 452.4158,
+        "pct_30d": 515.9164,
         "category": "other",
         "category_label": "Other",
         "detail_url": "https://www.coingecko.com/en/coins/bitway",
@@ -77,23 +77,9 @@
         }
       },
       {
-        "symbol": "GRAM",
-        "name": "Gram (prev. Toncoin)",
-        "pct_30d": -29.3287,
-        "category": "other",
-        "category_label": "Other",
-        "detail_url": "https://www.coingecko.com/en/coins/the-open-network",
-        "direction": "down",
-        "context": {
-          "title": "Bitcoin Mining Revenue Hits Historic Low, Raising Fears of Fresh BTC Sell-Off - Bitcoin News",
-          "source": "Google News",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOc0dPSGVyV1dlWFRBaFdoQlVvVVBWXzN2WE54X2gxWGlMOFMxRXdfNVRLUjI4V0NUNEtPX2toWnIyMll5Zy1iVDNUREUyVzhuUHY0QVF0cXN3QjdEajR2aldFZWZfdUVLbnRkV18yMk1sWVNsZExHVUkzOGxBTnlyREVuWmJocHh6TEE0eWFLdUxHS1JVU2JXdUxMX05rWU9uYUNiMVJQQTlRQQ?oc=5"
-        }
-      },
-      {
         "symbol": "BTC",
         "name": "Bitcoin",
-        "pct_30d": -28.2269,
+        "pct_30d": -31.0213,
         "category": "l1",
         "category_label": "Layer 1",
         "detail_url": "https://www.coingecko.com/en/coins/bitcoin",
@@ -103,9 +89,23 @@
           "source": "Decrypt",
           "link": "https://decrypt.co/385103/looksmaxxing-influencer-clavicular-bitcoin-satoshi-nakamoto"
         }
+      },
+      {
+        "symbol": "ZEC",
+        "name": "Zcash",
+        "pct_30d": -30.9895,
+        "category": "l1",
+        "category_label": "Layer 1",
+        "detail_url": "https://www.coingecko.com/en/coins/zcash",
+        "direction": "down",
+        "context": {
+          "title": "Zcash Activates Quantum-Resistant Signatures on Testnet as Mainnet Upgrade Nears",
+          "source": "Decrypt",
+          "link": "https://decrypt.co/385001/zcash-activates-quantum-resistant-signatures-on-testnet-as-mainnet-upgrade-nears"
+        }
       }
     ]
   },
   "source_note": "Total market cap and its 1M change come from CoinPaprika global market data and 30-day market-overview history. BTC dominance uses Bitcoin\u2019s market cap vs that CoinPaprika total; its 1M % approximates how that ratio moved using the same total-cap window and BTC\u2019s 30d change from this list. Stablecoin share is stablecoin market cap vs the sum of this top-50 list; its 1M % uses row-level 30d cap changes (approximate). Coin price changes use CoinGecko spot data with CoinCap fallback for rows that do not include a 30-day change.",
-  "key_observations_html": "<div class=\"takeaways\"><ul class=\"crypto-story-callout__list\"><li><strong>Crypto total market cap fell 23.8% over 30D:</strong> Total crypto market cap at $1.75T (23.8% lower over 30D). Related: <a href=\"https://cointelegraph.com/news/bitwise-crypto-etps-italy-retail-market?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound\" target=\"_blank\" rel=\"noopener noreferrer\">Bitwise lines up 10 crypto ETPs for Italy\u2019s retail market</a> (CoinTelegraph).</li><li><strong>Losses broadened among top-50 alts:</strong> 2 names up more than ~0.5%, 32 down more than ~0.5%, and 6 roughly flat out of <strong>40</strong> non-stable coins with a valid 1M % (top-50 table). Related: <a href=\"https://www.theblock.co/news/business/2026-12-14-dots-dont-panic-michael-saylor-strategy-bitcoin-ends-nine-week-losing-streak-455132\" target=\"_blank\" rel=\"noopener noreferrer\">\u2018Dots don\u2019t panic\u2019: Michael Saylor\u2019s Strategy acquires another 500 bitcoin for $24 million as BTC ends nine-week losing streak</a> (The Block).</li><li><strong>Regulatory framing still decides product access:</strong> Enforcement and legislation shocks tend to pull risk into majors first, while higher-beta categories retrace until policy clarity returns. Related: <a href=\"https://cointelegraph.com/news/us-regulator-occ-genius-act-stablecoin-licensing-new-rules?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound\" target=\"_blank\" rel=\"noopener noreferrer\">US regulator kicks off stablecoin licensing under new federal rules</a> (CoinTelegraph).</li><li><strong>Listed ETF flows remain the cleanest demand gauge:</strong> Listed-product demand usually hits Bitcoin first, then filters into broader market beta if primary-market creations stay firm. Related: <a href=\"https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042\" target=\"_blank\" rel=\"noopener noreferrer\">Bitcoin ETFs snap six-week outflow streak with $571 million weekly inflow, despite Friday losses</a> (The Block).</li></ul><p class=\"takeaways__note\">Context only\u2014not investment advice. Observations rank the top-50 table and KPI math on this page against recent crypto and ETF headlines. Bullets combine on-page data with recent industry headlines.</p><p class=\"review-note ko-disclaimer\">Key observations are AI generated and should be reviewed for accuracy.</p></div>"
+  "key_observations_html": "<div class=\"takeaways\"><ul class=\"crypto-story-callout__list\"><li><strong>Crypto total market cap fell 25.5% over 30D:</strong> Total crypto market cap at $1.74T (25.5% lower over 30D). Related: <a href=\"https://cointelegraph.com/news/bitwise-crypto-etps-italy-retail-market?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound\" target=\"_blank\" rel=\"noopener noreferrer\">Bitwise lines up 10 crypto ETPs for Italy\u2019s retail market</a> (CoinTelegraph).</li><li><strong>Losses broadened among top-50 alts:</strong> 2 names up more than ~0.5%, 33 down more than ~0.5%, and 6 roughly flat out of <strong>41</strong> non-stable coins with a valid 1M % (top-50 table). Related: <a href=\"https://www.theblock.co/news/business/2026-12-14-dots-dont-panic-michael-saylor-strategy-bitcoin-ends-nine-week-losing-streak-455132\" target=\"_blank\" rel=\"noopener noreferrer\">\u2018Dots don\u2019t panic\u2019: Michael Saylor\u2019s Strategy acquires another 500 bitcoin for $24 million as BTC ends nine-week losing streak</a> (The Block).</li><li><strong>Market-structure signals still separate Bitcoin-led from alt-led tapes:</strong> Bitcoin-led tapes usually concentrate gains in majors, while alt-led breadth shows up as wider category participation across the top-50. Related: <a href=\"https://cointelegraph.com/news/coalition-of-24-us-states-sue-to-block-cftcs-new-prediction-market-rule?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound\" target=\"_blank\" rel=\"noopener noreferrer\">US states sue to block CFTC\u2019s new prediction market rule</a> (CoinTelegraph).</li><li><strong>Regulatory framing still decides product access:</strong> Enforcement and legislation shocks tend to pull risk into majors first, while higher-beta categories retrace until policy clarity returns. Related: <a href=\"https://www.theblock.co/news/business/2026-12-15-circle-march-2027-deadline-quantum-safe-455418\" target=\"_blank\" rel=\"noopener noreferrer\">Circle sets March 2027 target to make USDC, core product keys quantum-safe</a> (The Block).</li></ul><p class=\"takeaways__note\">Context only\u2014not investment advice. Observations rank the top-50 table and KPI math on this page against recent crypto and ETF headlines. Bullets combine on-page data with recent industry headlines.</p><p class=\"review-note ko-disclaimer\">Key observations are AI generated and should be reviewed for accuracy.</p></div>"
 }
