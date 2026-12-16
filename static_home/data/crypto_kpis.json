@@ -1,53 +1,53 @@
 {
-  "generated_at": "2026-12-16T17:40:06.087093+00:00",
+  "generated_at": "2026-12-16T21:29:32.581229+00:00",
   "source": "CoinPaprika + CoinGecko",
   "error": "",
   "primary": {
     "label": "Total market cap",
-    "value_display": "$1.68T",
+    "value_display": "$1.71T",
     "delta": {
-      "pct": -27.0438,
+      "pct": -26.0489,
       "window": "1M"
     }
   },
   "btc": {
     "label": "BTC price",
-    "value_display": "$42,831",
+    "value_display": "$43,975",
     "delta": {
-      "pct": -33.579,
+      "pct": -32.6358,
       "window": "1M"
     }
   },
   "eth": {
     "label": "ETH price",
-    "value_display": "$1,314",
+    "value_display": "$1,351",
     "delta": {
-      "pct": -27.9772,
+      "pct": -25.7297,
       "window": "1M"
     }
   },
   "btc_dominance": {
     "label": "BTC dominance",
-    "value_display": "51.4%",
+    "value_display": "51.7%",
     "delta": {
-      "pct": -9.0085,
+      "pct": -9.1296,
       "window": "1M"
     }
   },
   "stablecoin_share": {
     "label": "Stablecoin share",
-    "value_display": "16.6%",
+    "value_display": "16.3%",
     "delta": {
-      "pct": 35.8765,
+      "pct": 34.427,
       "window": "1M"
     }
   },
   "market_structure": {
-    "btc_dominance_pct": 51.35,
-    "stablecoin_share_top50_pct": 16.63,
-    "top50_market_cap_usd": 1596978938051.0,
-    "stablecoin_market_cap_usd": 265559909736.0,
-    "btc_market_cap_usd": 861956451639.0
+    "btc_dominance_pct": 51.69,
+    "stablecoin_share_top50_pct": 16.31,
+    "top50_market_cap_usd": 1628112216964.0,
+    "stablecoin_market_cap_usd": 265546055568.0,
+    "btc_market_cap_usd": 884965216092.0
   },
   "kpi_window_note": "All % changes in this row are approximately one-month (~30 calendar days). Total market cap from CoinPaprika; BTC dominance and stablecoin share from the top-50 list (CoinGecko, CoinCap fallback).",
   "story_callout": {
@@ -65,7 +65,7 @@
       {
         "symbol": "BTW",
         "name": "Bitway",
-        "pct_30d": 711.9312,
+        "pct_30d": 792.9186,
         "category": "other",
         "category_label": "Other",
         "detail_url": "https://www.coingecko.com/en/coins/bitway",
@@ -79,21 +79,21 @@
       {
         "symbol": "BTC",
         "name": "Bitcoin",
-        "pct_30d": -33.579,
+        "pct_30d": -32.6358,
         "category": "l1",
         "category_label": "Layer 1",
         "detail_url": "https://www.coingecko.com/en/coins/bitcoin",
         "direction": "down",
         "context": {
-          "title": "Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
+          "title": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography\u2014Should Holders Be Worried?",
           "source": "Decrypt",
-          "link": "https://decrypt.co/385229/bitcoin-price-sliding-extreme-fear-crypto-market"
+          "link": "https://decrypt.co/385258/chinese-researcher-uses-openai-attack-bitcoin-cryptography"
         }
       },
       {
         "symbol": "GRAM",
         "name": "Gram (prev. Toncoin)",
-        "pct_30d": -32.5941,
+        "pct_30d": -31.2567,
         "category": "other",
         "category_label": "Other",
         "detail_url": "https://www.coingecko.com/en/coins/the-open-network",
@@ -107,5 +107,5 @@
     ]
   },
   "source_note": "Total market cap and its 1M change come from CoinPaprika global market data and 30-day market-overview history. BTC dominance uses Bitcoin\u2019s market cap vs that CoinPaprika total; its 1M % approximates how that ratio moved using the same total-cap window and BTC\u2019s 30d change from this list. Stablecoin share is stablecoin market cap vs the sum of this top-50 list; its 1M % uses row-level 30d cap changes (approximate). Coin price changes use CoinGecko spot data with CoinCap fallback for rows that do not include a 30-day change.",
-  "key_observations_html": "<div class=\"takeaways\"><ul class=\"crypto-story-callout__list\"><li><strong>Crypto total market cap fell 27.0% over 30D:</strong> Total crypto market cap at $1.68T (27.0% lower over 30D). Related: <a href=\"https://decrypt.co/385229/bitcoin-price-sliding-extreme-fear-crypto-market\" target=\"_blank\" rel=\"noopener noreferrer\">Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market</a> (Decrypt).</li><li><strong>Losses broadened among top-50 alts:</strong> 2 names up more than ~0.5%, 33 down more than ~0.5%, and 6 roughly flat out of <strong>41</strong> non-stable coins with a valid 1M % (top-50 table). Related: <a href=\"https://www.theblock.co/newsletters/the-daily/2026-12-16-bitcoin-worst-bear-market-since-2015-senators-scrutinize-wlfis-bank-charter-more-crypto-news-455704\" target=\"_blank\" rel=\"noopener noreferrer\">Bitcoin losses point to worst bear market since 2015, senators scrutinize WLFI\u2019s bank charter, and more</a> (The Block).</li><li><strong>Regulatory framing still decides product access:</strong> Enforcement and legislation shocks tend to pull risk into majors first, while higher-beta categories retrace until policy clarity returns. Related: <a href=\"https://cointelegraph.com/news/wisdomtree-gets-sec-no-action-letter-for-tokenized-etf-shares?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound\" target=\"_blank\" rel=\"noopener noreferrer\">WisdomTree secures SEC relief for tokenized ETF shares</a> (CoinTelegraph).</li><li><strong>Listed ETF flows remain the cleanest demand gauge:</strong> Listed-product demand usually hits Bitcoin first, then filters into broader market beta if primary-market creations stay firm. Related: <a href=\"https://www.theblock.co/news/markets/2026-12-16-coinbase-tokenized-blackrock-ishares-etfs-base-455714\" target=\"_blank\" rel=\"noopener noreferrer\">Coinbase launches tokens tracking BlackRock\u2019s IBIT and 10 other iShares ETFs on Base</a> (The Block).</li></ul><p class=\"takeaways__note\">Context only\u2014not investment advice. Observations rank the top-50 table and KPI math on this page against recent crypto and ETF headlines. Bullets combine on-page data with recent industry headlines.</p><p class=\"review-note ko-disclaimer\">Key observations are AI generated and should be reviewed for accuracy.</p></div>"
+  "key_observations_html": "<div class=\"takeaways\"><ul class=\"crypto-story-callout__list\"><li><strong>Crypto total market cap fell 26.0% over 30D:</strong> Total crypto market cap at $1.71T (26.0% lower over 30D). Related: <a href=\"https://cointelegraph.com/news/dutch-senate-passes-tax-reform-keeps-crypto-subject-unrealized-gains-tax?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound\" target=\"_blank\" rel=\"noopener noreferrer\">Dutch Senate passes tax reform, keeps crypto subject to unrealized gains tax</a> (CoinTelegraph).</li><li><strong>Losses broadened among top-50 alts:</strong> 2 names up more than ~0.5%, 33 down more than ~0.5%, and 6 roughly flat out of <strong>41</strong> non-stable coins with a valid 1M % (top-50 table). Related: <a href=\"https://www.theblock.co/newsletters/the-daily/2026-12-16-bitcoin-worst-bear-market-since-2015-senators-scrutinize-wlfis-bank-charter-more-crypto-news-455704\" target=\"_blank\" rel=\"noopener noreferrer\">Bitcoin losses point to worst bear market since 2015, senators scrutinize WLFI\u2019s bank charter, and more</a> (The Block).</li><li><strong>Market-structure signals still separate Bitcoin-led from alt-led tapes:</strong> Bitcoin-led tapes usually concentrate gains in majors, while alt-led breadth shows up as wider category participation across the top-50. Related: <a href=\"https://decrypt.co/385229/bitcoin-price-sliding-extreme-fear-crypto-market\" target=\"_blank\" rel=\"noopener noreferrer\">Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market</a> (Decrypt).</li><li><strong>Regulatory framing still decides product access:</strong> Enforcement and legislation shocks tend to pull risk into majors first, while higher-beta categories retrace until policy clarity returns. Related: <a href=\"https://cointelegraph.com/news/wisdomtree-gets-sec-no-action-letter-for-tokenized-etf-shares?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound\" target=\"_blank\" rel=\"noopener noreferrer\">WisdomTree secures SEC relief for tokenized ETF shares</a> (CoinTelegraph).</li></ul><p class=\"takeaways__note\">Context only\u2014not investment advice. Observations rank the top-50 table and KPI math on this page against recent crypto and ETF headlines. Bullets combine on-page data with recent industry headlines.</p><p class=\"review-note ko-disclaimer\">Key observations are AI generated and should be reviewed for accuracy.</p></div>"
 }
