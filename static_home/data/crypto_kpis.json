@@ -1,53 +1,53 @@
 {
-  "generated_at": "2026-12-16T08:54:40.111965+00:00",
+  "generated_at": "2026-12-16T12:00:11.663924+00:00",
   "source": "CoinPaprika + CoinGecko",
   "error": "",
   "primary": {
     "label": "Total market cap",
-    "value_display": "$1.73T",
+    "value_display": "$1.72T",
     "delta": {
-      "pct": -24.3406,
+      "pct": -24.8068,
       "window": "1M"
     }
   },
   "btc": {
     "label": "BTC price",
-    "value_display": "$44,361",
+    "value_display": "$43,935",
     "delta": {
-      "pct": -31.1548,
+      "pct": -32.0383,
       "window": "1M"
     }
   },
   "eth": {
     "label": "ETH price",
-    "value_display": "$1,383",
+    "value_display": "$1,375",
     "delta": {
-      "pct": -23.2186,
+      "pct": -23.9294,
       "window": "1M"
     }
   },
   "btc_dominance": {
     "label": "BTC dominance",
-    "value_display": "51.6%",
+    "value_display": "51.5%",
     "delta": {
-      "pct": -8.9122,
+      "pct": -9.5789,
       "window": "1M"
     }
   },
   "stablecoin_share": {
     "label": "Stablecoin share",
-    "value_display": "16.2%",
+    "value_display": "16.3%",
     "delta": {
-      "pct": 31.8015,
+      "pct": 32.9564,
       "window": "1M"
     }
   },
   "market_structure": {
-    "btc_dominance_pct": 51.63,
-    "stablecoin_share_top50_pct": 16.16,
-    "top50_market_cap_usd": 1644432968867.0,
-    "stablecoin_market_cap_usd": 265808015799.0,
-    "btc_market_cap_usd": 892739936406.0
+    "btc_dominance_pct": 51.49,
+    "stablecoin_share_top50_pct": 16.27,
+    "top50_market_cap_usd": 1633503868738.0,
+    "stablecoin_market_cap_usd": 265747346797.0,
+    "btc_market_cap_usd": 884382602815.0
   },
   "kpi_window_note": "All % changes in this row are approximately one-month (~30 calendar days). Total market cap from CoinPaprika; BTC dominance and stablecoin share from the top-50 list (CoinGecko, CoinCap fallback).",
   "story_callout": {
@@ -65,7 +65,7 @@
       {
         "symbol": "BTW",
         "name": "Bitway",
-        "pct_30d": 758.3913,
+        "pct_30d": 830.56,
         "category": "other",
         "category_label": "Other",
         "detail_url": "https://www.coingecko.com/en/coins/bitway",
@@ -79,7 +79,7 @@
       {
         "symbol": "GRAM",
         "name": "Gram (prev. Toncoin)",
-        "pct_30d": -32.5607,
+        "pct_30d": -32.7232,
         "category": "other",
         "category_label": "Other",
         "detail_url": "https://www.coingecko.com/en/coins/the-open-network",
@@ -93,7 +93,7 @@
       {
         "symbol": "BTC",
         "name": "Bitcoin",
-        "pct_30d": -31.1548,
+        "pct_30d": -32.0383,
         "category": "l1",
         "category_label": "Layer 1",
         "detail_url": "https://www.coingecko.com/en/coins/bitcoin",
@@ -107,5 +107,5 @@
     ]
   },
   "source_note": "Total market cap and its 1M change come from CoinPaprika global market data and 30-day market-overview history. BTC dominance uses Bitcoin\u2019s market cap vs that CoinPaprika total; its 1M % approximates how that ratio moved using the same total-cap window and BTC\u2019s 30d change from this list. Stablecoin share is stablecoin market cap vs the sum of this top-50 list; its 1M % uses row-level 30d cap changes (approximate). Coin price changes use CoinGecko spot data with CoinCap fallback for rows that do not include a 30-day change.",
-  "key_observations_html": "<div class=\"takeaways\"><ul class=\"crypto-story-callout__list\"><li><strong>Crypto total market cap fell 24.3% over 30D:</strong> Total crypto market cap at $1.73T (24.3% lower over 30D). Related: <a href=\"https://www.theblock.co/newsletters/the-daily/2026-12-16-bitcoin-worst-bear-market-since-2015-senators-scrutinize-wlfis-bank-charter-more-crypto-news-455704\" target=\"_blank\" rel=\"noopener noreferrer\">Bitcoin losses point to worst bear market since 2015, senators scrutinize WLFI\u2019s bank charter, and more</a> (The Block).</li><li><strong>Losses broadened among top-50 alts:</strong> 2 names up more than ~0.5%, 33 down more than ~0.5%, and 6 roughly flat out of <strong>41</strong> non-stable coins with a valid 1M % (top-50 table). Related: <a href=\"https://cointelegraph.com/news/perpetuals-crypto-trading-losses-with-mandatory-stop-loss-contracts?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound\" target=\"_blank\" rel=\"noopener noreferrer\">Perpetuals targets perps trading losses with mandatory stop-loss contracts</a> (CoinTelegraph).</li><li><strong>Market-structure signals still separate Bitcoin-led from alt-led tapes:</strong> Bitcoin-led tapes usually concentrate gains in majors, while alt-led breadth shows up as wider category participation across the top-50. Related: <a href=\"https://cointelegraph.com/news/euroclear-french-central-bank-tokenized-debt?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound\" target=\"_blank\" rel=\"noopener noreferrer\">Euroclear, French central bank launch tokenized debt in $322B market</a> (CoinTelegraph).</li><li><strong>Listed ETF flows remain the cleanest demand gauge:</strong> Listed-product demand usually hits Bitcoin first, then filters into broader market beta if primary-market creations stay firm. Related: <a href=\"https://thedefiant.io/converge/tradfi-and-fintech/direxion-files-for-a-pre-ipo-openai-etf-using-futures\" target=\"_blank\" rel=\"noopener noreferrer\">Direxion Files for a Pre-IPO OpenAI ETF Using Futures</a> (The Defiant).</li></ul><p class=\"takeaways__note\">Context only\u2014not investment advice. Observations rank the top-50 table and KPI math on this page against recent crypto and ETF headlines. Bullets combine on-page data with recent industry headlines.</p><p class=\"review-note ko-disclaimer\">Key observations are AI generated and should be reviewed for accuracy.</p></div>"
+  "key_observations_html": "<div class=\"takeaways\"><ul class=\"crypto-story-callout__list\"><li><strong>Crypto total market cap fell 24.8% over 30D:</strong> Total crypto market cap at $1.72T (24.8% lower over 30D). Related: <a href=\"https://www.theblock.co/newsletters/the-daily/2026-12-16-bitcoin-worst-bear-market-since-2015-senators-scrutinize-wlfis-bank-charter-more-crypto-news-455704\" target=\"_blank\" rel=\"noopener noreferrer\">Bitcoin losses point to worst bear market since 2015, senators scrutinize WLFI\u2019s bank charter, and more</a> (The Block).</li><li><strong>Losses broadened among top-50 alts:</strong> 2 names up more than ~0.5%, 33 down more than ~0.5%, and 6 roughly flat out of <strong>41</strong> non-stable coins with a valid 1M % (top-50 table). Related: <a href=\"https://cointelegraph.com/news/perpetuals-crypto-trading-losses-with-mandatory-stop-loss-contracts?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound\" target=\"_blank\" rel=\"noopener noreferrer\">Perpetuals targets perps trading losses with mandatory stop-loss contracts</a> (CoinTelegraph).</li><li><strong>Market-structure signals still separate Bitcoin-led from alt-led tapes:</strong> Bitcoin-led tapes usually concentrate gains in majors, while alt-led breadth shows up as wider category participation across the top-50. Related: <a href=\"https://cointelegraph.com/news/euroclear-french-central-bank-tokenized-debt?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound\" target=\"_blank\" rel=\"noopener noreferrer\">Euroclear, French central bank launch tokenized debt in $322B market</a> (CoinTelegraph).</li><li><strong>Listed ETF flows remain the cleanest demand gauge:</strong> Listed-product demand usually hits Bitcoin first, then filters into broader market beta if primary-market creations stay firm. Related: <a href=\"https://thedefiant.io/converge/tradfi-and-fintech/direxion-files-for-a-pre-ipo-openai-etf-using-futures\" target=\"_blank\" rel=\"noopener noreferrer\">Direxion Files for a Pre-IPO OpenAI ETF Using Futures</a> (The Defiant).</li></ul><p class=\"takeaways__note\">Context only\u2014not investment advice. Observations rank the top-50 table and KPI math on this page against recent crypto and ETF headlines. Bullets combine on-page data with recent industry headlines.</p><p class=\"review-note ko-disclaimer\">Key observations are AI generated and should be reviewed for accuracy.</p></div>"
 }
