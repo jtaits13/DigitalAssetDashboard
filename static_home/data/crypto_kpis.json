@@ -1,53 +1,53 @@
 {
-  "generated_at": "2026-12-18T13:25:38.061957+00:00",
+  "generated_at": "2026-12-18T17:58:53.915153+00:00",
   "source": "CoinPaprika + CoinGecko",
   "error": "",
   "primary": {
     "label": "Total market cap",
-    "value_display": "$1.73T",
+    "value_display": "$1.78T",
     "delta": {
-      "pct": -23.45,
+      "pct": -21.1057,
       "window": "1M"
     }
   },
   "btc": {
     "label": "BTC price",
-    "value_display": "$44,007",
+    "value_display": "$45,686",
     "delta": {
-      "pct": -30.9783,
+      "pct": -27.8646,
       "window": "1M"
     }
   },
   "eth": {
     "label": "ETH price",
-    "value_display": "$1,429",
+    "value_display": "$1,496",
     "delta": {
-      "pct": -20.4602,
+      "pct": -14.9731,
       "window": "1M"
     }
   },
   "btc_dominance": {
     "label": "BTC dominance",
-    "value_display": "51.1%",
+    "value_display": "51.6%",
     "delta": {
-      "pct": -9.4357,
+      "pct": -8.8328,
       "window": "1M"
     }
   },
   "stablecoin_share": {
     "label": "Stablecoin share",
-    "value_display": "16.1%",
+    "value_display": "15.6%",
     "delta": {
-      "pct": 31.2424,
+      "pct": 26.5507,
       "window": "1M"
     }
   },
   "market_structure": {
-    "btc_dominance_pct": 51.15,
-    "stablecoin_share_top50_pct": 16.07,
-    "top50_market_cap_usd": 1644672814047.0,
-    "stablecoin_market_cap_usd": 264241371155.0,
-    "btc_market_cap_usd": 885798763272.0
+    "btc_dominance_pct": 51.58,
+    "stablecoin_share_top50_pct": 15.6,
+    "top50_market_cap_usd": 1692624121066.0,
+    "stablecoin_market_cap_usd": 264018876723.0,
+    "btc_market_cap_usd": 919406418703.0
   },
   "kpi_window_note": "All % changes in this row are approximately one-month (~30 calendar days). Total market cap from CoinPaprika; BTC dominance and stablecoin share from the top-50 list (CoinGecko, CoinCap fallback).",
   "story_callout": {
@@ -65,7 +65,7 @@
       {
         "symbol": "BTW",
         "name": "Bitway",
-        "pct_30d": 677.2366,
+        "pct_30d": 612.8843,
         "category": "other",
         "category_label": "Other",
         "detail_url": "https://www.coingecko.com/en/coins/bitway",
@@ -77,23 +77,9 @@
         }
       },
       {
-        "symbol": "NEAR",
-        "name": "NEAR Protocol",
-        "pct_30d": -32.6247,
-        "category": "l1",
-        "category_label": "Layer 1",
-        "detail_url": "https://www.coingecko.com/en/coins/near",
-        "direction": "down",
-        "context": {
-          "title": "Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
-          "source": "Decrypt",
-          "link": "https://decrypt.co/385229/bitcoin-price-sliding-extreme-fear-crypto-market"
-        }
-      },
-      {
         "symbol": "ZEC",
         "name": "Zcash",
-        "pct_30d": -31.3159,
+        "pct_30d": -28.007,
         "category": "l1",
         "category_label": "Layer 1",
         "detail_url": "https://www.coingecko.com/en/coins/zcash",
@@ -103,9 +89,23 @@
           "source": "Decrypt",
           "link": "https://decrypt.co/385211/zcash-quantum-resistant-upgrade-mainnet"
         }
+      },
+      {
+        "symbol": "BTC",
+        "name": "Bitcoin",
+        "pct_30d": -27.8646,
+        "category": "l1",
+        "category_label": "Layer 1",
+        "detail_url": "https://www.coingecko.com/en/coins/bitcoin",
+        "direction": "down",
+        "context": {
+          "title": "Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy",
+          "source": "Decrypt",
+          "link": "https://decrypt.co/385375/bitcoin-whale-moves-23-million-btc-15-years-dormancy"
+        }
       }
     ]
   },
   "source_note": "Total market cap and its 1M change come from CoinPaprika global market data and 30-day market-overview history. BTC dominance uses Bitcoin\u2019s market cap vs that CoinPaprika total; its 1M % approximates how that ratio moved using the same total-cap window and BTC\u2019s 30d change from this list. Stablecoin share is stablecoin market cap vs the sum of this top-50 list; its 1M % uses row-level 30d cap changes (approximate). Coin price changes use CoinGecko spot data with CoinCap fallback for rows that do not include a 30-day change.",
-  "key_observations_html": "<div class=\"takeaways\"><ul class=\"crypto-story-callout__list\"><li><strong>Crypto total market cap fell 23.4% over 30D:</strong> Total crypto market cap at $1.73T (23.4% lower over 30D). Related: <a href=\"https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound\" target=\"_blank\" rel=\"noopener noreferrer\">Russia, Brazil move to close gaps in crypto regulation</a> (CoinTelegraph).</li><li><strong>Losses broadened among top-50 alts:</strong> 3 names up more than ~0.5%, 32 down more than ~0.5%, and 7 roughly flat out of <strong>42</strong> non-stable coins with a valid 1M % (top-50 table). Related: <a href=\"https://decrypt.co/385134/crypto-hack-losses-hit-record-9-6b-in-2026-as-binance-heist-dominates-certik\" target=\"_blank\" rel=\"noopener noreferrer\">Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK</a> (Decrypt).</li><li><strong>Market-structure signals still separate Bitcoin-led from alt-led tapes:</strong> Bitcoin-led tapes usually concentrate gains in majors, while alt-led breadth shows up as wider category participation across the top-50. Related: <a href=\"https://www.theblock.co/newsletters/tokenization-briefing/2026-12-17-bitcoin-fell-32-tokenized-assets-grew-65-455688\" target=\"_blank\" rel=\"noopener noreferrer\">Bitcoin Fell 32%. Tokenized Assets Grew 65%</a> (The Block).</li><li><strong>Regulatory framing still decides product access:</strong> Enforcement and legislation shocks tend to pull risk into majors first, while higher-beta categories retrace until policy clarity returns. Related: <a href=\"https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound\" target=\"_blank\" rel=\"noopener noreferrer\">Japan\u2019s megabanks near stablecoin trading approval: Report</a> (CoinTelegraph).</li></ul><p class=\"takeaways__note\">Context only\u2014not investment advice. Observations rank the top-50 table and KPI math on this page against recent crypto and ETF headlines. Bullets combine on-page data with recent industry headlines.</p><p class=\"review-note ko-disclaimer\">Key observations are AI generated and should be reviewed for accuracy.</p></div>"
+  "key_observations_html": "<div class=\"takeaways\"><ul class=\"crypto-story-callout__list\"><li><strong>Crypto total market cap fell 21.1% over 30D:</strong> Total crypto market cap at $1.78T (21.1% lower over 30D). Related: <a href=\"https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound\" target=\"_blank\" rel=\"noopener noreferrer\">Russia, Brazil move to close gaps in crypto regulation</a> (CoinTelegraph).</li><li><strong>Losses broadened among top-50 alts:</strong> 3 names up more than ~0.5%, 32 down more than ~0.5%, and 7 roughly flat out of <strong>42</strong> non-stable coins with a valid 1M % (top-50 table). Related: <a href=\"https://decrypt.co/385134/crypto-hack-losses-hit-record-9-6b-in-2026-as-binance-heist-dominates-certik\" target=\"_blank\" rel=\"noopener noreferrer\">Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK</a> (Decrypt).</li><li><strong>Market-structure signals still separate Bitcoin-led from alt-led tapes:</strong> Bitcoin-led tapes usually concentrate gains in majors, while alt-led breadth shows up as wider category participation across the top-50. Related: <a href=\"https://www.theblock.co/newsletters/tokenization-briefing/2026-12-17-bitcoin-fell-32-tokenized-assets-grew-65-455688\" target=\"_blank\" rel=\"noopener noreferrer\">Bitcoin Fell 32%. Tokenized Assets Grew 65%</a> (The Block).</li><li><strong>Regulatory framing still decides product access:</strong> Enforcement and legislation shocks tend to pull risk into majors first, while higher-beta categories retrace until policy clarity returns. Related: <a href=\"https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound\" target=\"_blank\" rel=\"noopener noreferrer\">Japan\u2019s megabanks near stablecoin trading approval: Report</a> (CoinTelegraph).</li></ul><p class=\"takeaways__note\">Context only\u2014not investment advice. Observations rank the top-50 table and KPI math on this page against recent crypto and ETF headlines. Bullets combine on-page data with recent industry headlines.</p><p class=\"review-note ko-disclaimer\">Key observations are AI generated and should be reviewed for accuracy.</p></div>"
 }
