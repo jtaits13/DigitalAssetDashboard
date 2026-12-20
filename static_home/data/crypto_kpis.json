@@ -1,53 +1,53 @@
 {
-  "generated_at": "2026-12-20T17:34:42.777917+00:00",
+  "generated_at": "2026-12-20T22:01:58.711090+00:00",
   "source": "CoinPaprika + CoinGecko",
   "error": "",
   "primary": {
     "label": "Total market cap",
-    "value_display": "$1.82T",
+    "value_display": "$1.81T",
     "delta": {
-      "pct": -13.9218,
+      "pct": -14.2399,
       "window": "1M"
     }
   },
   "btc": {
     "label": "BTC price",
-    "value_display": "$46,785",
+    "value_display": "$46,381",
     "delta": {
-      "pct": -21.3267,
+      "pct": -20.4295,
       "window": "1M"
     }
   },
   "eth": {
     "label": "ETH price",
-    "value_display": "$1,550",
+    "value_display": "$1,537",
     "delta": {
-      "pct": -6.6161,
+      "pct": -3.8938,
       "window": "1M"
     }
   },
   "btc_dominance": {
     "label": "BTC dominance",
-    "value_display": "51.8%",
+    "value_display": "51.6%",
     "delta": {
-      "pct": -8.8762,
+      "pct": -6.8003,
       "window": "1M"
     }
   },
   "stablecoin_share": {
     "label": "Stablecoin share",
-    "value_display": "15.3%",
+    "value_display": "15.4%",
     "delta": {
-      "pct": 17.4314,
+      "pct": 16.0225,
       "window": "1M"
     }
   },
   "market_structure": {
-    "btc_dominance_pct": 51.75,
-    "stablecoin_share_top50_pct": 15.31,
-    "top50_market_cap_usd": 1728799573623.0,
-    "stablecoin_market_cap_usd": 264690203838.0,
-    "btc_market_cap_usd": 941521918918.0
+    "btc_dominance_pct": 51.61,
+    "stablecoin_share_top50_pct": 15.41,
+    "top50_market_cap_usd": 1717538593857.0,
+    "stablecoin_market_cap_usd": 264691624329.0,
+    "btc_market_cap_usd": 933366104585.0
   },
   "kpi_window_note": "All % changes in this row are approximately one-month (~30 calendar days). Total market cap from CoinPaprika; BTC dominance and stablecoin share from the top-50 list (CoinGecko, CoinCap fallback).",
   "story_callout": {
@@ -65,7 +65,7 @@
       {
         "symbol": "VVV",
         "name": "Venice Token",
-        "pct_30d": 60.2098,
+        "pct_30d": 59.6557,
         "category": "other",
         "category_label": "Other",
         "detail_url": "https://www.coingecko.com/en/coins/venice-token",
@@ -79,7 +79,7 @@
       {
         "symbol": "ENA",
         "name": "Ethena",
-        "pct_30d": 28.8042,
+        "pct_30d": 30.9886,
         "category": "other",
         "category_label": "Other",
         "detail_url": "https://www.coingecko.com/en/coins/ethena",
@@ -93,7 +93,7 @@
       {
         "symbol": "GRAM",
         "name": "Gram (prev. Toncoin)",
-        "pct_30d": -23.9276,
+        "pct_30d": -22.2837,
         "category": "other",
         "category_label": "Other",
         "detail_url": "https://www.coingecko.com/en/coins/the-open-network",
@@ -107,5 +107,5 @@
     ]
   },
   "source_note": "Total market cap and its 1M change come from CoinPaprika global market data and 30-day market-overview history. BTC dominance uses Bitcoin\u2019s market cap vs that CoinPaprika total; its 1M % approximates how that ratio moved using the same total-cap window and BTC\u2019s 30d change from this list. Stablecoin share is stablecoin market cap vs the sum of this top-50 list; its 1M % uses row-level 30d cap changes (approximate). Coin price changes use CoinGecko spot data with CoinCap fallback for rows that do not include a 30-day change.",
-  "key_observations_html": "<div class=\"takeaways\"><ul class=\"crypto-story-callout__list\"><li><strong>Crypto total market cap fell 13.9% over 30D:</strong> Total crypto market cap at $1.82T (13.9% lower over 30D). Related: <a href=\"https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179\" target=\"_blank\" rel=\"noopener noreferrer\">Senate confirms SEC and CFTC commissioners as crypto, prediction markets oversight looms</a> (The Block).</li><li><strong>Losses broadened among top-50 alts:</strong> 9 names up more than ~0.5%, 25 down more than ~0.5%, and 7 roughly flat out of <strong>41</strong> non-stable coins with a valid 1M % (top-50 table). Related: <a href=\"https://thedefiant.io/news/hacks/panoptic-halts-v2-options-markets-after-funds-drained\" target=\"_blank\" rel=\"noopener noreferrer\">Panoptic Halts V2 Options Markets After Funds Drained</a> (The Defiant).</li><li><strong>Market-structure signals still separate Bitcoin-led from alt-led tapes:</strong> Bitcoin-led tapes usually concentrate gains in majors, while alt-led breadth shows up as wider category participation across the top-50. Related: <a href=\"https://decrypt.co/385229/bitcoin-price-sliding-extreme-fear-crypto-market\" target=\"_blank\" rel=\"noopener noreferrer\">Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market</a> (Decrypt).</li><li><strong>Regulatory framing still decides product access:</strong> Enforcement and legislation shocks tend to pull risk into majors first, while higher-beta categories retrace until policy clarity returns. Related: <a href=\"https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound\" target=\"_blank\" rel=\"noopener noreferrer\">French Parliament passes 2027 budget without stablecoin swap tax</a> (CoinTelegraph).</li></ul><p class=\"takeaways__note\">Context only\u2014not investment advice. Observations rank the top-50 table and KPI math on this page against recent crypto and ETF headlines. Bullets combine on-page data with recent industry headlines.</p><p class=\"review-note ko-disclaimer\">Key observations are AI generated and should be reviewed for accuracy.</p></div>"
+  "key_observations_html": "<div class=\"takeaways\"><ul class=\"crypto-story-callout__list\"><li><strong>Crypto total market cap fell 14.2% over 30D:</strong> Total crypto market cap at $1.81T (14.2% lower over 30D). Related: <a href=\"https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179\" target=\"_blank\" rel=\"noopener noreferrer\">Senate confirms SEC and CFTC commissioners as crypto, prediction markets oversight looms</a> (The Block).</li><li><strong>Losses broadened among top-50 alts:</strong> 11 names up more than ~0.5%, 25 down more than ~0.5%, and 5 roughly flat out of <strong>41</strong> non-stable coins with a valid 1M % (top-50 table). Related: <a href=\"https://thedefiant.io/news/hacks/panoptic-halts-v2-options-markets-after-funds-drained\" target=\"_blank\" rel=\"noopener noreferrer\">Panoptic Halts V2 Options Markets After Funds Drained</a> (The Defiant).</li><li><strong>Market-structure signals still separate Bitcoin-led from alt-led tapes:</strong> Bitcoin-led tapes usually concentrate gains in majors, while alt-led breadth shows up as wider category participation across the top-50. Related: <a href=\"https://decrypt.co/385229/bitcoin-price-sliding-extreme-fear-crypto-market\" target=\"_blank\" rel=\"noopener noreferrer\">Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market</a> (Decrypt).</li><li><strong>Regulatory framing still decides product access:</strong> Enforcement and legislation shocks tend to pull risk into majors first, while higher-beta categories retrace until policy clarity returns. Related: <a href=\"https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound\" target=\"_blank\" rel=\"noopener noreferrer\">French Parliament passes 2027 budget without stablecoin swap tax</a> (CoinTelegraph).</li></ul><p class=\"takeaways__note\">Context only\u2014not investment advice. Observations rank the top-50 table and KPI math on this page against recent crypto and ETF headlines. Bullets combine on-page data with recent industry headlines.</p><p class=\"review-note ko-disclaimer\">Key observations are AI generated and should be reviewed for accuracy.</p></div>"
 }

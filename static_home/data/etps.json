@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T17:33:54.671058+00:00",
+  "generated_at": "2026-12-20T22:00:43.228304+00:00",
   "rows": [
     {
       "symbol": "IBIT",
@@ -1475,7 +1475,7 @@
       "name": "Canary Litecoin ETF",
       "price": "10.17",
       "pct_52w": -45.54,
-      "assets_usd": 9040000.0,
+      "assets_usd": 9220000.0,
       "flow_1y_usd": null,
       "flow_1y_window": "",
       "issuer": "",
@@ -1601,6 +1601,19 @@
       "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=TCAN%20S-1"
     },
     {
+      "symbol": "BTCU",
+      "name": "Direxion Daily Bitcoin Bull 2X ETF",
+      "price": "7.36",
+      "pct_52w": null,
+      "assets_usd": 6190000.0,
+      "flow_1y_usd": null,
+      "flow_1y_window": "",
+      "issuer": "Direxion",
+      "custodian": "",
+      "inception": "May 27, 2026",
+      "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=BTCU%20S-1"
+    },
+    {
       "symbol": "GDOG",
       "name": "Grayscale Dogecoin Trust ETF Accred Inv",
       "price": "5.57",
@@ -1692,6 +1705,19 @@
       "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=TDOT%20S-1"
     },
     {
+      "symbol": "BESO",
+      "name": "GSR Crypto Core3 ETF",
+      "price": "19.06",
+      "pct_52w": null,
+      "assets_usd": 5770000.0,
+      "flow_1y_usd": null,
+      "flow_1y_window": "",
+      "issuer": "",
+      "custodian": "",
+      "inception": "Apr 21, 2026",
+      "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=BESO%20S-1"
+    },
+    {
       "symbol": "BETH",
       "name": "ProShares Bitcoin & Ether Market Cap Weight ETF",
       "price": "25.18",
@@ -1705,19 +1731,6 @@
       "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=BETH%20S-1"
     },
     {
-      "symbol": "BTCU",
-      "name": "Direxion Daily Bitcoin Bull 2X ETF",
-      "price": "7.36",
-      "pct_52w": null,
-      "assets_usd": 5610000.0,
-      "flow_1y_usd": null,
-      "flow_1y_window": "",
-      "issuer": "Direxion",
-      "custodian": "",
-      "inception": "May 27, 2026",
-      "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=BTCU%20S-1"
-    },
-    {
       "symbol": "BITY",
       "name": "Amplify Bitcoin 2% Monthly Option Income ETF",
       "price": "14.23",
@@ -1729,19 +1742,6 @@
       "custodian": "",
       "inception": "Apr 29, 2025",
       "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=BITY%20S-1"
-    },
-    {
-      "symbol": "BESO",
-      "name": "GSR Crypto Core3 ETF",
-      "price": "19.06",
-      "pct_52w": null,
-      "assets_usd": 5410000.0,
-      "flow_1y_usd": null,
-      "flow_1y_window": "",
-      "issuer": "",
-      "custodian": "",
-      "inception": "Apr 21, 2026",
-      "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=BESO%20S-1"
     },
     {
       "symbol": "GAVA",
@@ -1839,7 +1839,7 @@
       "name": "Franklin US Innovation Bitcoin DRIP Index ETF",
       "price": "22.81",
       "pct_52w": null,
-      "assets_usd": 4310000.0,
+      "assets_usd": 4500000.0,
       "flow_1y_usd": null,
       "flow_1y_window": "",
       "issuer": "Franklin Templeton",
@@ -1891,7 +1891,7 @@
       "name": "Calamos Bitcoin 90 Series Structured Alt Protection ETF - April",
       "price": "19.62",
       "pct_52w": -26.01,
-      "assets_usd": 3920000.0,
+      "assets_usd": 3940000.0,
       "flow_1y_usd": null,
       "flow_1y_window": "",
       "issuer": "Calamos",
@@ -1976,19 +1976,6 @@
       "custodian": "",
       "inception": "Nov 18, 2025",
       "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=TSOL%20S-1"
-    },
-    {
-      "symbol": "EHY",
-      "name": "Amplify Ethereum Max Income Covered Call ETF",
-      "price": "3.880",
-      "pct_52w": -58.54,
-      "assets_usd": 2680000.0,
-      "flow_1y_usd": null,
-      "flow_1y_window": "",
-      "issuer": "Amplify Investments",
-      "custodian": "",
-      "inception": "Oct 8, 2025",
-      "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=EHY%20S-1"
     },
     {
       "symbol": "BNAV",
@@ -2106,6 +2093,19 @@
       "custodian": "",
       "inception": "Dec 22, 2025",
       "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=STBQ%20S-1"
+    },
+    {
+      "symbol": "EHY",
+      "name": "Amplify Ethereum Max Income Covered Call ETF",
+      "price": "3.880",
+      "pct_52w": -58.54,
+      "assets_usd": 1810000.0,
+      "flow_1y_usd": null,
+      "flow_1y_window": "",
+      "issuer": "Amplify Investments",
+      "custodian": "",
+      "inception": "Oct 8, 2025",
+      "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=EHY%20S-1"
     },
     {
       "symbol": "KRYP",
@@ -2290,19 +2290,6 @@
       "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=HBIT%20S-1"
     },
     {
-      "symbol": "ISSB",
-      "name": "IncomeSTKd 1x US Stocks & 1x Bitcoin Premium ETF",
-      "price": "9.39",
-      "pct_52w": null,
-      "assets_usd": 1010000.0,
-      "flow_1y_usd": null,
-      "flow_1y_window": "",
-      "issuer": "",
-      "custodian": "",
-      "inception": "Jan 20, 2026",
-      "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=ISSB%20S-1"
-    },
-    {
       "symbol": "EHCC",
       "name": "Global X Ethereum Covered Call ETF",
       "price": "14.26",
@@ -2340,6 +2327,19 @@
       "custodian": "",
       "inception": "Dec 22, 2025",
       "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=TKNQ%20S-1"
+    },
+    {
+      "symbol": "ISSB",
+      "name": "IncomeSTKd 1x US Stocks & 1x Bitcoin Premium ETF",
+      "price": "9.39",
+      "pct_52w": null,
+      "assets_usd": 921800.0,
+      "flow_1y_usd": null,
+      "flow_1y_window": "",
+      "issuer": "",
+      "custodian": "",
+      "inception": "Jan 20, 2026",
+      "fund_filing_url": "https://www.sec.gov/edgar/search/#/q=ISSB%20S-1"
     },
     {
       "symbol": "CRDD",
@@ -2463,7 +2463,7 @@
       "name": "FT Vest Bitcoin Strategy Floor15 ETF April",
       "price": "10.85",
       "pct_52w": -30.17,
-      "assets_usd": 536570.0,
+      "assets_usd": 540370.0,
       "flow_1y_usd": null,
       "flow_1y_window": "",
       "issuer": "First Trust",
