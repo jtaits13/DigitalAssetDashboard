@@ -1,53 +1,53 @@
 {
-  "generated_at": "2026-12-21T06:26:19.839147+00:00",
+  "generated_at": "2026-12-21T16:17:19.915354+00:00",
   "source": "CoinPaprika + CoinGecko",
   "error": "",
   "primary": {
     "label": "Total market cap",
-    "value_display": "$1.79T",
+    "value_display": "$1.77T",
     "delta": {
-      "pct": -14.2502,
+      "pct": -17.9595,
       "window": "1M"
     }
   },
   "btc": {
     "label": "BTC price",
-    "value_display": "$45,879",
+    "value_display": "$45,158",
     "delta": {
-      "pct": -18.6787,
+      "pct": -25.0895,
       "window": "1M"
     }
   },
   "eth": {
     "label": "ETH price",
-    "value_display": "$1,519",
+    "value_display": "$1,478",
     "delta": {
-      "pct": -2.9547,
+      "pct": -12.3463,
       "window": "1M"
     }
   },
   "btc_dominance": {
     "label": "BTC dominance",
-    "value_display": "51.5%",
+    "value_display": "51.4%",
     "delta": {
-      "pct": -5.5161,
+      "pct": -8.6862,
       "window": "1M"
     }
   },
   "stablecoin_share": {
     "label": "Stablecoin share",
-    "value_display": "15.5%",
+    "value_display": "15.8%",
     "delta": {
-      "pct": 14.0636,
+      "pct": 22.5089,
       "window": "1M"
     }
   },
   "market_structure": {
-    "btc_dominance_pct": 51.53,
-    "stablecoin_share_top50_pct": 15.54,
-    "top50_market_cap_usd": 1702802860877.0,
-    "stablecoin_market_cap_usd": 264659642269.0,
-    "btc_market_cap_usd": 923198192316.0
+    "btc_dominance_pct": 51.42,
+    "stablecoin_share_top50_pct": 15.77,
+    "top50_market_cap_usd": 1677568567400.0,
+    "stablecoin_market_cap_usd": 264583696057.0,
+    "btc_market_cap_usd": 908785016112.0
   },
   "kpi_window_note": "All % changes in this row are approximately one-month (~30 calendar days). Total market cap from CoinPaprika; BTC dominance and stablecoin share from the top-50 list (CoinGecko, CoinCap fallback).",
   "story_callout": {
@@ -63,49 +63,49 @@
     "footnote": "Largest 1-month % moves in the top-50 table (stablecoins excluded). Context lines match recent headlines from dashboard news feeds, with Google News as fallback.",
     "movers": [
       {
-        "symbol": "VVV",
-        "name": "Venice Token",
-        "pct_30d": 54.8331,
-        "category": "other",
-        "category_label": "Other",
-        "detail_url": "https://www.coingecko.com/en/coins/venice-token",
-        "direction": "up",
+        "symbol": "BTC",
+        "name": "Bitcoin",
+        "pct_30d": -25.0895,
+        "category": "l1",
+        "category_label": "Layer 1",
+        "detail_url": "https://www.coingecko.com/en/coins/bitcoin",
+        "direction": "down",
         "context": {
-          "title": "Venice Token (VVV) Declines 3% Amid Market Volatility - CoinMarketCap",
-          "source": "Google News",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBhaHE3UFQydS1mUS1ZeDRORVBkMkhRS1pQYld2T2EyakpBMFBxbkRiM0xTcjVDS0RYYVo1VHNRZldwNVc5ZWktb1k1YVJEdzFKcnZPZzhNVnZOcjZJWnh2WFh5cE5MWGZxeUMxQk9RTWs?oc=5"
+          "title": "Morning Minute: Are Satoshi\u2019s Bitcoin Preparing to Move?",
+          "source": "Decrypt",
+          "link": "https://decrypt.co/385562/morning-minute-are-satoshis-bitcoin-preparing-to-move"
         }
       },
       {
-        "symbol": "ENA",
-        "name": "Ethena",
-        "pct_30d": 36.4578,
+        "symbol": "GRAM",
+        "name": "Gram (prev. Toncoin)",
+        "pct_30d": -24.5673,
         "category": "other",
         "category_label": "Other",
-        "detail_url": "https://www.coingecko.com/en/coins/ethena",
-        "direction": "up",
+        "detail_url": "https://www.coingecko.com/en/coins/the-open-network",
+        "direction": "down",
         "context": {
-          "title": "Spiko Fund Approved for USDe Can Cap Ethena\u2019s Withdrawals",
-          "source": "The Defiant",
-          "link": "https://thedefiant.io/news/defi/spiko-fund-approved-for-usde-can-cap-ethena-s-withdrawals"
+          "title": "Bitcoin Price Rebounds Above $46K, but Analysts Warn of Another Potential Sell-Off - Bitcoin News",
+          "source": "Google News",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUXJjTjFuLXhnV0plaEJUcng1U2xNdlNzdlVWa3dPX3pURXluVDZRczlJRkRDUWxPTFpfQkE0R2h2Y0J1bzAzNmNBQ29BTTgtVTQtVk56cTdCMktpbGlpeEI5UTFpUm5RcUI4VWZTU3QtZk9COUl2VjNYZFlCeEY4ODdSa0RRSWZ0ZnB3STBtOWRTQk1VOVc4ekNmd1B1b0FZeWkyY0t2ckM?oc=5"
         }
       },
       {
-        "symbol": "PEPE",
-        "name": "Pepe",
-        "pct_30d": 23.8101,
-        "category": "meme",
-        "category_label": "Meme",
-        "detail_url": "https://www.coingecko.com/en/coins/pepe",
-        "direction": "up",
+        "symbol": "NEAR",
+        "name": "NEAR Protocol",
+        "pct_30d": -23.5235,
+        "category": "l1",
+        "category_label": "Layer 1",
+        "detail_url": "https://www.coingecko.com/en/coins/near",
+        "direction": "down",
         "context": {
-          "title": "Pepe Is Up 50% in 2 Weeks. Is Its Recovery a Sign of What's Coming for Dogecoin and Shiba Inu? - 24/7 Wall St.",
-          "source": "Google News",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPczNUSHdnbm1ERXVacGVWcmJHblR2Vk9NQ20xZkF4Q2dzVFJVUG1LQlFxVWRzV0MtZjRNVW9LOHpDWURwTjktc0t2ak5zc3ZTcjkxVlVKNnJWc3VFRlVmVThWR2xHbEptZ3BRLUVpLXVHcFNydHF4ZEpfcXVRbU5jQ2Jqa1F4WmRtY2ZGYWwxMjFwUXZGVlJKSDdjdlhEZzFnN3RxczdXZ2w1SGtpakFiRTZjQUs3X2N1THROdUVON0lEYzVwR25YYk9FbldHd25xWkNZam9HT0JLeHNuQ1Mta3lDTQ?oc=5"
+          "title": "Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
+          "source": "Decrypt",
+          "link": "https://decrypt.co/385229/bitcoin-price-sliding-extreme-fear-crypto-market"
         }
       }
     ]
   },
   "source_note": "Total market cap and its 1M change come from CoinPaprika global market data and 30-day market-overview history. BTC dominance uses Bitcoin\u2019s market cap vs that CoinPaprika total; its 1M % approximates how that ratio moved using the same total-cap window and BTC\u2019s 30d change from this list. Stablecoin share is stablecoin market cap vs the sum of this top-50 list; its 1M % uses row-level 30d cap changes (approximate). Coin price changes use CoinGecko spot data with CoinCap fallback for rows that do not include a 30-day change.",
-  "key_observations_html": "<div class=\"takeaways\"><ul class=\"crypto-story-callout__list\"><li><strong>Crypto total market cap fell 14.3% over 30D:</strong> Total crypto market cap at $1.79T (14.3% lower over 30D). Related: <a href=\"https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179\" target=\"_blank\" rel=\"noopener noreferrer\">Senate confirms SEC and CFTC commissioners as crypto, prediction markets oversight looms</a> (The Block).</li><li><strong>Losses broadened among top-50 alts:</strong> 11 names up more than ~0.5%, 24 down more than ~0.5%, and 6 roughly flat out of <strong>41</strong> non-stable coins with a valid 1M % (top-50 table). Related: <a href=\"https://thedefiant.io/news/hacks/panoptic-halts-v2-options-markets-after-funds-drained\" target=\"_blank\" rel=\"noopener noreferrer\">Panoptic Halts V2 Options Markets After Funds Drained</a> (The Defiant).</li><li><strong>Market-structure signals still separate Bitcoin-led from alt-led tapes:</strong> Bitcoin-led tapes usually concentrate gains in majors, while alt-led breadth shows up as wider category participation across the top-50. Related: <a href=\"https://decrypt.co/385229/bitcoin-price-sliding-extreme-fear-crypto-market\" target=\"_blank\" rel=\"noopener noreferrer\">Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market</a> (Decrypt).</li><li><strong>Regulatory framing still decides product access:</strong> Enforcement and legislation shocks tend to pull risk into majors first, while higher-beta categories retrace until policy clarity returns. Related: <a href=\"https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound\" target=\"_blank\" rel=\"noopener noreferrer\">French Parliament passes 2027 budget without stablecoin swap tax</a> (CoinTelegraph).</li></ul><p class=\"takeaways__note\">Context only\u2014not investment advice. Observations rank the top-50 table and KPI math on this page against recent crypto and ETF headlines. Bullets combine on-page data with recent industry headlines.</p><p class=\"review-note ko-disclaimer\">Key observations are AI generated and should be reviewed for accuracy.</p></div>"
+  "key_observations_html": "<div class=\"takeaways\"><ul class=\"crypto-story-callout__list\"><li><strong>Crypto total market cap fell 18.0% over 30D:</strong> Total crypto market cap at $1.77T (18.0% lower over 30D). Related: <a href=\"https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179\" target=\"_blank\" rel=\"noopener noreferrer\">Senate confirms SEC and CFTC commissioners as crypto, prediction markets oversight looms</a> (The Block).</li><li><strong>Losses broadened among top-50 alts:</strong> 7 names up more than ~0.5%, 28 down more than ~0.5%, and 6 roughly flat out of <strong>41</strong> non-stable coins with a valid 1M % (top-50 table). Related: <a href=\"https://cointelegraph.com/news/hong-kong-crypto-brokers-halt-withdrawals-safeguards?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound\" target=\"_blank\" rel=\"noopener noreferrer\">Hong Kong tells crypto brokers to halt withdrawals unless they meet safeguards</a> (CoinTelegraph).</li><li><strong>Market-structure signals still separate Bitcoin-led from alt-led tapes:</strong> Bitcoin-led tapes usually concentrate gains in majors, while alt-led breadth shows up as wider category participation across the top-50. Related: <a href=\"https://cointelegraph.com/news/strategy-500-btc-buy-stock-sales-raise-630-million?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound\" target=\"_blank\" rel=\"noopener noreferrer\">Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M</a> (CoinTelegraph).</li><li><strong>Regulatory framing still decides product access:</strong> Enforcement and legislation shocks tend to pull risk into majors first, while higher-beta categories retrace until policy clarity returns. Related: <a href=\"https://cointelegraph.com/news/coinbase-kakao-pay-korean-won-stablecoin?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound\" target=\"_blank\" rel=\"noopener noreferrer\">Coinbase, Kakao Pay partner on Korean won stablecoin business</a> (CoinTelegraph).</li></ul><p class=\"takeaways__note\">Context only\u2014not investment advice. Observations rank the top-50 table and KPI math on this page against recent crypto and ETF headlines. Bullets combine on-page data with recent industry headlines.</p><p class=\"review-note ko-disclaimer\">Key observations are AI generated and should be reviewed for accuracy.</p></div>"
 }
