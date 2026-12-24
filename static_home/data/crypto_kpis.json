@@ -1,53 +1,53 @@
 {
-  "generated_at": "2026-12-23T23:37:40.506489+00:00",
+  "generated_at": "2026-12-24T06:49:24.739803+00:00",
   "source": "CoinPaprika + CoinGecko",
   "error": "",
   "primary": {
     "label": "Total market cap",
-    "value_display": "$1.82T",
+    "value_display": "$1.84T",
     "delta": {
-      "pct": -16.784,
+      "pct": -15.5745,
       "window": "1M"
     }
   },
   "btc": {
     "label": "BTC price",
-    "value_display": "$47,083",
+    "value_display": "$47,674",
     "delta": {
-      "pct": -23.3172,
+      "pct": -20.8368,
       "window": "1M"
     }
   },
   "eth": {
     "label": "ETH price",
-    "value_display": "$1,524",
+    "value_display": "$1,543",
     "delta": {
-      "pct": -11.953,
+      "pct": -9.1004,
       "window": "1M"
     }
   },
   "btc_dominance": {
     "label": "BTC dominance",
-    "value_display": "52.1%",
+    "value_display": "52.2%",
     "delta": {
-      "pct": -7.8424,
+      "pct": -6.5367,
       "window": "1M"
     }
   },
   "stablecoin_share": {
     "label": "Stablecoin share",
-    "value_display": "15.2%",
+    "value_display": "15.1%",
     "delta": {
-      "pct": 20.8764,
+      "pct": 18.0027,
       "window": "1M"
     }
   },
   "market_structure": {
-    "btc_dominance_pct": 52.1,
-    "stablecoin_share_top50_pct": 15.25,
-    "top50_market_cap_usd": 1728393634881.0,
-    "stablecoin_market_cap_usd": 263518504394.0,
-    "btc_market_cap_usd": 947600233767.0
+    "btc_dominance_pct": 52.23,
+    "stablecoin_share_top50_pct": 15.11,
+    "top50_market_cap_usd": 1744782053052.0,
+    "stablecoin_market_cap_usd": 263607024196.0,
+    "btc_market_cap_usd": 959402302835.0
   },
   "kpi_window_note": "All % changes in this row are approximately one-month (~30 calendar days). Total market cap from CoinPaprika; BTC dominance and stablecoin share from the top-50 list (CoinGecko, CoinCap fallback).",
   "story_callout": {
@@ -65,7 +65,7 @@
       {
         "symbol": "VVV",
         "name": "Venice Token",
-        "pct_30d": 31.178,
+        "pct_30d": 29.0981,
         "category": "other",
         "category_label": "Other",
         "detail_url": "https://www.coingecko.com/en/coins/venice-token",
@@ -79,7 +79,7 @@
       {
         "symbol": "GRAM",
         "name": "Gram (prev. Toncoin)",
-        "pct_30d": -27.0771,
+        "pct_30d": -27.1275,
         "category": "other",
         "category_label": "Other",
         "detail_url": "https://www.coingecko.com/en/coins/the-open-network",
@@ -93,7 +93,7 @@
       {
         "symbol": "NEAR",
         "name": "NEAR Protocol",
-        "pct_30d": -26.2394,
+        "pct_30d": -25.9834,
         "category": "l1",
         "category_label": "Layer 1",
         "detail_url": "https://www.coingecko.com/en/coins/near",
@@ -107,5 +107,5 @@
     ]
   },
   "source_note": "Total market cap and its 1M change come from CoinPaprika global market data and 30-day market-overview history. BTC dominance uses Bitcoin\u2019s market cap vs that CoinPaprika total; its 1M % approximates how that ratio moved using the same total-cap window and BTC\u2019s 30d change from this list. Stablecoin share is stablecoin market cap vs the sum of this top-50 list; its 1M % uses row-level 30d cap changes (approximate). Coin price changes use CoinGecko spot data with CoinCap fallback for rows that do not include a 30-day change.",
-  "key_observations_html": "<div class=\"takeaways\"><ul class=\"crypto-story-callout__list\"><li><strong>Crypto total market cap fell 16.8% over 30D:</strong> Total crypto market cap at $1.82T (16.8% lower over 30D). Related: <a href=\"https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound\" target=\"_blank\" rel=\"noopener noreferrer\">Zelenskyy signs law regulating Ukraine\u2019s crypto market, taxing profits</a> (CoinTelegraph).</li><li><strong>Losses broadened among top-50 alts:</strong> 6 names up more than ~0.5%, 30 down more than ~0.5%, and 5 roughly flat out of <strong>41</strong> non-stable coins with a valid 1M % (top-50 table). Related: <a href=\"https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound\" target=\"_blank\" rel=\"noopener noreferrer\">Crypto exchange Paribu to cover losses after hot wallet theft</a> (CoinTelegraph).</li><li><strong>Regulatory framing still decides product access:</strong> Enforcement and legislation shocks tend to pull risk into majors first, while higher-beta categories retrace until policy clarity returns. Related: <a href=\"https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound\" target=\"_blank\" rel=\"noopener noreferrer\">OCC weighs easing stablecoin rules ahead of GENIUS Act rollout</a> (CoinTelegraph).</li><li><strong>ETH outpaced BTC over 1M:</strong> about <strong>11.4pp</strong> on spot from the top-50 table. Related: <a href=\"https://www.theblock.co/news/business/2026-12-23-cz-to-crypto-mom-10-standout-interviews-from-the-block-2026-456017\" target=\"_blank\" rel=\"noopener noreferrer\">From CZ to Crypto Mom: 10 standout interviews from The Block in 2026</a> (The Block).</li></ul><p class=\"takeaways__note\">Context only\u2014not investment advice. Observations rank the top-50 table and KPI math on this page against recent crypto and ETF headlines. Bullets combine on-page data with recent industry headlines.</p><p class=\"review-note ko-disclaimer\">Key observations are AI generated and should be reviewed for accuracy.</p></div>"
+  "key_observations_html": "<div class=\"takeaways\"><ul class=\"crypto-story-callout__list\"><li><strong>Crypto total market cap fell 15.6% over 30D:</strong> Total crypto market cap at $1.84T (15.6% lower over 30D). Related: <a href=\"https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound\" target=\"_blank\" rel=\"noopener noreferrer\">Zelenskyy signs law regulating Ukraine\u2019s crypto market, taxing profits</a> (CoinTelegraph).</li><li><strong>Losses broadened among top-50 alts:</strong> 6 names up more than ~0.5%, 28 down more than ~0.5%, and 7 roughly flat out of <strong>41</strong> non-stable coins with a valid 1M % (top-50 table). Related: <a href=\"https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound\" target=\"_blank\" rel=\"noopener noreferrer\">Crypto exchange Paribu to cover losses after hot wallet theft</a> (CoinTelegraph).</li><li><strong>Listed ETF flows remain the cleanest demand gauge:</strong> Listed-product demand usually hits Bitcoin first, then filters into broader market beta if primary-market creations stay firm. Related: <a href=\"https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound\" target=\"_blank\" rel=\"noopener noreferrer\">Bitcoin trades near $47K as US inflation fuels rate hike expectations</a> (CoinTelegraph).</li><li><strong>Regulatory framing still decides product access:</strong> Enforcement and legislation shocks tend to pull risk into majors first, while higher-beta categories retrace until policy clarity returns. Related: <a href=\"https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound\" target=\"_blank\" rel=\"noopener noreferrer\">Over 70% of surveyed Korean banks, brokers eye stablecoin deals</a> (CoinTelegraph).</li></ul><p class=\"takeaways__note\">Context only\u2014not investment advice. Observations rank the top-50 table and KPI math on this page against recent crypto and ETF headlines. Bullets combine on-page data with recent industry headlines.</p><p class=\"review-note ko-disclaimer\">Key observations are AI generated and should be reviewed for accuracy.</p></div>"
 }
