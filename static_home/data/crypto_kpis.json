@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-25T14:21:21.119203+00:00",
+  "generated_at": "2026-12-25T19:07:56.648518+00:00",
   "source": "CoinPaprika + CoinGecko",
   "error": "",
   "primary": {
     "label": "Total market cap",
-    "value_display": "$1.90T",
+    "value_display": "$1.89T",
     "delta": {
-      "pct": -8.6974,
+      "pct": -12.3368,
       "window": "1M"
     }
   },
   "btc": {
     "label": "BTC price",
-    "value_display": "$49,822",
+    "value_display": "$49,428",
     "delta": {
-      "pct": -15.2448,
+      "pct": -16.9894,
       "window": "1M"
     }
   },
   "eth": {
     "label": "ETH price",
-    "value_display": "$1,591",
+    "value_display": "$1,575",
     "delta": {
-      "pct": -3.5242,
+      "pct": -6.1095,
       "window": "1M"
     }
   },
@@ -30,24 +30,24 @@
     "label": "BTC dominance",
     "value_display": "52.7%",
     "delta": {
-      "pct": -7.0541,
+      "pct": -5.3962,
       "window": "1M"
     }
   },
   "stablecoin_share": {
     "label": "Stablecoin share",
-    "value_display": "14.7%",
+    "value_display": "14.8%",
     "delta": {
-      "pct": 11.636,
+      "pct": 13.684,
       "window": "1M"
     }
   },
   "market_structure": {
-    "btc_dominance_pct": 52.71,
-    "stablecoin_share_top50_pct": 14.66,
-    "top50_market_cap_usd": 1804106458381.0,
-    "stablecoin_market_cap_usd": 264446494002.0,
-    "btc_market_cap_usd": 1002638984495.0
+    "btc_dominance_pct": 52.69,
+    "stablecoin_share_top50_pct": 14.75,
+    "top50_market_cap_usd": 1792331741447.0,
+    "stablecoin_market_cap_usd": 264423664355.0,
+    "btc_market_cap_usd": 994876423073.0
   },
   "kpi_window_note": "All % changes in this row are approximately one-month (~30 calendar days). Total market cap from CoinPaprika; BTC dominance and stablecoin share from the top-50 list (CoinGecko, CoinCap fallback).",
   "story_callout": {
@@ -65,7 +65,7 @@
       {
         "symbol": "ENA",
         "name": "Ethena",
-        "pct_30d": 39.6575,
+        "pct_30d": 32.9561,
         "category": "other",
         "category_label": "Other",
         "detail_url": "https://www.coingecko.com/en/coins/ethena",
@@ -79,7 +79,7 @@
       {
         "symbol": "VVV",
         "name": "Venice Token",
-        "pct_30d": 28.5846,
+        "pct_30d": 24.3635,
         "category": "other",
         "category_label": "Other",
         "detail_url": "https://www.coingecko.com/en/coins/venice-token",
@@ -93,7 +93,7 @@
       {
         "symbol": "XMR",
         "name": "Monero",
-        "pct_30d": -22.8406,
+        "pct_30d": -22.0928,
         "category": "l1",
         "category_label": "Layer 1",
         "detail_url": "https://www.coingecko.com/en/coins/monero",
@@ -107,5 +107,5 @@
     ]
   },
   "source_note": "Total market cap and its 1M change come from CoinPaprika global market data and 30-day market-overview history. BTC dominance uses Bitcoin\u2019s market cap vs that CoinPaprika total; its 1M % approximates how that ratio moved using the same total-cap window and BTC\u2019s 30d change from this list. Stablecoin share is stablecoin market cap vs the sum of this top-50 list; its 1M % uses row-level 30d cap changes (approximate). Coin price changes use CoinGecko spot data with CoinCap fallback for rows that do not include a 30-day change.",
-  "key_observations_html": "<div class=\"takeaways\"><ul class=\"crypto-story-callout__list\"><li><strong>Crypto total market cap fell 8.7% over 30D:</strong> Total crypto market cap at $1.90T (8.7% lower over 30D). Related: <a href=\"https://www.theblock.co/news/markets/2026-12-24-the-year-in-data-5-charts-that-show-how-crypto-changed-in-2026-447672\" target=\"_blank\" rel=\"noopener noreferrer\">The year in data: 5 charts that show how crypto changed in 2026</a> (The Block).</li><li><strong>Losses broadened among top-50 alts:</strong> 10 names up more than ~0.5%, 24 down more than ~0.5%, and 7 roughly flat out of <strong>41</strong> non-stable coins with a valid 1M % (top-50 table). Related: <a href=\"https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound\" target=\"_blank\" rel=\"noopener noreferrer\">Butter Network urges users to revoke token approvals as exploit losses top $3 million</a> (CoinTelegraph).</li><li><strong>Market-structure signals still separate Bitcoin-led from alt-led tapes:</strong> Bitcoin-led tapes usually concentrate gains in majors, while alt-led breadth shows up as wider category participation across the top-50. Related: <a href=\"https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound\" target=\"_blank\" rel=\"noopener noreferrer\">Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks</a> (CoinTelegraph).</li><li><strong>Regulatory framing still decides product access:</strong> Enforcement and legislation shocks tend to pull risk into majors first, while higher-beta categories retrace until policy clarity returns. Related: <a href=\"https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound\" target=\"_blank\" rel=\"noopener noreferrer\">US Treasury finalizes rules for state oversight of stablecoins</a> (CoinTelegraph).</li></ul><p class=\"takeaways__note\">Context only\u2014not investment advice. Observations rank the top-50 table and KPI math on this page against recent crypto and ETF headlines. Bullets combine on-page data with recent industry headlines.</p><p class=\"review-note ko-disclaimer\">Key observations are AI generated and should be reviewed for accuracy.</p></div>"
+  "key_observations_html": "<div class=\"takeaways\"><ul class=\"crypto-story-callout__list\"><li><strong>Crypto total market cap fell 12.3% over 30D:</strong> Total crypto market cap at $1.89T (12.3% lower over 30D). Related: <a href=\"https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061\" target=\"_blank\" rel=\"noopener noreferrer\">Crypto\u2019s 12 biggest stories of 2026: From bitcoin\u2019s bear market to Strategy\u2019s BTC sales, tokenized stocks and the $6.3 billion Binance hack</a> (The Block).</li><li><strong>Losses broadened among top-50 alts:</strong> 10 names up more than ~0.5%, 25 down more than ~0.5%, and 6 roughly flat out of <strong>41</strong> non-stable coins with a valid 1M % (top-50 table). Related: <a href=\"https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound\" target=\"_blank\" rel=\"noopener noreferrer\">Butter Network urges users to revoke token approvals as exploit losses top $3 million</a> (CoinTelegraph).</li><li><strong>Market-structure signals still separate Bitcoin-led from alt-led tapes:</strong> Bitcoin-led tapes usually concentrate gains in majors, while alt-led breadth shows up as wider category participation across the top-50. Related: <a href=\"https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound\" target=\"_blank\" rel=\"noopener noreferrer\">Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks</a> (CoinTelegraph).</li><li><strong>Regulatory framing still decides product access:</strong> Enforcement and legislation shocks tend to pull risk into majors first, while higher-beta categories retrace until policy clarity returns. Related: <a href=\"https://www.theblock.co/news/markets/2026-12-24-the-year-in-data-5-charts-that-show-how-crypto-changed-in-2026-447672\" target=\"_blank\" rel=\"noopener noreferrer\">The year in data: 5 charts that show how crypto changed in 2026</a> (The Block).</li></ul><p class=\"takeaways__note\">Context only\u2014not investment advice. Observations rank the top-50 table and KPI math on this page against recent crypto and ETF headlines. Bullets combine on-page data with recent industry headlines.</p><p class=\"review-note ko-disclaimer\">Key observations are AI generated and should be reviewed for accuracy.</p></div>"
 }
