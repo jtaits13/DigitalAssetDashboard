@@ -1,53 +1,53 @@
 {
-  "generated_at": "2026-12-27T22:44:25.677263+00:00",
+  "generated_at": "2026-12-28T07:29:52.195793+00:00",
   "source": "CoinPaprika + CoinGecko",
   "error": "",
   "primary": {
     "label": "Total market cap",
-    "value_display": "$1.89T",
+    "value_display": "$1.84T",
     "delta": {
-      "pct": -11.6079,
+      "pct": -13.5428,
       "window": "1M"
     }
   },
   "btc": {
     "label": "BTC price",
-    "value_display": "$49,449",
+    "value_display": "$47,860",
     "delta": {
-      "pct": -16.9363,
+      "pct": -19.0002,
       "window": "1M"
     }
   },
   "eth": {
     "label": "ETH price",
-    "value_display": "$1,581",
+    "value_display": "$1,531",
     "delta": {
-      "pct": -4.905,
+      "pct": -6.4726,
       "window": "1M"
     }
   },
   "btc_dominance": {
     "label": "BTC dominance",
-    "value_display": "52.8%",
+    "value_display": "52.5%",
     "delta": {
-      "pct": -5.4889,
+      "pct": -5.5334,
       "window": "1M"
     }
   },
   "stablecoin_share": {
     "label": "Stablecoin share",
-    "value_display": "14.8%",
+    "value_display": "15.2%",
     "delta": {
-      "pct": 13.8574,
+      "pct": 15.8968,
       "window": "1M"
     }
   },
   "market_structure": {
-    "btc_dominance_pct": 52.79,
-    "stablecoin_share_top50_pct": 14.77,
-    "top50_market_cap_usd": 1791860827459.0,
-    "stablecoin_market_cap_usd": 264736832632.0,
-    "btc_market_cap_usd": 995105410105.0
+    "btc_dominance_pct": 52.45,
+    "stablecoin_share_top50_pct": 15.16,
+    "top50_market_cap_usd": 1745881489179.0,
+    "stablecoin_market_cap_usd": 264660014640.0,
+    "btc_market_cap_usd": 963143444081.0
   },
   "kpi_window_note": "All % changes in this row are approximately one-month (~30 calendar days). Total market cap from CoinPaprika; BTC dominance and stablecoin share from the top-50 list (CoinGecko, CoinCap fallback).",
   "story_callout": {
@@ -65,7 +65,7 @@
       {
         "symbol": "NEAR",
         "name": "NEAR Protocol",
-        "pct_30d": -27.9535,
+        "pct_30d": -29.5787,
         "category": "l1",
         "category_label": "Layer 1",
         "detail_url": "https://www.coingecko.com/en/coins/near",
@@ -79,7 +79,7 @@
       {
         "symbol": "GRAM",
         "name": "Gram (prev. Toncoin)",
-        "pct_30d": -26.6175,
+        "pct_30d": -26.9084,
         "category": "other",
         "category_label": "Other",
         "detail_url": "https://www.coingecko.com/en/coins/the-open-network",
@@ -93,7 +93,7 @@
       {
         "symbol": "VVV",
         "name": "Venice Token",
-        "pct_30d": 24.1275,
+        "pct_30d": 25.8449,
         "category": "other",
         "category_label": "Other",
         "detail_url": "https://www.coingecko.com/en/coins/venice-token",
@@ -107,5 +107,5 @@
     ]
   },
   "source_note": "Total market cap and its 1M change come from CoinPaprika global market data and 30-day market-overview history. BTC dominance uses Bitcoin\u2019s market cap vs that CoinPaprika total; its 1M % approximates how that ratio moved using the same total-cap window and BTC\u2019s 30d change from this list. Stablecoin share is stablecoin market cap vs the sum of this top-50 list; its 1M % uses row-level 30d cap changes (approximate). Coin price changes use CoinGecko spot data with CoinCap fallback for rows that do not include a 30-day change.",
-  "key_observations_html": "<div class=\"takeaways\"><ul class=\"crypto-story-callout__list\"><li><strong>Crypto total market cap fell 11.6% over 30D:</strong> Total crypto market cap at $1.89T (11.6% lower over 30D). Related: <a href=\"https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061\" target=\"_blank\" rel=\"noopener noreferrer\">Crypto\u2019s 12 biggest stories of 2026: From bitcoin\u2019s bear market to Strategy\u2019s BTC sales, tokenized stocks and the $6.3 billion Binance hack</a> (The Block).</li><li><strong>Losses broadened among top-50 alts:</strong> 8 names up more than ~0.5%, 28 down more than ~0.5%, and 5 roughly flat out of <strong>41</strong> non-stable coins with a valid 1M % (top-50 table). Related: <a href=\"https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound\" target=\"_blank\" rel=\"noopener noreferrer\">Butter Network urges users to revoke token approvals as exploit losses top $3 million</a> (CoinTelegraph).</li><li><strong>Listed ETF flows remain the cleanest demand gauge:</strong> Listed-product demand usually hits Bitcoin first, then filters into broader market beta if primary-market creations stay firm. Related: <a href=\"https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117\" target=\"_blank\" rel=\"noopener noreferrer\">XRP and SOL dominate altcoin ETF flows in 2026 as ZEC, HYPE emerge as new contenders</a> (The Block).</li><li><strong>Regulatory framing still decides product access:</strong> Enforcement and legislation shocks tend to pull risk into majors first, while higher-beta categories retrace until policy clarity returns. Related: <a href=\"https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound\" target=\"_blank\" rel=\"noopener noreferrer\">US crypto regulation: The year in review and what\u2019s at stake in 2027</a> (CoinTelegraph).</li></ul><p class=\"takeaways__note\">Context only\u2014not investment advice. Observations rank the top-50 table and KPI math on this page against recent crypto and ETF headlines. Bullets combine on-page data with recent industry headlines.</p><p class=\"review-note ko-disclaimer\">Key observations are AI generated and should be reviewed for accuracy.</p></div>"
+  "key_observations_html": "<div class=\"takeaways\"><ul class=\"crypto-story-callout__list\"><li><strong>Crypto total market cap fell 13.5% over 30D:</strong> Total crypto market cap at $1.84T (13.5% lower over 30D). Related: <a href=\"https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061\" target=\"_blank\" rel=\"noopener noreferrer\">Crypto\u2019s 12 biggest stories of 2026: From bitcoin\u2019s bear market to Strategy\u2019s BTC sales, tokenized stocks and the $6.3 billion Binance hack</a> (The Block).</li><li><strong>Losses broadened among top-50 alts:</strong> 8 names up more than ~0.5%, 28 down more than ~0.5%, and 5 roughly flat out of <strong>41</strong> non-stable coins with a valid 1M % (top-50 table). Related: <a href=\"https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound\" target=\"_blank\" rel=\"noopener noreferrer\">Butter Network urges users to revoke token approvals as exploit losses top $3 million</a> (CoinTelegraph).</li><li><strong>Market-structure signals still separate Bitcoin-led from alt-led tapes:</strong> Bitcoin-led tapes usually concentrate gains in majors, while alt-led breadth shows up as wider category participation across the top-50. Related: <a href=\"https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874\" target=\"_blank\" rel=\"noopener noreferrer\">Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash\u2019s fund takes the crown</a> (The Block).</li><li><strong>Listed ETF flows remain the cleanest demand gauge:</strong> Listed-product demand usually hits Bitcoin first, then filters into broader market beta if primary-market creations stay firm. Related: <a href=\"https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117\" target=\"_blank\" rel=\"noopener noreferrer\">XRP and SOL dominate altcoin ETF flows in 2026 as ZEC, HYPE emerge as new contenders</a> (The Block).</li></ul><p class=\"takeaways__note\">Context only\u2014not investment advice. Observations rank the top-50 table and KPI math on this page against recent crypto and ETF headlines. Bullets combine on-page data with recent industry headlines.</p><p class=\"review-note ko-disclaimer\">Key observations are AI generated and should be reviewed for accuracy.</p></div>"
 }
