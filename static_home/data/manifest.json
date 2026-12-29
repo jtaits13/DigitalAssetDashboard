@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-29T07:48:59.146780+00:00",
+  "generated_at": "2026-12-29T15:34:17.535208+00:00",
   "errors": [
     "ETF news RSS: CoinDesk: HTTP Error 429: Too Many Requests",
-    "ETF news RSS: ETF Trends (VettaFi): HTTP Error 403: Forbidden",
     "ETF news RSS: ETFdb: HTTP Error 403: Forbidden",
-    "ETF news RSS: GlobeNewswire (ETF): HTTP Error 403: Forbidden",
+    "ETF news RSS: ETF Trends (VettaFi): HTTP Error 403: Forbidden",
     "ETF news RSS: Yahoo Finance (headlines): HTTP Error 404: Not Found",
+    "ETF news RSS: GlobeNewswire (ETF): HTTP Error 403: Forbidden",
     "news RSS (home): CoinDesk: HTTP Error 429: Too Many Requests",
     "news RSS (all articles): CoinDesk: HTTP Error 429: Too Many Requests",
     "RWA home overview: Could not read data from the RWA.xyz homepage (the site layout may have changed)."
   ],
-  "etp_refreshed_at": "2026-12-29T07:44:14.452115+00:00",
-  "crypto_refreshed_at": "2026-12-29T07:45:21.492030+00:00",
+  "etp_refreshed_at": "2026-12-29T15:29:52.327056+00:00",
+  "crypto_refreshed_at": "2026-12-29T15:30:40.698151+00:00",
   "stale_sections": [
     "rwa"
   ],
-  "export_completed_at": "2026-12-29T07:48:59.146780+00:00",
+  "export_completed_at": "2026-12-29T15:34:17.535208+00:00",
   "refresh_interval_hours": 6,
   "stale_threshold_hours": {
     "etp": 9,
@@ -25,10 +25,10 @@
     "regulatory": 24
   },
   "sections": {
-    "news": "2026-12-29T07:44:19.120735+00:00",
-    "regulatory": "2026-12-29T07:44:19.120735+00:00",
-    "etp": "2026-12-29T07:44:14.452115+00:00",
+    "news": "2026-12-29T15:29:56.537892+00:00",
+    "regulatory": "2026-12-29T15:29:56.537892+00:00",
+    "etp": "2026-12-29T15:29:52.327056+00:00",
     "rwa": "2026-12-08T23:56:04.774673+00:00",
-    "crypto": "2026-12-29T07:45:21.492030+00:00"
+    "crypto": "2026-12-29T15:30:40.698151+00:00"
   }
 }
