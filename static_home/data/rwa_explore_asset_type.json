@@ -8,13 +8,124 @@
       "title": "Stablecoins",
       "anchor_id": "jd-rwa-stablecoins",
       "kpi_window_note": "All % changes in this row are 30-day (30D) (RWA.xyz). Headline totals from the RWA.xyz Stablecoins Overview.",
-      "kpis": [],
-      "table_subheading": null,
-      "columns": [],
-      "rows": [],
-      "preview_note": "",
+      "kpis": [
+        {
+          "label": "Market Cap",
+          "value_display": "$271.44B",
+          "delta_30d_pct": -0.005071136598582392
+        },
+        {
+          "label": "Monthly Transfer Volume",
+          "value_display": "$407.46T",
+          "delta_30d_pct": 91.16236166561517
+        },
+        {
+          "label": "Monthly Active Addresses",
+          "value_display": "56,504,165",
+          "delta_30d_pct": -0.10434786137284285
+        },
+        {
+          "label": "Holders",
+          "value_display": "305,978,764",
+          "delta_30d_pct": 0.04238334586960114
+        }
+      ],
+      "table_subheading": "By network (Stablecoins \u00b7 Networks)",
+      "columns": [
+        "#",
+        "Network",
+        "Link",
+        "Stablecoins",
+        "Total Value",
+        "7D \u0394 value",
+        "Market Share",
+        "30D \u0394 share"
+      ],
+      "rows": [
+        {
+          "#": 1,
+          "Network": "Ethereum",
+          "Link": "https://app.rwa.xyz/networks/ethereum",
+          "Stablecoins": 103,
+          "Total Value": 135886572948.18094,
+          "7D \u0394 value": 2.8644881461356957,
+          "Market Share": 50.06088938228495,
+          "30D \u0394 share": 3.3887868067946805
+        },
+        {
+          "#": 2,
+          "Network": "TRON",
+          "Link": "https://app.rwa.xyz/networks/tron",
+          "Stablecoins": 6,
+          "Total Value": 88380849258.48853,
+          "7D \u0394 value": -3.3525150405606574,
+          "Market Share": 32.55968431795544,
+          "30D \u0394 share": -2.859904346301379
+        },
+        {
+          "#": 3,
+          "Network": "Solana",
+          "Link": "https://app.rwa.xyz/networks/solana",
+          "Stablecoins": 44,
+          "Total Value": 12525809695.219587,
+          "7D \u0394 value": -2.4512345208068482,
+          "Market Share": 4.614533724498747,
+          "30D \u0394 share": -1.954030014067654
+        },
+        {
+          "#": 4,
+          "Network": "BNB Chain",
+          "Link": "https://app.rwa.xyz/networks/bnb-chain",
+          "Stablecoins": 22,
+          "Total Value": 12168186387.233814,
+          "7D \u0394 value": -1.1871045120140005,
+          "Market Share": 4.482784571707692,
+          "30D \u0394 share": -0.6834567547181566
+        },
+        {
+          "#": 5,
+          "Network": "HyperEVM",
+          "Link": "https://app.rwa.xyz/networks/hyperevm",
+          "Stablecoins": 3,
+          "Total Value": 5519976141.750793,
+          "7D \u0394 value": -3.5086410211409484,
+          "Market Share": 2.0335704185461814,
+          "30D \u0394 share": -3.016826098522465
+        },
+        {
+          "#": 6,
+          "Network": "Base",
+          "Link": "https://app.rwa.xyz/networks/base",
+          "Stablecoins": 28,
+          "Total Value": 4461600371.036132,
+          "7D \u0394 value": -1.7807255733464133,
+          "Market Share": 1.6436626356569777,
+          "30D \u0394 share": -1.2801034931623185
+        },
+        {
+          "#": 7,
+          "Network": "Arbitrum",
+          "Link": "https://app.rwa.xyz/networks/arbitrum",
+          "Stablecoins": 18,
+          "Total Value": 2910993770.464225,
+          "7D \u0394 value": -26.753571613266384,
+          "Market Share": 1.0724160156081182,
+          "30D \u0394 share": -26.380235732309487
+        },
+        {
+          "#": 8,
+          "Network": "Polygon",
+          "Link": "https://app.rwa.xyz/networks/polygon",
+          "Stablecoins": 28,
+          "Total Value": 2631936040.0039,
+          "7D \u0394 value": -8.044667788066198,
+          "Market Share": 0.9696105810993455,
+          "30D \u0394 share": -7.575972921761366
+        }
+      ],
+      "preview_note": "Preview: first 8 of 27 networks (Stablecoins \u00b7 Networks).",
       "info_html": "",
-      "warn_html": "<p class=\"alert warn\">Could not read data from the RWA.xyz Stablecoins page (the site layout may have changed).</p>",
+      "warn_html": "",
       "cta": [
         {
           "href": "rwa-stablecoins.html",
@@ -27,6 +138,278 @@
           "label": "See Stablecoins on RWA.xyz",
           "variant": "secondary"
         }
+      ],
+      "rows_full": [
+        {
+          "#": 1,
+          "Network": "Ethereum",
+          "Link": "https://app.rwa.xyz/networks/ethereum",
+          "Stablecoins": 103,
+          "Total Value": 135886572948.18094,
+          "7D \u0394 value": 2.8644881461356957,
+          "Market Share": 50.06088938228495,
+          "30D \u0394 share": 3.3887868067946805
+        },
+        {
+          "#": 2,
+          "Network": "TRON",
+          "Link": "https://app.rwa.xyz/networks/tron",
+          "Stablecoins": 6,
+          "Total Value": 88380849258.48853,
+          "7D \u0394 value": -3.3525150405606574,
+          "Market Share": 32.55968431795544,
+          "30D \u0394 share": -2.859904346301379
+        },
+        {
+          "#": 3,
+          "Network": "Solana",
+          "Link": "https://app.rwa.xyz/networks/solana",
+          "Stablecoins": 44,
+          "Total Value": 12525809695.219587,
+          "7D \u0394 value": -2.4512345208068482,
+          "Market Share": 4.614533724498747,
+          "30D \u0394 share": -1.954030014067654
+        },
+        {
+          "#": 4,
+          "Network": "BNB Chain",
+          "Link": "https://app.rwa.xyz/networks/bnb-chain",
+          "Stablecoins": 22,
+          "Total Value": 12168186387.233814,
+          "7D \u0394 value": -1.1871045120140005,
+          "Market Share": 4.482784571707692,
+          "30D \u0394 share": -0.6834567547181566
+        },
+        {
+          "#": 5,
+          "Network": "HyperEVM",
+          "Link": "https://app.rwa.xyz/networks/hyperevm",
+          "Stablecoins": 3,
+          "Total Value": 5519976141.750793,
+          "7D \u0394 value": -3.5086410211409484,
+          "Market Share": 2.0335704185461814,
+          "30D \u0394 share": -3.016826098522465
+        },
+        {
+          "#": 6,
+          "Network": "Base",
+          "Link": "https://app.rwa.xyz/networks/base",
+          "Stablecoins": 28,
+          "Total Value": 4461600371.036132,
+          "7D \u0394 value": -1.7807255733464133,
+          "Market Share": 1.6436626356569777,
+          "30D \u0394 share": -1.2801034931623185
+        },
+        {
+          "#": 7,
+          "Network": "Arbitrum",
+          "Link": "https://app.rwa.xyz/networks/arbitrum",
+          "Stablecoins": 18,
+          "Total Value": 2910993770.464225,
+          "7D \u0394 value": -26.753571613266384,
+          "Market Share": 1.0724160156081182,
+          "30D \u0394 share": -26.380235732309487
+        },
+        {
+          "#": 8,
+          "Network": "Polygon",
+          "Link": "https://app.rwa.xyz/networks/polygon",
+          "Stablecoins": 28,
+          "Total Value": 2631936040.0039,
+          "7D \u0394 value": -8.044667788066198,
+          "Market Share": 0.9696105810993455,
+          "30D \u0394 share": -7.575972921761366
+        },
+        {
+          "#": 9,
+          "Network": "Arc",
+          "Link": "https://app.rwa.xyz/networks/arc",
+          "Stablecoins": 2,
+          "Total Value": 1997777974.4180841,
+          "7D \u0394 value": 12.829285265207762,
+          "Market Share": 0.7359854621239661,
+          "30D \u0394 share": 13.404374338354334
+        },
+        {
+          "#": 10,
+          "Network": "Avalanche C-Chain",
+          "Link": "https://app.rwa.xyz/networks/avalanche-c-chain",
+          "Stablecoins": 19,
+          "Total Value": 939396593.0093154,
+          "7D \u0394 value": 3.641027272766418,
+          "Market Share": 0.34607561224366146,
+          "30D \u0394 share": 4.169283941007803
+        },
+        {
+          "#": 11,
+          "Network": "Robinhood",
+          "Link": "https://app.rwa.xyz/networks/robinhood",
+          "Stablecoins": 5,
+          "Total Value": 938233375.1234436,
+          "7D \u0394 value": -4.900671794290318,
+          "Market Share": 0.3456470804126738,
+          "30D \u0394 share": -4.415952030390975
+        },
+        {
+          "#": 12,
+          "Network": "XRP Ledger",
+          "Link": "https://app.rwa.xyz/networks/xrp-ledger",
+          "Stablecoins": 7,
+          "Total Value": 695896899.9973294,
+          "7D \u0394 value": 8.258544847439264,
+          "Market Share": 0.25636983092896276,
+          "30D \u0394 share": 8.81033692934575
+        },
+        {
+          "#": 13,
+          "Network": "Stellar",
+          "Link": "https://app.rwa.xyz/networks/stellar",
+          "Stablecoins": 16,
+          "Total Value": 655173379.9351225,
+          "7D \u0394 value": 63.68903504125889,
+          "Market Share": 0.24136720345178866,
+          "30D \u0394 share": 64.52335545040503
+        },
+        {
+          "#": 14,
+          "Network": "Aptos",
+          "Link": "https://app.rwa.xyz/networks/aptos",
+          "Stablecoins": 4,
+          "Total Value": 582083943.0924177,
+          "7D \u0394 value": -39.635137359519454,
+          "Market Share": 0.21444090651595057,
+          "30D \u0394 share": -39.32745861436977
+        },
+        {
+          "#": 15,
+          "Network": "Monad",
+          "Link": "https://app.rwa.xyz/networks/monad",
+          "Stablecoins": 12,
+          "Total Value": 389410077.1661864,
+          "7D \u0394 value": -19.209039069315235,
+          "Market Share": 0.14345946309792826,
+          "30D \u0394 share": -18.797248825930815
+        },
+        {
+          "#": 16,
+          "Network": "Optimism",
+          "Link": "https://app.rwa.xyz/networks/optimism",
+          "Stablecoins": 9,
+          "Total Value": 326146128.82027227,
+          "7D \u0394 value": -4.736502309382873,
+          "Market Share": 0.1201528960742745,
+          "30D \u0394 share": -4.250945776229041
+        },
+        {
+          "#": 17,
+          "Network": "Provenance",
+          "Link": "https://app.rwa.xyz/networks/provenance",
+          "Stablecoins": 1,
+          "Total Value": 227867239.27371308,
+          "7D \u0394 value": -26.292961243866664,
+          "Market Share": 0.08394675361691584,
+          "30D \u0394 share": -25.91727763918008
+        },
+        {
+          "#": 18,
+          "Network": "Celo",
+          "Link": "https://app.rwa.xyz/networks/celo",
+          "Stablecoins": 3,
+          "Total Value": 92319614.22539823,
+          "7D \u0394 value": -8.118433908380654,
+          "Market Share": 0.03401073332915155,
+          "30D \u0394 share": -7.650115026818266
+        },
+        {
+          "#": 19,
+          "Network": "Tempo",
+          "Link": "https://app.rwa.xyz/networks/tempo",
+          "Stablecoins": 6,
+          "Total Value": 44176087.0273268,
+          "7D \u0394 value": 14.731143639937555,
+          "Market Share": 0.016274560157319828,
+          "30D \u0394 share": 15.315926454982856
+        },
+        {
+          "#": 20,
+          "Network": "Hedera",
+          "Link": "https://app.rwa.xyz/networks/hedera",
+          "Stablecoins": 4,
+          "Total Value": 23893946.91766619,
+          "7D \u0394 value": 7.005281824594739,
+          "Market Share": 0.008802578559455,
+          "30D \u0394 share": 7.550686044799168
+        },
+        {
+          "#": 21,
+          "Network": "Plasma",
+          "Link": "https://app.rwa.xyz/networks/plasma",
+          "Stablecoins": 4,
+          "Total Value": 17652884.59674453,
+          "7D \u0394 value": -22.81973416489303,
+          "Market Share": 0.006503358528387257,
+          "30D \u0394 share": -22.426347577005064
+        },
+        {
+          "#": 22,
+          "Network": "Plume",
+          "Link": "https://app.rwa.xyz/networks/plume",
+          "Stablecoins": 8,
+          "Total Value": 10587626.455492761,
+          "7D \u0394 value": -20.29583605433715,
+          "Market Share": 0.0039005030836379772,
+          "30D \u0394 share": -19.88958519790663
+        },
+        {
+          "#": 23,
+          "Network": "ZKsync Era",
+          "Link": "https://app.rwa.xyz/networks/zksync-era",
+          "Stablecoins": 2,
+          "Total Value": 9259926.5561156,
+          "7D \u0394 value": -13.121939710249134,
+          "Market Share": 0.003411375744905717,
+          "30D \u0394 share": -12.679123618209138
+        },
+        {
+          "#": 24,
+          "Network": "Mantle",
+          "Link": "https://app.rwa.xyz/networks/mantle",
+          "Stablecoins": 1,
+          "Total Value": 5137218.428350173,
+          "7D \u0394 value": -0.1439231492688804,
+          "Market Share": 0.0018925616997666466,
+          "30D \u0394 share": 0.36504168684754945
+        },
+        {
+          "#": 25,
+          "Network": "Xlayer",
+          "Link": "https://app.rwa.xyz/networks/xlayer",
+          "Stablecoins": 2,
+          "Total Value": 1640150.0,
+          "7D \u0394 value": -65.25216359649588,
+          "Market Share": 0.0006042345902097738,
+          "30D \u0394 share": -65.07505442679611
+        },
+        {
+          "#": 26,
+          "Network": "SEI",
+          "Link": "https://app.rwa.xyz/networks/sei",
+          "Stablecoins": 1,
+          "Total Value": 8631.282411552076,
+          "7D \u0394 value": -0.022954043669080635,
+          "Market Share": 3.1797819656305806e-06,
+          "30D \u0394 share": 0.4866273700553289
+        },
+        {
+          "#": 27,
+          "Network": "Ink",
+          "Link": "https://app.rwa.xyz/networks/ink",
+          "Stablecoins": 2,
+          "Total Value": 159.34124803151758,
+          "7D \u0394 value": -0.02151379479021974,
+          "Market Share": 5.870163930606222e-08,
+          "30D \u0394 share": 0.4880749598598213
+        }
       ]
     },
     {
@@ -34,13 +417,129 @@
       "title": "US Treasuries",
       "anchor_id": "jd-rwa-treasuries",
       "kpi_window_note": "All % changes in this row are 30-day (30D) (RWA.xyz). Headline totals from the RWA.xyz US Treasuries Overview.",
-      "kpis": [],
+      "kpis": [
+        {
+          "label": "Distributed Value",
+          "value_display": "$15.64B",
+          "delta_30d_pct": 0.10564059681826009
+        },
+        {
+          "label": "Represented Value",
+          "value_display": "$172.56M",
+          "delta_30d_pct": 0.9344306105796668
+        },
+        {
+          "label": "7D Yield",
+          "value_display": "0.03873",
+          "delta_30d_pct": 0.011417723005609198
+        },
+        {
+          "label": "Assets",
+          "value_display": "122",
+          "delta_30d_pct": null
+        },
+        {
+          "label": "Holders",
+          "value_display": "86,541",
+          "delta_30d_pct": -4.6218730140389396e-05
+        }
+      ],
       "table_subheading": "By network (Distributed \u00b7 Networks)",
-      "columns": [],
-      "rows": [],
-      "preview_note": "",
+      "columns": [
+        "#",
+        "Network",
+        "Link",
+        "RWA Count",
+        "Distributed Value",
+        "7D \u0394 value",
+        "Market Share",
+        "30D \u0394 share"
+      ],
+      "rows": [
+        {
+          "#": 1,
+          "Network": "Ethereum",
+          "Link": "https://app.rwa.xyz/networks/ethereum",
+          "RWA Count": 69,
+          "Distributed Value": 5922598147.790349,
+          "7D \u0394 value": 39.1810351518571,
+          "Market Share": 37.88014178001707,
+          "30D \u0394 share": 25.882710486918768
+        },
+        {
+          "#": 2,
+          "Network": "BNB Chain",
+          "Link": "https://app.rwa.xyz/networks/bnb-chain",
+          "RWA Count": 37,
+          "Distributed Value": 4874774599.380906,
+          "7D \u0394 value": 7.853995460943166,
+          "Market Share": 31.178403187639535,
+          "30D \u0394 share": -2.451125825771657
+        },
+        {
+          "#": 3,
+          "Network": "Stellar",
+          "Link": "https://app.rwa.xyz/networks/stellar",
+          "RWA Count": 17,
+          "Distributed Value": 1826312331.1206827,
+          "7D \u0394 value": -12.162256584167213,
+          "Market Share": 11.68084822085313,
+          "30D \u0394 share": -20.554885856573563
+        },
+        {
+          "#": 4,
+          "Network": "Solana",
+          "Link": "https://app.rwa.xyz/networks/solana",
+          "RWA Count": 46,
+          "Distributed Value": 1658439284.9705575,
+          "7D \u0394 value": -11.612413149453015,
+          "Market Share": 10.607154779135735,
+          "30D \u0394 share": -20.05757828999496
+        },
+        {
+          "#": 5,
+          "Network": "XRP Ledger",
+          "Link": "https://app.rwa.xyz/networks/xrp-ledger",
+          "RWA Count": 5,
+          "Distributed Value": 414270376.94030124,
+          "7D \u0394 value": -4.210304793640368,
+          "Market Share": 2.649617654646121,
+          "30D \u0394 share": -13.362718878072185
+        },
+        {
+          "#": 6,
+          "Network": "Avalanche C-Chain",
+          "Link": "https://app.rwa.xyz/networks/avalanche-c-chain",
+          "RWA Count": 28,
+          "Distributed Value": 326567821.9608915,
+          "7D \u0394 value": -12.411863767048407,
+          "Market Share": 2.0886838998666835,
+          "30D \u0394 share": -20.78064383217567
+        },
+        {
+          "#": 7,
+          "Network": "SEI",
+          "Link": "https://app.rwa.xyz/networks/sei",
+          "RWA Count": 6,
+          "Distributed Value": 263012479.67012313,
+          "7D \u0394 value": 0.2738595656124988,
+          "Market Share": 1.6821924721560215,
+          "30D \u0394 share": -9.307002787185949
+        },
+        {
+          "#": 8,
+          "Network": "Arbitrum",
+          "Link": "https://app.rwa.xyz/networks/arbitrum",
+          "RWA Count": 49,
+          "Distributed Value": 101974342.33039507,
+          "7D \u0394 value": 34.02187897523046,
+          "Market Share": 0.652214188605811,
+          "30D \u0394 share": 21.21649599418639
+        }
+      ],
+      "preview_note": "Preview: first 8 of 24 networks (US Treasuries \u00b7 Distributed \u00b7 Networks).",
       "info_html": "",
-      "warn_html": "<p class=\"alert warn\">Could not read data from the RWA.xyz US Treasuries page (the site layout may have changed).</p>",
+      "warn_html": "",
       "cta": [
         {
           "href": "rwa-us-treasuries.html",
@@ -53,6 +552,248 @@
           "label": "See US Treasuries on RWA.xyz",
           "variant": "secondary"
         }
+      ],
+      "rows_full": [
+        {
+          "#": 1,
+          "Network": "Ethereum",
+          "Link": "https://app.rwa.xyz/networks/ethereum",
+          "RWA Count": 69,
+          "Distributed Value": 5922598147.790349,
+          "7D \u0394 value": 39.1810351518571,
+          "Market Share": 37.88014178001707,
+          "30D \u0394 share": 25.882710486918768
+        },
+        {
+          "#": 2,
+          "Network": "BNB Chain",
+          "Link": "https://app.rwa.xyz/networks/bnb-chain",
+          "RWA Count": 37,
+          "Distributed Value": 4874774599.380906,
+          "7D \u0394 value": 7.853995460943166,
+          "Market Share": 31.178403187639535,
+          "30D \u0394 share": -2.451125825771657
+        },
+        {
+          "#": 3,
+          "Network": "Stellar",
+          "Link": "https://app.rwa.xyz/networks/stellar",
+          "RWA Count": 17,
+          "Distributed Value": 1826312331.1206827,
+          "7D \u0394 value": -12.162256584167213,
+          "Market Share": 11.68084822085313,
+          "30D \u0394 share": -20.554885856573563
+        },
+        {
+          "#": 4,
+          "Network": "Solana",
+          "Link": "https://app.rwa.xyz/networks/solana",
+          "RWA Count": 46,
+          "Distributed Value": 1658439284.9705575,
+          "7D \u0394 value": -11.612413149453015,
+          "Market Share": 10.607154779135735,
+          "30D \u0394 share": -20.05757828999496
+        },
+        {
+          "#": 5,
+          "Network": "XRP Ledger",
+          "Link": "https://app.rwa.xyz/networks/xrp-ledger",
+          "RWA Count": 5,
+          "Distributed Value": 414270376.94030124,
+          "7D \u0394 value": -4.210304793640368,
+          "Market Share": 2.649617654646121,
+          "30D \u0394 share": -13.362718878072185
+        },
+        {
+          "#": 6,
+          "Network": "Avalanche C-Chain",
+          "Link": "https://app.rwa.xyz/networks/avalanche-c-chain",
+          "RWA Count": 28,
+          "Distributed Value": 326567821.9608915,
+          "7D \u0394 value": -12.411863767048407,
+          "Market Share": 2.0886838998666835,
+          "30D \u0394 share": -20.78064383217567
+        },
+        {
+          "#": 7,
+          "Network": "SEI",
+          "Link": "https://app.rwa.xyz/networks/sei",
+          "RWA Count": 6,
+          "Distributed Value": 263012479.67012313,
+          "7D \u0394 value": 0.2738595656124988,
+          "Market Share": 1.6821924721560215,
+          "30D \u0394 share": -9.307002787185949
+        },
+        {
+          "#": 8,
+          "Network": "Arbitrum",
+          "Link": "https://app.rwa.xyz/networks/arbitrum",
+          "RWA Count": 49,
+          "Distributed Value": 101974342.33039507,
+          "7D \u0394 value": 34.02187897523046,
+          "Market Share": 0.652214188605811,
+          "30D \u0394 share": 21.21649599418639
+        },
+        {
+          "#": 9,
+          "Network": "Aptos",
+          "Link": "https://app.rwa.xyz/networks/aptos",
+          "RWA Count": 4,
+          "Distributed Value": 63606678.90574297,
+          "7D \u0394 value": -14.485234644149813,
+          "Market Share": 0.4068197698006059,
+          "30D \u0394 share": -22.655910427005878
+        },
+        {
+          "#": 10,
+          "Network": "Hedera",
+          "Link": "https://app.rwa.xyz/networks/hedera",
+          "RWA Count": 8,
+          "Distributed Value": 37662957.60999999,
+          "7D \u0394 value": -4.080079058335573,
+          "Market Share": 0.24088721512430306,
+          "30D \u0394 share": -13.244935815764636
+        },
+        {
+          "#": 11,
+          "Network": "Base",
+          "Link": "https://app.rwa.xyz/networks/base",
+          "RWA Count": 27,
+          "Distributed Value": 31886205.946031652,
+          "7D \u0394 value": -9.446248194775864,
+          "Market Share": 0.20393988785363365,
+          "30D \u0394 share": -18.098383809518403
+        },
+        {
+          "#": 12,
+          "Network": "Optimism",
+          "Link": "https://app.rwa.xyz/networks/optimism",
+          "RWA Count": 14,
+          "Distributed Value": 26718275.961480733,
+          "7D \u0394 value": 0.2430490362653429,
+          "Market Share": 0.17088650222134547,
+          "30D \u0394 share": -9.334869464147548
+        },
+        {
+          "#": 13,
+          "Network": "Polygon",
+          "Link": "https://app.rwa.xyz/networks/polygon",
+          "RWA Count": 15,
+          "Distributed Value": 20721710.82821344,
+          "7D \u0394 value": -32.79036699427945,
+          "Market Share": 0.1325332775430817,
+          "30D \u0394 share": -39.212043046237596
+        },
+        {
+          "#": 14,
+          "Network": "Tempo",
+          "Link": "https://app.rwa.xyz/networks/tempo",
+          "RWA Count": 7,
+          "Distributed Value": 18667555.74243854,
+          "7D \u0394 value": 5.4047513548424915,
+          "Market Share": 0.11939517768460542,
+          "30D \u0394 share": -4.666352105585319
+        },
+        {
+          "#": 15,
+          "Network": "Plume",
+          "Link": "https://app.rwa.xyz/networks/plume",
+          "RWA Count": 16,
+          "Distributed Value": 15385534.2288236,
+          "7D \u0394 value": 52.615135202720786,
+          "Market Share": 0.09840380917394871,
+          "30D \u0394 share": 38.03322313046992
+        },
+        {
+          "#": 16,
+          "Network": "Sui",
+          "Link": "https://app.rwa.xyz/networks/sui",
+          "RWA Count": 1,
+          "Distributed Value": 12528050.95,
+          "7D \u0394 value": 0.3005983417147267,
+          "Market Share": 0.08012773015679475,
+          "30D \u0394 share": -9.282818819828776
+        },
+        {
+          "#": 17,
+          "Network": "NEAR",
+          "Link": "https://app.rwa.xyz/networks/near",
+          "RWA Count": 1,
+          "Distributed Value": 12009633.904580543,
+          "7D \u0394 value": 0.0,
+          "Market Share": 0.0768120044074472,
+          "30D \u0394 share": -9.55469590409989
+        },
+        {
+          "#": 18,
+          "Network": "Monad",
+          "Link": "https://app.rwa.xyz/networks/monad",
+          "RWA Count": 11,
+          "Distributed Value": 4595602.943682729,
+          "7D \u0394 value": -9.172737148811104,
+          "Market Share": 0.02939285879733602,
+          "30D \u0394 share": -17.851005912259694
+        },
+        {
+          "#": 19,
+          "Network": "Robinhood",
+          "Link": "https://app.rwa.xyz/networks/robinhood",
+          "RWA Count": 6,
+          "Distributed Value": 1642375.044991129,
+          "7D \u0394 value": 13.817996014458014,
+          "Market Share": 0.010504410059196227,
+          "30D \u0394 share": 2.9430326111360143
+        },
+        {
+          "#": 20,
+          "Network": "HyperEVM",
+          "Link": "https://app.rwa.xyz/networks/hyperevm",
+          "RWA Count": 13,
+          "Distributed Value": 1305110.788910129,
+          "7D \u0394 value": 0.2787606306270175,
+          "Market Share": 0.008347313204254837,
+          "30D \u0394 share": -9.302570004029636
+        },
+        {
+          "#": 21,
+          "Network": "Mantle",
+          "Link": "https://app.rwa.xyz/networks/mantle",
+          "RWA Count": 7,
+          "Distributed Value": 366391.1610175116,
+          "7D \u0394 value": -0.04101501324696576,
+          "Market Share": 0.0023433886243770354,
+          "30D \u0394 share": -9.591792057556084
+        },
+        {
+          "#": 22,
+          "Network": "Noble",
+          "Link": "https://app.rwa.xyz/networks/noble",
+          "RWA Count": 1,
+          "Distributed Value": 50903.08,
+          "7D \u0394 value": -29.523494116190868,
+          "Market Share": 0.00032556925851181476,
+          "30D \u0394 share": -36.2573099372239
+        },
+        {
+          "#": 23,
+          "Network": "Ink",
+          "Link": "https://app.rwa.xyz/networks/ink",
+          "RWA Count": 6,
+          "Distributed Value": 3893.6356665367994,
+          "7D \u0394 value": -25.03579297978894,
+          "Market Share": 2.4903170434275124e-05,
+          "30D \u0394 share": -32.19839499749001
+        },
+        {
+          "#": 24,
+          "Network": "Celo",
+          "Link": "https://app.rwa.xyz/networks/celo",
+          "RWA Count": 1,
+          "Distributed Value": 1.1261968615150683e-06,
+          "7D \u0394 value": 0.20908055076429877,
+          "Market Share": 7.203003769944641e-15,
+          "30D \u0394 share": -9.365592364155736
+        }
       ]
     },
     {
@@ -60,13 +801,124 @@
       "title": "Tokenized Stocks",
       "anchor_id": "jd-rwa-tokenized-stocks",
       "kpi_window_note": "All % changes in this row are 30-day (30D) (RWA.xyz). Headline totals from the RWA.xyz Tokenized Stocks Overview.",
-      "kpis": [],
-      "table_subheading": null,
-      "columns": [],
-      "rows": [],
-      "preview_note": "",
+      "kpis": [
+        {
+          "label": "Distributed Value",
+          "value_display": "$3.56B",
+          "delta_30d_pct": -0.08273948274343977
+        },
+        {
+          "label": "Monthly Transfer Volume",
+          "value_display": "$93.59B",
+          "delta_30d_pct": 0.03443686153152177
+        },
+        {
+          "label": "Monthly Active Addresses",
+          "value_display": "1,679,258",
+          "delta_30d_pct": -0.152743146548375
+        },
+        {
+          "label": "Holders",
+          "value_display": "5,273,058",
+          "delta_30d_pct": 0.04382161595586423
+        }
+      ],
+      "table_subheading": "By Network (Distributed \u00b7 Networks)",
+      "columns": [
+        "#",
+        "Network",
+        "Link",
+        "RWA Count",
+        "Distributed Value",
+        "7D \u0394 value",
+        "Market Share",
+        "30D \u0394 share"
+      ],
+      "rows": [
+        {
+          "#": 1,
+          "Network": "BNB Chain",
+          "Link": "https://app.rwa.xyz/networks/bnb-chain",
+          "RWA Count": 2982,
+          "Distributed Value": 1530445516.2397728,
+          "7D \u0394 value": -11.826131748818035,
+          "Market Share": 42.967334626478745,
+          "30D \u0394 share": -3.872600431007641
+        },
+        {
+          "#": 2,
+          "Network": "Ethereum",
+          "Link": "https://app.rwa.xyz/networks/ethereum",
+          "RWA Count": 2918,
+          "Distributed Value": 729384480.7122904,
+          "7D \u0394 value": -2.230376394774447,
+          "Market Share": 20.477505877586218,
+          "30D \u0394 share": 6.588719088929403
+        },
+        {
+          "#": 3,
+          "Network": "Solana",
+          "Link": "https://app.rwa.xyz/networks/solana",
+          "RWA Count": 2284,
+          "Distributed Value": 614923865.1197188,
+          "7D \u0394 value": -1.3065671037688629,
+          "Market Share": 17.264018354160868,
+          "30D \u0394 share": 7.59585858051965
+        },
+        {
+          "#": 4,
+          "Network": "Arbitrum",
+          "Link": "https://app.rwa.xyz/networks/arbitrum",
+          "RWA Count": 5613,
+          "Distributed Value": 219241959.02679175,
+          "7D \u0394 value": 3.982615328391934,
+          "Market Share": 6.15522899555024,
+          "30D \u0394 share": 13.36214016863405
+        },
+        {
+          "#": 5,
+          "Network": "Robinhood",
+          "Link": "https://app.rwa.xyz/networks/robinhood",
+          "RWA Count": 379,
+          "Distributed Value": 144589217.30409804,
+          "7D \u0394 value": -2.4095662257655506,
+          "Market Share": 4.059349527547971,
+          "30D \u0394 share": 6.3933658303730905
+        },
+        {
+          "#": 6,
+          "Network": "Base",
+          "Link": "https://app.rwa.xyz/networks/base",
+          "RWA Count": 1496,
+          "Distributed Value": 81523466.8094888,
+          "7D \u0394 value": 28.65202538013666,
+          "Market Share": 2.2887754194087577,
+          "30D \u0394 share": 40.256800505185524
+        },
+        {
+          "#": 7,
+          "Network": "Avalanche C-Chain",
+          "Link": "https://app.rwa.xyz/networks/avalanche-c-chain",
+          "RWA Count": 745,
+          "Distributed Value": 76196339.78376101,
+          "7D \u0394 value": -56.79227267909284,
+          "Market Share": 2.1392160609844337,
+          "30D \u0394 share": -52.89481395085291
+        },
+        {
+          "#": 8,
+          "Network": "Provenance",
+          "Link": "https://app.rwa.xyz/networks/provenance",
+          "RWA Count": 1,
+          "Distributed Value": 56016852.66,
+          "7D \u0394 value": -12.764237829533126,
+          "Market Share": 1.5726759479017556,
+          "30D \u0394 share": -4.8953263230158095
+        }
+      ],
+      "preview_note": "Preview: first 8 of 22 networks (Tokenized Stocks \u00b7 Distributed \u00b7 Networks), sorted by #.",
       "info_html": "",
-      "warn_html": "<p class=\"alert warn\">Could not read data from the RWA.xyz Tokenized Stocks page (the site layout may have changed).</p>",
+      "warn_html": "",
       "cta": [
         {
           "href": "rwa-tokenized-stocks.html",
@@ -79,6 +931,228 @@
           "label": "See Tokenized Stocks on RWA.xyz",
           "variant": "secondary"
         }
+      ],
+      "rows_full": [
+        {
+          "#": 1,
+          "Network": "BNB Chain",
+          "Link": "https://app.rwa.xyz/networks/bnb-chain",
+          "RWA Count": 2982,
+          "Distributed Value": 1530445516.2397728,
+          "7D \u0394 value": -11.826131748818035,
+          "Market Share": 42.967334626478745,
+          "30D \u0394 share": -3.872600431007641
+        },
+        {
+          "#": 2,
+          "Network": "Ethereum",
+          "Link": "https://app.rwa.xyz/networks/ethereum",
+          "RWA Count": 2918,
+          "Distributed Value": 729384480.7122904,
+          "7D \u0394 value": -2.230376394774447,
+          "Market Share": 20.477505877586218,
+          "30D \u0394 share": 6.588719088929403
+        },
+        {
+          "#": 3,
+          "Network": "Solana",
+          "Link": "https://app.rwa.xyz/networks/solana",
+          "RWA Count": 2284,
+          "Distributed Value": 614923865.1197188,
+          "7D \u0394 value": -1.3065671037688629,
+          "Market Share": 17.264018354160868,
+          "30D \u0394 share": 7.59585858051965
+        },
+        {
+          "#": 4,
+          "Network": "Arbitrum",
+          "Link": "https://app.rwa.xyz/networks/arbitrum",
+          "RWA Count": 5613,
+          "Distributed Value": 219241959.02679175,
+          "7D \u0394 value": 3.982615328391934,
+          "Market Share": 6.15522899555024,
+          "30D \u0394 share": 13.36214016863405
+        },
+        {
+          "#": 5,
+          "Network": "Robinhood",
+          "Link": "https://app.rwa.xyz/networks/robinhood",
+          "RWA Count": 379,
+          "Distributed Value": 144589217.30409804,
+          "7D \u0394 value": -2.4095662257655506,
+          "Market Share": 4.059349527547971,
+          "30D \u0394 share": 6.3933658303730905
+        },
+        {
+          "#": 6,
+          "Network": "Base",
+          "Link": "https://app.rwa.xyz/networks/base",
+          "RWA Count": 1496,
+          "Distributed Value": 81523466.8094888,
+          "7D \u0394 value": 28.65202538013666,
+          "Market Share": 2.2887754194087577,
+          "30D \u0394 share": 40.256800505185524
+        },
+        {
+          "#": 7,
+          "Network": "Avalanche C-Chain",
+          "Link": "https://app.rwa.xyz/networks/avalanche-c-chain",
+          "RWA Count": 745,
+          "Distributed Value": 76196339.78376101,
+          "7D \u0394 value": -56.79227267909284,
+          "Market Share": 2.1392160609844337,
+          "30D \u0394 share": -52.89481395085291
+        },
+        {
+          "#": 8,
+          "Network": "Provenance",
+          "Link": "https://app.rwa.xyz/networks/provenance",
+          "RWA Count": 1,
+          "Distributed Value": 56016852.66,
+          "7D \u0394 value": -12.764237829533126,
+          "Market Share": 1.5726759479017556,
+          "30D \u0394 share": -4.8953263230158095
+        },
+        {
+          "#": 9,
+          "Network": "Stellar",
+          "Link": "https://app.rwa.xyz/networks/stellar",
+          "RWA Count": 7,
+          "Distributed Value": 31852128.17219402,
+          "7D \u0394 value": 1.662626736376797,
+          "Market Share": 0.8942500959477048,
+          "30D \u0394 share": 10.83288206979643
+        },
+        {
+          "#": 10,
+          "Network": "Algorand",
+          "Link": "https://app.rwa.xyz/networks/algorand",
+          "RWA Count": 1,
+          "Distributed Value": 30638850.0,
+          "7D \u0394 value": -2.292263610315198,
+          "Market Share": 0.8601872504125385,
+          "30D \u0394 share": 6.521249472199488
+        },
+        {
+          "#": 11,
+          "Network": "Ink",
+          "Link": "https://app.rwa.xyz/networks/ink",
+          "RWA Count": 1537,
+          "Distributed Value": 23213348.464187566,
+          "7D \u0394 value": -1.6090794809089624,
+          "Market Share": 0.6517159223755993,
+          "30D \u0394 share": 7.266058734730045
+        },
+        {
+          "#": 12,
+          "Network": "Monad",
+          "Link": "https://app.rwa.xyz/networks/monad",
+          "RWA Count": 1644,
+          "Distributed Value": 9313313.29343801,
+          "7D \u0394 value": 0.31509909427852895,
+          "Market Share": 0.2614717378136904,
+          "30D \u0394 share": 9.363803638154575
+        },
+        {
+          "#": 13,
+          "Network": "HyperEVM",
+          "Link": "https://app.rwa.xyz/networks/hyperevm",
+          "RWA Count": 2353,
+          "Distributed Value": 6656262.204907302,
+          "7D \u0394 value": -24.22894085939068,
+          "Market Share": 0.18687489524130682,
+          "30D \u0394 share": -17.394177864285034
+        },
+        {
+          "#": 14,
+          "Network": "Mantle",
+          "Link": "https://app.rwa.xyz/networks/mantle",
+          "RWA Count": 1533,
+          "Distributed Value": 3905997.3003850286,
+          "7D \u0394 value": -6.859432257115176,
+          "Market Share": 0.10966107010990936,
+          "30D \u0394 share": 1.54210934692741
+        },
+        {
+          "#": 15,
+          "Network": "Optimism",
+          "Link": "https://app.rwa.xyz/networks/optimism",
+          "RWA Count": 1542,
+          "Distributed Value": 1962069.715311345,
+          "7D \u0394 value": 13.300754542456572,
+          "Market Share": 0.055085205663116546,
+          "30D \u0394 share": 23.520801790671726
+        },
+        {
+          "#": 16,
+          "Network": "Xlayer",
+          "Link": "https://app.rwa.xyz/networks/xlayer",
+          "RWA Count": 4,
+          "Distributed Value": 851399.8189532,
+          "7D \u0394 value": 19.317399455378347,
+          "Market Share": 0.023903092618263618,
+          "30D \u0394 share": 30.08016502470362
+        },
+        {
+          "#": 17,
+          "Network": "Liquid Network",
+          "Link": "https://app.rwa.xyz/networks/liquid-network",
+          "RWA Count": 4,
+          "Distributed Value": 720900.0,
+          "7D \u0394 value": -28.65625556677157,
+          "Market Share": 0.020239303656057556,
+          "30D \u0394 share": -22.220848830808883
+        },
+        {
+          "#": 18,
+          "Network": "Polygon",
+          "Link": "https://app.rwa.xyz/networks/polygon",
+          "RWA Count": 53,
+          "Distributed Value": 444704.45531489357,
+          "7D \u0394 value": -87.06279810057471,
+          "Market Share": 0.01248509988669692,
+          "30D \u0394 share": -85.89582604283544
+        },
+        {
+          "#": 19,
+          "Network": "Plume",
+          "Link": "https://app.rwa.xyz/networks/plume",
+          "RWA Count": 736,
+          "Distributed Value": 567.5401328247575,
+          "7D \u0394 value": 0.6876875844786381,
+          "Market Share": 1.5933717693493558e-05,
+          "30D \u0394 share": 9.770000659819123
+        },
+        {
+          "#": 20,
+          "Network": "Hedera",
+          "Link": "https://app.rwa.xyz/networks/hedera",
+          "RWA Count": 36,
+          "Distributed Value": 117.1731701406084,
+          "7D \u0394 value": -6.047840013054863,
+          "Market Share": 3.2896426284070886e-06,
+          "30D \u0394 share": 2.426909497802456
+        },
+        {
+          "#": 21,
+          "Network": "Plasma",
+          "Link": "https://app.rwa.xyz/networks/plasma",
+          "RWA Count": 36,
+          "Distributed Value": 76.84800000000001,
+          "7D \u0394 value": -7.127836995141753,
+          "Market Share": 2.157511454238745e-06,
+          "30D \u0394 share": 1.2494937453866874
+        },
+        {
+          "#": 22,
+          "Network": "Tempo",
+          "Link": "https://app.rwa.xyz/networks/tempo",
+          "RWA Count": 726,
+          "Distributed Value": 4.83647797472,
+          "7D \u0394 value": 0.0,
+          "Market Share": 1.357843617092417e-07,
+          "30D \u0394 share": 0.0
+        }
       ]
     },
     {
@@ -86,13 +1160,124 @@
       "title": "Tokenized Money Market Funds",
       "anchor_id": "jd-rwa-tokenized-mmf",
       "kpi_window_note": "Distributed value uses a 30-day (30D) % change vs summed token values 30 days ago. Top network share is the largest network by distributed value; the 30D figure is the change in market-share percentage points (pp), not a percent of total. Fund universe: fixed curated TMMF population on RWA.xyz US Treasuries and Non-U.S. Government Debt; KPIs, charts, and league tables use the same fund set.",
-      "kpis": [],
+      "kpis": [
+        {
+          "label": "Distributed value",
+          "value_display": "$14.12B",
+          "delta_30d_pct": 0.12063302463644043
+        },
+        {
+          "label": "Top network share",
+          "value_display": "39.4% \u00b7 Ethereum",
+          "delta_30d_pct": 0.08663331587831996
+        },
+        {
+          "label": "Tokenized funds",
+          "value_display": "18",
+          "delta_30d_pct": null
+        },
+        {
+          "label": "Active networks",
+          "value_display": "20",
+          "delta_30d_pct": null
+        }
+      ],
       "table_subheading": "By network (Tokenized MMFs)",
-      "columns": [],
-      "rows": [],
-      "preview_note": "",
+      "columns": [
+        "#",
+        "Network",
+        "Link",
+        "RWA Count",
+        "Distributed Value",
+        "7D \u0394 value",
+        "Market Share",
+        "30D \u0394 share"
+      ],
+      "rows": [
+        {
+          "#": 1,
+          "Network": "Ethereum",
+          "Link": "https://app.rwa.xyz/networks/ethereum",
+          "RWA Count": 17,
+          "Distributed Value": 5565423342.21083,
+          "7D \u0394 value": 5.5237835098901185,
+          "Market Share": 39.41700846803469,
+          "30D \u0394 share": 8.663331587831996
+        },
+        {
+          "#": 2,
+          "Network": "BNB Chain",
+          "Link": "https://app.rwa.xyz/networks/bnb-chain",
+          "RWA Count": 6,
+          "Distributed Value": 4596277084.887785,
+          "7D \u0394 value": 0.04860268375759964,
+          "Market Share": 32.55304792402124,
+          "30D \u0394 share": -1.117866462965894
+        },
+        {
+          "#": 3,
+          "Network": "Stellar",
+          "Link": "https://app.rwa.xyz/networks/stellar",
+          "RWA Count": 6,
+          "Distributed Value": 1711362395.1421912,
+          "7D \u0394 value": -1.5862785659373282,
+          "Market Share": 12.120692690090866,
+          "30D \u0394 share": -3.4077182228730614
+        },
+        {
+          "#": 4,
+          "Network": "Solana",
+          "Link": "https://app.rwa.xyz/networks/solana",
+          "RWA Count": 11,
+          "Distributed Value": 1224823416.4109046,
+          "7D \u0394 value": -3.253178180695581,
+          "Market Share": 8.6747893211188,
+          "30D \u0394 share": -2.832539565890209
+        },
+        {
+          "#": 5,
+          "Network": "Avalanche C-Chain",
+          "Link": "https://app.rwa.xyz/networks/avalanche-c-chain",
+          "RWA Count": 4,
+          "Distributed Value": 322168511.54937285,
+          "7D \u0394 value": -0.12606073719040517,
+          "Market Share": 2.281752558077854,
+          "30D \u0394 share": -0.5761890654507342
+        },
+        {
+          "#": 6,
+          "Network": "SEI",
+          "Link": "https://app.rwa.xyz/networks/sei",
+          "RWA Count": 1,
+          "Distributed Value": 261449861.30412313,
+          "7D \u0394 value": 0.05467688498491052,
+          "Market Share": 1.8517138343868182,
+          "30D \u0394 share": -0.2176766519556606
+        },
+        {
+          "#": 7,
+          "Network": "XRP Ledger",
+          "Link": "https://app.rwa.xyz/networks/xrp-ledger",
+          "RWA Count": 1,
+          "Distributed Value": 169750715.2042741,
+          "7D \u0394 value": 0.06554245298222126,
+          "Market Share": 1.202256318564947,
+          "30D \u0394 share": -0.2745890630297497
+        },
+        {
+          "#": 8,
+          "Network": "Arbitrum",
+          "Link": "https://app.rwa.xyz/networks/arbitrum",
+          "RWA Count": 6,
+          "Distributed Value": 88803983.3343655,
+          "7D \u0394 value": 1.3590118498842123,
+          "Market Share": 0.628952578779998,
+          "30D \u0394 share": 0.06960579302144428
+        }
+      ],
+      "preview_note": "Preview: first 8 of 19 networks (Tokenized MMFs), sorted by distributed value.",
       "info_html": "",
-      "warn_html": "<p class=\"alert warn\">Could not read data from the RWA.xyz US Treasuries page (the site layout may have changed).</p>",
+      "warn_html": "",
       "cta": [
         {
           "href": "rwa-tokenized-mmf.html",
@@ -105,13 +1290,205 @@
           "label": "See US Treasuries on RWA.xyz",
           "variant": "secondary"
         }
+      ],
+      "rows_full": [
+        {
+          "#": 1,
+          "Network": "Ethereum",
+          "Link": "https://app.rwa.xyz/networks/ethereum",
+          "RWA Count": 17,
+          "Distributed Value": 5565423342.21083,
+          "7D \u0394 value": 5.5237835098901185,
+          "Market Share": 39.41700846803469,
+          "30D \u0394 share": 8.663331587831996
+        },
+        {
+          "#": 2,
+          "Network": "BNB Chain",
+          "Link": "https://app.rwa.xyz/networks/bnb-chain",
+          "RWA Count": 6,
+          "Distributed Value": 4596277084.887785,
+          "7D \u0394 value": 0.04860268375759964,
+          "Market Share": 32.55304792402124,
+          "30D \u0394 share": -1.117866462965894
+        },
+        {
+          "#": 3,
+          "Network": "Stellar",
+          "Link": "https://app.rwa.xyz/networks/stellar",
+          "RWA Count": 6,
+          "Distributed Value": 1711362395.1421912,
+          "7D \u0394 value": -1.5862785659373282,
+          "Market Share": 12.120692690090866,
+          "30D \u0394 share": -3.4077182228730614
+        },
+        {
+          "#": 4,
+          "Network": "Solana",
+          "Link": "https://app.rwa.xyz/networks/solana",
+          "RWA Count": 11,
+          "Distributed Value": 1224823416.4109046,
+          "7D \u0394 value": -3.253178180695581,
+          "Market Share": 8.6747893211188,
+          "30D \u0394 share": -2.832539565890209
+        },
+        {
+          "#": 5,
+          "Network": "Avalanche C-Chain",
+          "Link": "https://app.rwa.xyz/networks/avalanche-c-chain",
+          "RWA Count": 4,
+          "Distributed Value": 322168511.54937285,
+          "7D \u0394 value": -0.12606073719040517,
+          "Market Share": 2.281752558077854,
+          "30D \u0394 share": -0.5761890654507342
+        },
+        {
+          "#": 6,
+          "Network": "SEI",
+          "Link": "https://app.rwa.xyz/networks/sei",
+          "RWA Count": 1,
+          "Distributed Value": 261449861.30412313,
+          "7D \u0394 value": 0.05467688498491052,
+          "Market Share": 1.8517138343868182,
+          "30D \u0394 share": -0.2176766519556606
+        },
+        {
+          "#": 7,
+          "Network": "XRP Ledger",
+          "Link": "https://app.rwa.xyz/networks/xrp-ledger",
+          "RWA Count": 1,
+          "Distributed Value": 169750715.2042741,
+          "7D \u0394 value": 0.06554245298222126,
+          "Market Share": 1.202256318564947,
+          "30D \u0394 share": -0.2745890630297497
+        },
+        {
+          "#": 8,
+          "Network": "Arbitrum",
+          "Link": "https://app.rwa.xyz/networks/arbitrum",
+          "RWA Count": 6,
+          "Distributed Value": 88803983.3343655,
+          "7D \u0394 value": 1.3590118498842123,
+          "Market Share": 0.628952578779998,
+          "30D \u0394 share": 0.06960579302144428
+        },
+        {
+          "#": 9,
+          "Network": "Aptos",
+          "Link": "https://app.rwa.xyz/networks/aptos",
+          "RWA Count": 3,
+          "Distributed Value": 63606678.90574297,
+          "7D \u0394 value": 0.06681191829091632,
+          "Market Share": 0.45049313356551784,
+          "30D \u0394 share": -0.13985811249673633
+        },
+        {
+          "#": 10,
+          "Network": "Base",
+          "Link": "https://app.rwa.xyz/networks/base",
+          "RWA Count": 4,
+          "Distributed Value": 31303350.893188406,
+          "7D \u0394 value": -0.6011719572572609,
+          "Market Share": 0.22170540700404573,
+          "30D \u0394 share": -0.05350108545984487
+        },
+        {
+          "#": 11,
+          "Network": "Optimism",
+          "Link": "https://app.rwa.xyz/networks/optimism",
+          "RWA Count": 2,
+          "Distributed Value": 26703332.031452253,
+          "7D \u0394 value": 0.06149019314508889,
+          "Market Share": 0.18912585801431062,
+          "30D \u0394 share": -0.022203295587518893
+        },
+        {
+          "#": 12,
+          "Network": "Tempo",
+          "Link": "https://app.rwa.xyz/networks/tempo",
+          "RWA Count": 2,
+          "Distributed Value": 18667555.74243854,
+          "7D \u0394 value": 0.06609551454179388,
+          "Market Share": 0.13221262023257155,
+          "30D \u0394 share": -0.008352038003329575
+        },
+        {
+          "#": 13,
+          "Network": "Polygon",
+          "Link": "https://app.rwa.xyz/networks/polygon",
+          "RWA Count": 4,
+          "Distributed Value": 13734833.796152579,
+          "7D \u0394 value": 0.030781661648722577,
+          "Market Share": 0.09727670776522329,
+          "30D \u0394 share": -0.08204556961780582
+        },
+        {
+          "#": 14,
+          "Network": "Sui",
+          "Link": "https://app.rwa.xyz/networks/sui",
+          "RWA Count": 1,
+          "Distributed Value": 12528050.95,
+          "7D \u0394 value": 0.06211901051860097,
+          "Market Share": 0.08872969045117667,
+          "30D \u0394 share": -0.010405731499744194
+        },
+        {
+          "#": 15,
+          "Network": "Plume",
+          "Link": "https://app.rwa.xyz/networks/plume",
+          "RWA Count": 3,
+          "Distributed Value": 7729800.135627783,
+          "7D \u0394 value": 67.74817432931918,
+          "Market Share": 0.05474616730256166,
+          "30D \u0394 share": 0.014383913488109884
+        },
+        {
+          "#": 16,
+          "Network": "Monad",
+          "Link": "https://app.rwa.xyz/networks/monad",
+          "RWA Count": 1,
+          "Distributed Value": 4594610.420166703,
+          "7D \u0394 value": 0.020399501309387523,
+          "Market Share": 0.03254124380178565,
+          "30D \u0394 share": -0.0038494627755024206
+        },
+        {
+          "#": 17,
+          "Network": "Mantle",
+          "Link": "https://app.rwa.xyz/networks/mantle",
+          "RWA Count": 1,
+          "Distributed Value": 366391.16101750924,
+          "7D \u0394 value": -0.174108217553665,
+          "Market Share": 0.0025949586596413724,
+          "30D \u0394 share": -0.0003142309164090784
+        },
+        {
+          "#": 18,
+          "Network": "Noble",
+          "Link": "https://app.rwa.xyz/networks/noble",
+          "RWA Count": 1,
+          "Distributed Value": 50903.08,
+          "7D \u0394 value": 0.062117319960021886,
+          "Market Share": 0.0003605201279462774,
+          "30D \u0394 share": -0.00021273581934603658
+        },
+        {
+          "#": 19,
+          "Network": "Celo",
+          "Link": "https://app.rwa.xyz/networks/celo",
+          "RWA Count": 1,
+          "Distributed Value": 1.1261968615150683e-06,
+          "7D \u0394 value": 0.020399501309378974,
+          "Market Share": 7.976268559900667e-15,
+          "30D \u0394 share": -9.435517921740612e-16
+        }
       ]
     }
   ],
-  "footer_note": "2026-12-30 14:49:14 UTC \u00b7 Source: RWA.xyz",
+  "footer_note": "2026-12-30 18:03:19 UTC \u00b7 Source: RWA.xyz",
   "links": {
     "rwa_global": "rwa-global.html",
     "hub_home": "index.html"
   },
-  "generated_at": "2026-12-08T23:56:04.774673+00:00"
+  "generated_at": "2026-12-30T18:03:16.185527+00:00"
 }
