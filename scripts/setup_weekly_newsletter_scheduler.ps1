@@ -161,6 +161,7 @@ Write-Host "  - StartWhenAvailable + WakeToRun: missed $sendLabel runs when the 
 Write-Host "  - Catch-up task sends after logon Sun (after $sendLabel) or Mon (before noon) if not sent yet."
 Write-Host "  - Monday $retryLabel retry sends if Sunday night failed or was missed."
 Write-Host '  - Modern Standby (S0) laptops often cannot wake from sleep on a timer; leave plugged in Sunday evening.'
-Write-Host '  - Send state: logs/newsletter-last-send.json prevents duplicate sends.'
+Write-Host '  - Send state: logs/newsletter-last-send.json prevents duplicate official sends.'
+Write-Host '  - A midweek review send does not block the Sunday 9:00 PM run.'
 Write-Host '  - Run log: logs/newsletter-outlook-run.log'
 Write-Host '  - Manual send now: powershell -File scripts/run_weekly_newsletter_outlook.ps1 -Force'

@@ -25,6 +25,7 @@ Task Scheduler (Sunday 9:00 PM local):
 
   Manual send: powershell -File scripts/run_weekly_newsletter_outlook.ps1 -Force
   Send state: logs/newsletter-last-send.json  Run log: logs/newsletter-outlook-run.log
+  Midweek review sends do not block the Sunday 9:00 PM official send.
 """
 
 from __future__ import annotations
