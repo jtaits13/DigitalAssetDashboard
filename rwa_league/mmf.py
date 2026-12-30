@@ -9,6 +9,7 @@ curated allowlist (``MMF_FUND_SLUGS``). Networks and platforms are aggregated fr
 from __future__ import annotations
 
 import logging
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from typing import Any
 
 from rwa_league.client import (
@@ -164,6 +165,20 @@ def _list_query_assets(props: dict[str, Any]) -> list[dict[str, Any]]:
     return [r for r in results if isinstance(r, dict)]
 
 
+def _asset_has_30d_token_values(asset: dict[str, Any]) -> bool:
+    """Listing pages now omit ``val_30d``; detail pages still carry the 30D level."""
+    tokens = asset.get("tokens") or []
+    if not isinstance(tokens, list) or not tokens:
+        return False
+    for tok in tokens:
+        if not isinstance(tok, dict):
+            continue
+        bridged = tok.get("bridged_token_value_dollar")
+        if isinstance(bridged, dict) and isinstance(bridged.get("val_30d"), (int, float)):
+            return True
+    return False
+
+
 def _fetch_rwa_asset_by_slug(slug: str) -> dict[str, Any] | None:
     """Load one RWA.xyz asset page when the fund is missing from listing-page results."""
     wanted = str(slug or "").strip().lower()
@@ -175,8 +190,8 @@ def _fetch_rwa_asset_by_slug(slug: str) -> dict[str, Any] | None:
     except Exception as exc:
         logger.debug("RWA asset fetch %s: %s", wanted, exc)
         return None
-    payload = _extract_next_data(r.text)
-    if not payload or payload.get("page") != "/assets/[assetSlug]":
+    payload = _extract_next_data(r.text, page="/assets/[assetSlug]")
+    if not payload:
         return None
     props = payload.get("props")
     if not isinstance(props, dict):
@@ -216,12 +231,25 @@ def collect_tokenized_mmf_assets() -> tuple[list[dict[str, Any]], str | None]:
         if slug in MMF_FUND_SLUG_SET and slug not in by_slug:
             by_slug[slug] = a
 
-    for slug in MMF_FUND_SLUGS:
-        if slug in by_slug:
-            continue
-        asset = _fetch_rwa_asset_by_slug(slug)
-        if asset is not None:
-            by_slug[slug] = asset
+    # Listing rows now ship current value only. Refresh from asset pages so 7D/30D
+    # token fields stay available for KPI deltas and the weekly TMMF chart.
+    need_detail = [
+        slug
+        for slug in MMF_FUND_SLUGS
+        if slug not in by_slug or not _asset_has_30d_token_values(by_slug[slug])
+    ]
+    if need_detail:
+        with ThreadPoolExecutor(max_workers=6) as pool:
+            futs = {pool.submit(_fetch_rwa_asset_by_slug, slug): slug for slug in need_detail}
+            for fut in as_completed(futs):
+                slug = futs[fut]
+                try:
+                    asset = fut.result()
+                except Exception as exc:
+                    logger.debug("RWA MMF detail fetch %s: %s", slug, exc)
+                    asset = None
+                if asset is not None:
+                    by_slug[slug] = asset
 
     mmfs = [by_slug[s] for s in MMF_FUND_SLUGS if s in by_slug]
     if not mmfs:

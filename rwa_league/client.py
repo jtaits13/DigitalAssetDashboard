@@ -261,20 +261,128 @@ def _dollar_subfield(b: object, key: str) -> float:
     return float(v) if isinstance(v, (int, float)) else 0.0
 
 
-def _extract_next_data(html: str) -> dict[str, Any] | None:
-    """Load the JSON payload RWA.xyz embeds in its HTML (Next.js pattern; id must match the live page)."""
+def _parse_json_value_at(text: str, start: int) -> tuple[Any, int] | None:
+    """Parse one JSON value starting at ``start``. Returns ``(value, end_index)``."""
+    if start < 0 or start >= len(text):
+        return None
+    decoder = json.JSONDecoder()
+    try:
+        value, end = decoder.raw_decode(text, start)
+    except json.JSONDecodeError:
+        return None
+    return value, end
+
+
+def _find_json_for_key(
+    text: str,
+    key: str,
+    *,
+    predicate: Any = None,
+) -> Any:
+    """Return the first JSON value for ``"key":`` that matches ``predicate``."""
+    needle = f'"{key}":'
+    pos = 0
+    while True:
+        idx = text.find(needle, pos)
+        if idx < 0:
+            return None
+        start = idx + len(needle)
+        while start < len(text) and text[start].isspace():
+            start += 1
+        parsed = _parse_json_value_at(text, start)
+        if parsed is None:
+            pos = idx + 1
+            continue
+        value, end = parsed
+        if predicate is None or predicate(value):
+            return value
+        pos = max(end, idx + 1)
+
+
+def _decode_next_flight(html: str) -> str:
+    """Join Next.js App Router flight strings from ``self.__next_f.push([1, "..."])``."""
+    chunks: list[str] = []
+    marker = 'self.__next_f.push([1,'
+    pos = 0
+    while True:
+        idx = html.find(marker, pos)
+        if idx < 0:
+            break
+        i = idx + len(marker)
+        while i < len(html) and html[i].isspace():
+            i += 1
+        if i >= len(html) or html[i] != '"':
+            pos = idx + len(marker)
+            continue
+        parsed = _parse_json_value_at(html, i)
+        if parsed is None or not isinstance(parsed[0], str):
+            pos = idx + len(marker)
+            continue
+        chunks.append(parsed[0])
+        pos = parsed[1]
+    return "".join(chunks)
+
+
+def _rsc_asset_object(value: Any) -> bool:
+    return (
+        isinstance(value, dict)
+        and bool(str(value.get("slug") or "").strip())
+        and ("tokens" in value or "name" in value)
+    )
+
+
+def _extract_rsc_page_payload(html: str, *, page: str | None = None) -> dict[str, Any] | None:
+    """Rebuild the old ``props.pageProps`` shape from an App Router flight payload."""
+    flight = _decode_next_flight(html)
+    if not flight:
+        return None
+    page_props: dict[str, Any] = {}
+    aggregates = _find_json_for_key(
+        flight,
+        "aggregates",
+        predicate=lambda v: isinstance(v, list)
+        and any(isinstance(item, dict) and item.get("label") for item in v),
+    )
+    if isinstance(aggregates, list):
+        page_props["aggregates"] = aggregates
+    list_query = _find_json_for_key(
+        flight,
+        "listQueryResponse",
+        predicate=lambda v: isinstance(v, dict) and isinstance(v.get("results"), list),
+    )
+    if isinstance(list_query, dict):
+        page_props["listQueryResponse"] = list_query
+    league_tabs = _find_json_for_key(
+        flight,
+        "leagueTableTabs",
+        predicate=lambda v: isinstance(v, (dict, list)),
+    )
+    if isinstance(league_tabs, (dict, list)):
+        page_props["leagueTableTabs"] = league_tabs
+    asset = _find_json_for_key(flight, "asset", predicate=_rsc_asset_object)
+    if isinstance(asset, dict):
+        page_props["asset"] = asset
+    if not page_props:
+        return None
+    return {"page": page or "/", "props": {"pageProps": page_props}}
+
+
+def _extract_next_data(html: str, *, page: str | None = None) -> dict[str, Any] | None:
+    """Load RWA.xyz page data from Pages Router JSON or App Router flight payloads."""
     m = re.search(
         r'<script id="__NEXT_DATA__" type="application/json">(.+?)</script>',
         html,
         re.DOTALL,
     )
-    if not m:
-        return None
-    try:
-        return json.loads(m.group(1))
-    except json.JSONDecodeError as e:
-        logger.debug("RWA.xyz page JSON parse error: %s", e)
-        return None
+    if m:
+        try:
+            payload = json.loads(m.group(1))
+        except json.JSONDecodeError as e:
+            logger.debug("RWA.xyz page JSON parse error: %s", e)
+            payload = None
+        if isinstance(payload, dict):
+            return payload
+    return _extract_rsc_page_payload(html, page=page)
 
 
 def _network_rows_from_props(props: dict[str, Any]) -> list[dict[str, Any]] | None:
@@ -1094,7 +1202,7 @@ def _fetch_networks_props_payload() -> tuple[dict[str, Any] | None, str | None]:
     except (requests.RequestException, OSError) as e:
         logger.debug("RWA /networks fetch: %s", e)
         return None, str(e)
-    payload = _extract_next_data(r.text)
+    payload = _extract_next_data(r.text, page="/networks")
     if not payload:
         return None, "Could not read data from the RWA.xyz Networks page (the site layout may have changed)."
     if payload.get("page") != "/networks":
@@ -1137,7 +1245,7 @@ def _fetch_platforms_props_payload() -> tuple[dict[str, Any] | None, str | None]
     except (requests.RequestException, OSError) as e:
         logger.debug("RWA /platforms fetch: %s", e)
         return None, str(e)
-    payload = _extract_next_data(r.text)
+    payload = _extract_next_data(r.text, page="/platforms")
     if not payload:
         return None, "Could not read data from the RWA.xyz Platforms page (the site layout may have changed)."
     if payload.get("page") != "/platforms":
@@ -1181,7 +1289,7 @@ def _fetch_asset_managers_props_payload() -> tuple[dict[str, Any] | None, str | 
     except (requests.RequestException, OSError) as e:
         logger.debug("RWA /asset-managers fetch: %s", e)
         return None, str(e)
-    payload = _extract_next_data(r.text)
+    payload = _extract_next_data(r.text, page="/asset-managers")
     if not payload:
         return None, "Could not read data from the RWA.xyz Asset Managers page (the site layout may have changed)."
     if payload.get("page") != "/asset-managers":
@@ -1227,7 +1335,7 @@ def _fetch_props_payload() -> tuple[dict[str, Any] | None, str | None]:
         logger.debug("RWA fetch: %s", e)
         return None, str(e)
 
-    payload = _extract_next_data(r.text)
+    payload = _extract_next_data(r.text, page="/")
     if not payload:
         return None, "Could not read data from the RWA.xyz homepage (the site layout may have changed)."
     props = payload.get("props")
@@ -1295,7 +1403,7 @@ def _fetch_stablecoins_props_payload() -> tuple[dict[str, Any] | None, str | Non
         logger.debug("RWA stablecoins fetch: %s", e)
         return None, str(e)
 
-    payload = _extract_next_data(r.text)
+    payload = _extract_next_data(r.text, page="/stablecoins")
     if not payload:
         return None, "Could not read data from the RWA.xyz Stablecoins page (the site layout may have changed)."
     props = payload.get("props")
@@ -1311,7 +1419,7 @@ def _fetch_government_bonds_props_payload() -> tuple[dict[str, Any] | None, str 
         logger.debug("RWA government bonds fetch: %s", e)
         return None, str(e)
 
-    payload = _extract_next_data(r.text)
+    payload = _extract_next_data(r.text, page="/government-bonds")
     if not payload:
         return None, (
             "Could not read data from the RWA.xyz Non-U.S. Government Debt page "
@@ -1335,7 +1443,7 @@ def _fetch_treasuries_props_payload() -> tuple[dict[str, Any] | None, str | None
         logger.debug("RWA treasuries fetch: %s", e)
         return None, str(e)
 
-    payload = _extract_next_data(r.text)
+    payload = _extract_next_data(r.text, page="/treasuries")
     if not payload:
         return None, "Could not read data from the RWA.xyz US Treasuries page (the site layout may have changed)."
     if payload.get("page") != "/treasuries":
@@ -1355,7 +1463,7 @@ def _fetch_stocks_props_payload() -> tuple[dict[str, Any] | None, str | None]:
         logger.debug("RWA tokenized stocks fetch: %s", e)
         return None, str(e)
 
-    payload = _extract_next_data(r.text)
+    payload = _extract_next_data(r.text, page="/stocks")
     if not payload:
         return None, "Could not read data from the RWA.xyz Tokenized Stocks page (the site layout may have changed)."
     if payload.get("page") != "/stocks":

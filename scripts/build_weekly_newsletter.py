@@ -100,7 +100,7 @@ def _parse_iso_dt(raw: object) -> datetime | None:
 def _newsletter_week_end(now: datetime | None = None) -> datetime:
     """Monday date assigned to the Sunday-night/Monday newsletter cycle.
 
-    Use local time, not UTC: the scheduled Sunday 10 PM run occurs on Monday
+    Use local time, not UTC: the scheduled Sunday 9 PM run occurs on Monday
     in UTC, but should carry the upcoming local Monday's date.
     """
     local_now = now.astimezone() if now is not None else datetime.now().astimezone()

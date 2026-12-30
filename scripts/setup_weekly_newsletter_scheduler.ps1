@@ -2,19 +2,22 @@
 # Run from repo root:  powershell -ExecutionPolicy Bypass -File scripts/setup_weekly_newsletter_scheduler.ps1
 #
 # Creates/updates:
-#   JPM Weekly Newsletter - Keep Awake   Sunday 9:45 PM  block sleep through send window
-#   JPM Weekly Newsletter - Prep         Sunday 9:55 PM  start Outlook
-#   JPM Weekly Newsletter                Sunday 10:00 PM build and send (wake + missed-run catch-up)
+#   JPM Weekly Newsletter - Keep Awake   Sunday 8:45 PM  block sleep through send window
+#   JPM Weekly Newsletter - Prep         Sunday 8:55 PM  start Outlook
+#   JPM Weekly Newsletter                Sunday 9:00 PM  build and send (wake + missed-run catch-up)
 #   JPM Weekly Newsletter - Catch-up     At logon  send if Sunday night was missed
+#   JPM Weekly Newsletter - Retry        Monday 8:00 AM  send if Sunday night failed
 
 $ErrorActionPreference = "Stop"
 
-$keepAwakeAt = "9:45PM"
-$prepAt = "9:55PM"
-$sendAt = "10:00PM"
-$keepAwakeLabel = "9:45 PM"
-$prepLabel = "9:55 PM"
-$sendLabel = "10:00 PM"
+$keepAwakeAt = "8:45PM"
+$prepAt = "8:55PM"
+$sendAt = "9:00PM"
+$retryAt = "8:00AM"
+$keepAwakeLabel = "8:45 PM"
+$prepLabel = "8:55 PM"
+$sendLabel = "9:00 PM"
+$retryLabel = "8:00 AM"
 $scheduleDay = "Sunday"
 
 $repoRoot = (Resolve-Path (Join-Path $PSScriptRoot "..")).Path
@@ -126,6 +129,18 @@ Register-ScheduledTask `
     -Force | Out-Null
 Write-Host "Registered: JPM Weekly Newsletter - Catch-up (at logon, 3 min delay)"
 
+# --- Monday morning retry if Sunday send failed ---
+$retryTrigger = New-ScheduledTaskTrigger -Weekly -DaysOfWeek Monday -At $retryAt
+Register-ScheduledTask `
+    -TaskName "JPM Weekly Newsletter - Retry" `
+    -Action $sendAction `
+    -Trigger $retryTrigger `
+    -Settings $sendSettings `
+    -Principal $principal `
+    -Description "Monday $retryLabel retry if the Sunday $sendLabel newsletter send failed or was missed." `
+    -Force | Out-Null
+Write-Host "Registered: JPM Weekly Newsletter - Retry (Monday $retryLabel)"
+
 # Allow scheduled wake timers on battery as well as AC.
 & powercfg /SETACVALUEINDEX SCHEME_CURRENT SUB_SLEEP RTCWAKE 1 | Out-Null
 & powercfg /SETDCVALUEINDEX SCHEME_CURRENT SUB_SLEEP RTCWAKE 1 | Out-Null
@@ -144,6 +159,7 @@ Write-Host ""
 Write-Host "Notes:"
 Write-Host "  - StartWhenAvailable + WakeToRun: missed $sendLabel runs when the PC wakes (if timer wake is supported)."
 Write-Host "  - Catch-up task sends after logon Sun (after $sendLabel) or Mon (before noon) if not sent yet."
+Write-Host "  - Monday $retryLabel retry sends if Sunday night failed or was missed."
 Write-Host '  - Modern Standby (S0) laptops often cannot wake from sleep on a timer; leave plugged in Sunday evening.'
 Write-Host '  - Send state: logs/newsletter-last-send.json prevents duplicate sends.'
 Write-Host '  - Run log: logs/newsletter-outlook-run.log'

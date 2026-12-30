@@ -18,8 +18,8 @@ $hour = $now.Hour
 $inWindow = $false
 if ($Force) {
     $inWindow = $true
-} elseif ($dow -eq "Sunday" -and $hour -ge 22) {
-    # After the 10:00 PM Sunday send window.
+} elseif ($dow -eq "Sunday" -and $hour -ge 21) {
+    # After the 9:00 PM Sunday send window.
     $inWindow = $true
 } elseif ($dow -eq "Monday" -and $hour -lt 12) {
     # Missed Sunday night — catch up Monday morning.

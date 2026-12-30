@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-11-02T03:16:18+00:00",
-  "week_end": "2026-11-02",
+  "updated_at": "2026-12-30T16:17:48+00:00",
+  "week_end": "2027-01-04",
   "latest": {
     "tmmf_kpis": [
       {
         "label": "Distributed value",
-        "value_display": "$12.77B",
-        "delta_30d_pct": -0.05530013698476432
+        "value_display": "$14.12B",
+        "delta_30d_pct": 0.12063302463644043
       },
       {
         "label": "Top network share",
-        "value_display": "32.5% \u00b7 Ethereum",
-        "delta_30d_pct": -0.08835225295736782
+        "value_display": "39.4% \u00b7 Ethereum",
+        "delta_30d_pct": 0.08663331587831996
       },
       {
         "label": "Tokenized funds",
@@ -27,332 +27,332 @@
     "stable_kpis": [
       {
         "label": "Market Cap",
-        "value_display": "$286.24B",
-        "delta_30d_pct": -0.029445804474262028
+        "value_display": "$271.44B",
+        "delta_30d_pct": -0.005091235795943954
       },
       {
         "label": "Monthly Transfer Volume",
-        "value_display": "$9.71T",
-        "delta_30d_pct": 0.36505046337938557
+        "value_display": "$407.46T",
+        "delta_30d_pct": 91.16232332420944
       },
       {
         "label": "Monthly Active Addresses",
-        "value_display": "57,706,733",
-        "delta_30d_pct": -0.10028700769886724
+        "value_display": "56,504,165",
+        "delta_30d_pct": -0.10434786137284285
       },
       {
         "label": "Holders",
-        "value_display": "304,390,389",
-        "delta_30d_pct": 0.03027773522802472
+        "value_display": "305,977,564",
+        "delta_30d_pct": 0.042379257808068074
       }
     ],
     "rwa_kpis": [
       {
         "label": "Distributed Asset Value",
-        "value_display": "$39.03B",
-        "delta_30d_pct": 0.0005863074257850971
+        "value_display": "$41.96B",
+        "delta_30d_pct": 0.01781026482167585
       },
       {
         "label": "Represented Asset Value",
-        "value_display": "$397.97B",
-        "delta_30d_pct": 0.017728668246396014
+        "value_display": "$457.64B",
+        "delta_30d_pct": 0.4992763063780718
       },
       {
         "label": "Total Asset Holders",
-        "value_display": "5,477,762",
-        "delta_30d_pct": 0.07533587056618167
+        "value_display": "6,226,985",
+        "delta_30d_pct": 0.03875567213342279
       },
       {
         "label": "Total Stablecoin Value",
-        "value_display": "$286.24B",
-        "delta_30d_pct": -0.029445804474261816
+        "value_display": "$271.44B",
+        "delta_30d_pct": -0.005091235795943954
       },
       {
         "label": "Total Stablecoin Holders",
-        "value_display": "304,390,389",
-        "delta_30d_pct": 0.03027773522802472
+        "value_display": "305,977,564",
+        "delta_30d_pct": 0.042379257808068074
       }
     ],
     "crypto": {
-      "generated_at": "2026-11-02T03:14:53.542872+00:00",
+      "generated_at": "2026-12-30T16:16:11.607248+00:00",
       "source": "CoinPaprika + CoinGecko",
       "primary": {
         "label": "Total market cap",
-        "value_display": "$2.76T",
+        "value_display": "$1.87T",
         "delta": {
-          "pct": -8.75,
+          "pct": -11.3656,
           "window": "1M"
         }
       },
       "btc_dominance": {
         "label": "BTC dominance",
-        "value_display": "57.2%",
+        "value_display": "52.5%",
         "delta": {
-          "pct": 1.3079,
+          "pct": -6.4973,
           "window": "1M"
         }
       },
       "stablecoin_share": {
         "label": "Stablecoin share",
-        "value_display": "10.7%",
+        "value_display": "14.9%",
         "delta": {
-          "pct": 9.0028,
+          "pct": 13.987,
           "window": "1M"
         }
       },
       "btc": {
         "label": "BTC price",
-        "value_display": "$78,465",
+        "value_display": "$48,761",
         "delta": {
-          "pct": -7.3427,
+          "pct": -17.218,
           "window": "1M"
         }
       },
       "eth": {
         "label": "ETH price",
-        "value_display": "$2,295",
+        "value_display": "$1,572",
         "delta": {
-          "pct": -14.4359,
+          "pct": -3.7532,
           "window": "1M"
         }
       }
     },
     "etp": {
-      "generated_at": "2026-11-02T03:16:05.155401+00:00",
-      "total_aum_display": "$137.24B",
-      "aggregate_pct": -11.1668,
+      "generated_at": "2026-12-30T16:17:35.386625+00:00",
+      "total_aum_display": "$73.69B",
+      "aggregate_pct": -16.6921,
       "aggregate_window": "1M",
-      "net_flow_1m_usd": 2689700000.0,
-      "net_flow_1m_display": "+$2.69B",
-      "net_flow_1m_pct": -56.014,
+      "net_flow_1m_usd": 2520000000.0,
+      "net_flow_1m_display": "+$2.52B",
+      "net_flow_1m_pct": 282.3396,
       "net_flow_pct_window": "1M",
       "ibit": {
-        "aum_display": "$65.79B",
+        "aum_display": "$33.97B",
         "delta": {
-          "pct": -8.4073,
+          "pct": -16.1604,
           "window": "1M"
         }
       },
       "etha": {
-        "aum_display": "$7.29B",
+        "aum_display": "$3.92B",
         "delta": {
-          "pct": -16.4679,
+          "pct": -3.3415,
           "window": "1M"
         }
       }
     },
     "etp_aum_series": [
       {
-        "date": "2025-10-27T00:00:00",
-        "aum_billions": 203.80060721026115
-      },
-      {
-        "date": "2025-11-03T00:00:00",
-        "aum_billions": 189.27622590787567
-      },
-      {
-        "date": "2025-11-10T00:00:00",
-        "aum_billions": 171.06038271655868
-      },
-      {
-        "date": "2025-11-17T00:00:00",
-        "aum_billions": 153.08977635122608
-      },
-      {
-        "date": "2025-11-24T00:00:00",
-        "aum_billions": 167.00381064546255
-      },
-      {
-        "date": "2025-12-01T00:00:00",
-        "aum_billions": 164.07366500268395
-      },
-      {
-        "date": "2025-12-08T00:00:00",
-        "aum_billions": 165.88661720202853
-      },
-      {
-        "date": "2025-12-15T00:00:00",
-        "aum_billions": 161.20863480151846
-      },
-      {
-        "date": "2025-12-22T00:00:00",
-        "aum_billions": 159.54938976049343
-      },
-      {
         "date": "2025-12-29T00:00:00",
-        "aum_billions": 165.11193433717293
+        "aum_billions": 139.42472433421017
       },
       {
         "date": "2026-01-05T00:00:00",
-        "aum_billions": 165.80113533021193
+        "aum_billions": 140.05744102940025
       },
       {
         "date": "2026-01-12T00:00:00",
-        "aum_billions": 176.14142147222267
+        "aum_billions": 148.90931698479716
       },
       {
         "date": "2026-01-19T00:00:00",
-        "aum_billions": 163.04021786616877
+        "aum_billions": 137.44344097903272
       },
       {
         "date": "2026-01-26T00:00:00",
-        "aum_billions": 151.3789474416631
+        "aum_billions": 127.33330439031967
       },
       {
         "date": "2026-02-02T00:00:00",
-        "aum_billions": 124.54388489684138
+        "aum_billions": 104.27534984653958
       },
       {
         "date": "2026-02-09T00:00:00",
-        "aum_billions": 122.51267621163937
+        "aum_billions": 102.56133592328385
       },
       {
         "date": "2026-02-16T00:00:00",
-        "aum_billions": 120.51001202113129
+        "aum_billions": 100.85824981351811
       },
       {
         "date": "2026-02-23T00:00:00",
-        "aum_billions": 116.80126171628774
+        "aum_billions": 97.6886225247563
       },
       {
         "date": "2026-03-02T00:00:00",
-        "aum_billions": 120.73923346538973
+        "aum_billions": 100.99945575884915
       },
       {
         "date": "2026-03-09T00:00:00",
-        "aum_billions": 127.38674527684883
+        "aum_billions": 106.45880705784334
       },
       {
         "date": "2026-03-16T00:00:00",
-        "aum_billions": 126.0222003394694
+        "aum_billions": 105.3243449654303
       },
       {
         "date": "2026-03-23T00:00:00",
-        "aum_billions": 118.11796830566409
+        "aum_billions": 98.58194705406802
       },
       {
         "date": "2026-03-30T00:00:00",
-        "aum_billions": 120.24382681864083
+        "aum_billions": 100.35393765673996
       },
       {
         "date": "2026-04-06T00:00:00",
-        "aum_billions": 132.4309435640339
+        "aum_billions": 110.80457733931685
       },
       {
         "date": "2026-04-13T00:00:00",
-        "aum_billions": 140.87475908061282
+        "aum_billions": 118.02959281073274
       },
       {
         "date": "2026-04-20T00:00:00",
-        "aum_billions": 140.01589623560966
+        "aum_billions": 117.24554143544101
       },
       {
         "date": "2026-04-27T00:00:00",
-        "aum_billions": 140.85352170024302
+        "aum_billions": 117.90659004546139
       },
       {
         "date": "2026-05-04T00:00:00",
-        "aum_billions": 144.35341874266442
+        "aum_billions": 120.90649615653439
       },
       {
         "date": "2026-05-11T00:00:00",
-        "aum_billions": 141.84844009145462
+        "aum_billions": 118.78615875586324
       },
       {
         "date": "2026-05-18T00:00:00",
-        "aum_billions": 135.68515807728926
+        "aum_billions": 113.52872340479091
       },
       {
         "date": "2026-05-25T00:00:00",
-        "aum_billions": 132.08140072457996
+        "aum_billions": 110.52905375141209
       },
       {
         "date": "2026-06-01T00:00:00",
-        "aum_billions": 107.92375388566506
+        "aum_billions": 90.07409380642055
       },
       {
         "date": "2026-06-08T00:00:00",
-        "aum_billions": 113.87509486304553
+        "aum_billions": 95.10390332456576
       },
       {
         "date": "2026-06-15T00:00:00",
-        "aum_billions": 113.50261169132627
+        "aum_billions": 94.85964815347558
       },
       {
         "date": "2026-06-22T00:00:00",
-        "aum_billions": 107.39783921576995
+        "aum_billions": 89.66932980547207
       },
       {
         "date": "2026-06-29T00:00:00",
-        "aum_billions": 110.92419660476935
+        "aum_billions": 92.6372194421991
       },
       {
         "date": "2026-07-06T00:00:00",
-        "aum_billions": 115.23291361481755
+        "aum_billions": 96.2494231441671
       },
       {
         "date": "2026-07-13T00:00:00",
-        "aum_billions": 115.46220738813903
+        "aum_billions": 96.40841343077778
       },
       {
         "date": "2026-07-20T00:00:00",
-        "aum_billions": 115.66735275742757
+        "aum_billions": 96.58748796815031
       },
       {
         "date": "2026-07-27T00:00:00",
-        "aum_billions": 113.72945052074161
+        "aum_billions": 94.93766532230394
       },
       {
         "date": "2026-08-03T00:00:00",
-        "aum_billions": 117.23093476419467
+        "aum_billions": 97.85150271090258
       },
       {
         "date": "2026-08-10T00:00:00",
-        "aum_billions": 113.94097316285253
+        "aum_billions": 95.08647581357225
       },
       {
         "date": "2026-08-17T00:00:00",
-        "aum_billions": 140.23829882562003
+        "aum_billions": 117.3597904048885
       },
       {
         "date": "2026-08-24T00:00:00",
-        "aum_billions": 141.29845614040462
+        "aum_billions": 118.26555705433725
       },
       {
         "date": "2026-08-31T00:00:00",
-        "aum_billions": 145.3108846091743
+        "aum_billions": 121.63503695533927
       },
       {
         "date": "2026-09-07T00:00:00",
-        "aum_billions": 142.09212666291012
+        "aum_billions": 118.91292350141974
       },
       {
         "date": "2026-09-14T00:00:00",
-        "aum_billions": 149.47768474421648
+        "aum_billions": 125.17053335652291
       },
       {
         "date": "2026-09-21T00:00:00",
-        "aum_billions": 154.49297456769125
+        "aum_billions": 129.48193465743492
       },
       {
         "date": "2026-09-28T00:00:00",
-        "aum_billions": 154.02630416777353
+        "aum_billions": 129.06943119690706
       },
       {
         "date": "2026-10-05T00:00:00",
-        "aum_billions": 148.8155304525163
+        "aum_billions": 124.58392168067142
       },
       {
         "date": "2026-10-12T00:00:00",
-        "aum_billions": 146.40916389066814
+        "aum_billions": 122.47636301361095
       },
       {
         "date": "2026-10-19T00:00:00",
-        "aum_billions": 145.68621544100856
+        "aum_billions": 121.84436490181625
       },
       {
         "date": "2026-10-26T00:00:00",
-        "aum_billions": 137.24099653
+        "aum_billions": 114.69838433841396
+      },
+      {
+        "date": "2026-11-02T00:00:00",
+        "aum_billions": 113.13165560725882
+      },
+      {
+        "date": "2026-11-09T00:00:00",
+        "aum_billions": 102.09293147985896
+      },
+      {
+        "date": "2026-11-16T00:00:00",
+        "aum_billions": 85.72749652627336
+      },
+      {
+        "date": "2026-11-23T00:00:00",
+        "aum_billions": 88.46001488826478
+      },
+      {
+        "date": "2026-11-30T00:00:00",
+        "aum_billions": 73.64394765185614
+      },
+      {
+        "date": "2026-12-07T00:00:00",
+        "aum_billions": 69.89919790653852
+      },
+      {
+        "date": "2026-12-14T00:00:00",
+        "aum_billions": 69.47169262796106
+      },
+      {
+        "date": "2026-12-21T00:00:00",
+        "aum_billions": 74.99821391937242
+      },
+      {
+        "date": "2026-12-28T00:00:00",
+        "aum_billions": 73.69420658
       }
     ],
     "sources": {
@@ -363,156 +363,16 @@
       "etp": "live"
     },
     "fingerprints": {
-      "tmmf": "$12.77B|-0.05530013698476432",
-      "stable": "$286.24B|-0.029445804474262028",
-      "rwa": "$39.03B|0.0005863074257850971",
-      "crypto": "$2.76T|-8.75",
-      "etp": "$137.24B|-11.1668"
+      "tmmf": "$14.12B|0.12063302463644043",
+      "stable": "$271.44B|-0.005091235795943954",
+      "rwa": "$41.96B|0.01781026482167585",
+      "crypto": "$1.87T|-11.3656",
+      "etp": "$73.69B|-16.6921"
     },
-    "fetched_at": "2026-11-02T03:14:52+00:00",
-    "tmmf_distributed_usd": 12772755562.824245
+    "fetched_at": "2026-12-30T16:16:10+00:00",
+    "tmmf_distributed_usd": 14119344817.159632
   },
   "history": [
-    {
-      "week_end": "2026-08-17",
-      "fetched_at": "2026-08-17T22:11:30+00:00",
-      "sources": {
-        "tmmf": "live",
-        "stable": "live",
-        "rwa": "live",
-        "crypto": "live",
-        "etp": "live"
-      },
-      "fingerprints": {
-        "tmmf": "$13.13B|0.019233724972921747",
-        "stable": "$297.97B|-0.0024240111886399364",
-        "rwa": "$38.08B|0.02083810504771643",
-        "crypto": "$2.30T|-1.1335",
-        "etp": "$97.75B|0.5577"
-      },
-      "tmmf_distributed_usd": 13127825838.069447,
-      "issues": []
-    },
-    {
-      "week_end": "2026-08-24",
-      "fetched_at": "2026-08-24T20:20:58+00:00",
-      "sources": {
-        "tmmf": "live",
-        "stable": "live",
-        "rwa": "live",
-        "crypto": "live",
-        "etp": "live"
-      },
-      "fingerprints": {
-        "tmmf": "$12.75B|-0.026865109725989565",
-        "stable": "$302.27B|0.016740383435096453",
-        "rwa": "$38.18B|0.016959655592936808",
-        "crypto": "$2.77T|20.6673",
-        "etp": "$123.28B|24.2506"
-      },
-      "tmmf_distributed_usd": 12749343996.776325,
-      "issues": []
-    },
-    {
-      "week_end": "2026-08-31",
-      "fetched_at": "2026-08-31T14:01:45+00:00",
-      "sources": {
-        "tmmf": "live",
-        "stable": "live",
-        "rwa": "live",
-        "crypto": "live",
-        "etp": "live"
-      },
-      "fingerprints": {
-        "tmmf": "$14.02B|0.059",
-        "stable": "$303.24B|0.0259",
-        "rwa": "$38.36B|0.0234",
-        "crypto": "$2.75T|21.4698",
-        "etp": "$127.01B|24.6418"
-      },
-      "tmmf_distributed_usd": 14020000000.0,
-      "issues": []
-    },
-    {
-      "week_end": "2026-09-07",
-      "fetched_at": "2026-09-07T21:13:31+00:00",
-      "sources": {
-        "tmmf": "live",
-        "stable": "live",
-        "rwa": "live",
-        "crypto": "live",
-        "etp": "live"
-      },
-      "fingerprints": {
-        "tmmf": "$14.92B|-0.007419022722060572",
-        "stable": "$304.88B|0.029232099796612874",
-        "rwa": "$39.18B|0.02222985944536529",
-        "crypto": "$2.82T|21.8669",
-        "etp": "$131.36B|27.9501"
-      },
-      "tmmf_distributed_usd": 14918269728.86517,
-      "issues": []
-    },
-    {
-      "week_end": "2026-09-14",
-      "fetched_at": "2026-09-14T01:03:34+00:00",
-      "sources": {
-        "tmmf": "live",
-        "stable": "live",
-        "rwa": "live",
-        "crypto": "live",
-        "etp": "live"
-      },
-      "fingerprints": {
-        "tmmf": "$14.83B|-0.014314780858550664",
-        "stable": "$304.58B|0.022708773149787292",
-        "rwa": "$38.86B|0.009228422903918735",
-        "crypto": "$2.75T|21.1876",
-        "etp": "$128.63B|21.4864"
-      },
-      "tmmf_distributed_usd": 14829593009.574585,
-      "issues": []
-    },
-    {
-      "week_end": "2026-09-21",
-      "fetched_at": "2026-09-21T22:55:44+00:00",
-      "sources": {
-        "tmmf": "live",
-        "stable": "live",
-        "rwa": "live",
-        "crypto": "live",
-        "etp": "live"
-      },
-      "fingerprints": {
-        "tmmf": "$13.88B|-0.05337840546573582",
-        "stable": "$304.66B|0.0084604986694947",
-        "rwa": "$38.47B|-0.0036596501433809572",
-        "crypto": "$3.07T|12.6317",
-        "etp": "$134.78B|13.2486"
-      },
-      "tmmf_distributed_usd": 13877408617.545465,
-      "issues": []
-    },
-    {
-      "week_end": "2026-09-28",
-      "fetched_at": "2026-09-29T03:54:40+00:00",
-      "sources": {
-        "tmmf": "live",
-        "stable": "live",
-        "rwa": "live",
-        "crypto": "live",
-        "etp": "live"
-      },
-      "fingerprints": {
-        "tmmf": "$13.51B|-0.09903441212567976",
-        "stable": "$295.53B|0.0130115841014197",
-        "rwa": "$38.60B|-0.009141612599592883",
-        "crypto": "$2.98T|7.9098",
-        "etp": "$143.45B|8.3743"
-      },
-      "tmmf_distributed_usd": 13509699535.592918,
-      "issues": []
-    },
     {
       "week_end": "2026-10-05",
       "fetched_at": "2026-10-05T02:04:47+00:00",
@@ -579,6 +439,270 @@
         "etp_flow": "+$2.69B"
       },
       "tmmf_distributed_usd": 12772755562.824245,
+      "issues": []
+    },
+    {
+      "week_end": "2026-11-09",
+      "fetched_at": "2026-11-09T03:21:38+00:00",
+      "sources": {
+        "tmmf": "live",
+        "stable": "live",
+        "rwa": "live",
+        "crypto": "live",
+        "etp": "live"
+      },
+      "fingerprints": {
+        "tmmf": "$12.66B|-0.07014605312754711",
+        "stable": "$281.62B|-0.042017444148624426",
+        "rwa": "$39.67B|-0.007905386886024018",
+        "crypto": "$2.62T|-10.0869",
+        "etp": "$126.87B|-12.0396"
+      },
+      "levels": {
+        "tmmf": "$12.66B",
+        "stable": "$281.62B",
+        "rwa": "$39.67B",
+        "crypto": "$2.62T",
+        "etp": "$126.87B",
+        "etp_flow": "+$2.52B"
+      },
+      "tmmf_distributed_usd": 12655722121.084795,
+      "issues": []
+    },
+    {
+      "week_end": "2026-11-16",
+      "fetched_at": "2026-11-16T03:00:01+00:00",
+      "sources": {
+        "tmmf": "live",
+        "stable": "live",
+        "rwa": "live",
+        "crypto": "live",
+        "etp": "live"
+      },
+      "fingerprints": {
+        "tmmf": "$12.39B|-0.07837329623789034",
+        "stable": "$277.43B|-0.05084795365293078",
+        "rwa": "$39.53B|-0.016679778535340625",
+        "crypto": "$2.31T|-19.5624",
+        "etp": "$116.53B|-17.7525"
+      },
+      "levels": {
+        "tmmf": "$12.39B",
+        "stable": "$277.43B",
+        "rwa": "$39.53B",
+        "crypto": "$2.31T",
+        "etp": "$116.53B",
+        "etp_flow": "+$2.35B"
+      },
+      "tmmf_distributed_usd": 12390953307.37177,
+      "issues": []
+    },
+    {
+      "week_end": "2026-11-23",
+      "fetched_at": "2026-11-23T04:38:55+00:00",
+      "sources": {
+        "tmmf": "live",
+        "stable": "live",
+        "rwa": "live",
+        "crypto": "live",
+        "etp": "live"
+      },
+      "fingerprints": {
+        "tmmf": "$12.57B|-0.050161843778175286",
+        "stable": "$272.94B|-0.06132909576723257",
+        "rwa": "$40.87B|-0.03743363935374092",
+        "crypto": "$2.19T|-22.5749",
+        "etp": "$100.14B|-29.7518"
+      },
+      "levels": {
+        "tmmf": "$12.57B",
+        "stable": "$272.94B",
+        "rwa": "$40.87B",
+        "crypto": "$2.19T",
+        "etp": "$100.14B",
+        "etp_flow": "+$1.19B"
+      },
+      "tmmf_distributed_usd": 12572820509.565678,
+      "issues": []
+    },
+    {
+      "week_end": "2026-11-30",
+      "fetched_at": "2026-11-30T03:05:17+00:00",
+      "sources": {
+        "tmmf": "live",
+        "stable": "live",
+        "rwa": "live",
+        "crypto": "live",
+        "etp": "live"
+      },
+      "fingerprints": {
+        "tmmf": "$12.62B|-0.016708323140210892",
+        "stable": "$272.85B|-0.048033141551286906",
+        "rwa": "$41.56B|-0.012998755289166716",
+        "crypto": "$2.16T|-21.13",
+        "etp": "$94.08B|-27.1264"
+      },
+      "levels": {
+        "tmmf": "$12.62B",
+        "stable": "$272.85B",
+        "rwa": "$41.56B",
+        "crypto": "$2.16T",
+        "etp": "$94.08B",
+        "etp_flow": "+$718M"
+      },
+      "tmmf_distributed_usd": 12621754969.43011,
+      "issues": []
+    },
+    {
+      "week_end": "2026-12-07",
+      "fetched_at": "2026-12-07T00:31:51+00:00",
+      "sources": {
+        "tmmf": "live",
+        "stable": "live",
+        "rwa": "live",
+        "crypto": "live",
+        "etp": "live"
+      },
+      "fingerprints": {
+        "tmmf": "$12.89B|0.018254242202454054",
+        "stable": "$269.52B|-0.04399853367701044",
+        "rwa": "$41.28B|-0.02513494911114854",
+        "crypto": "$1.79T|-33.0591",
+        "etp": "$82.02B|-35.7077"
+      },
+      "levels": {
+        "tmmf": "$12.89B",
+        "stable": "$269.52B",
+        "rwa": "$41.28B",
+        "crypto": "$1.79T",
+        "etp": "$82.02B",
+        "etp_flow": "+$693M"
+      },
+      "tmmf_distributed_usd": 12894905535.162743,
+      "issues": []
+    },
+    {
+      "week_end": "2026-12-14",
+      "fetched_at": "2026-12-14T03:55:14+00:00",
+      "sources": {
+        "tmmf": "stale_snapshot",
+        "stable": "stale_snapshot",
+        "rwa": "stale_snapshot",
+        "crypto": "live",
+        "etp": "live"
+      },
+      "fingerprints": {
+        "tmmf": "$12.89B|0.018254242202454054",
+        "stable": "$269.52B|-0.04399853367701044",
+        "rwa": "$41.28B|-0.02513494911114854",
+        "crypto": "$1.81T|-23.527",
+        "etp": "$76.91B|-38.1729"
+      },
+      "levels": {
+        "tmmf": "$12.89B",
+        "stable": "$269.52B",
+        "rwa": "$41.28B",
+        "crypto": "$1.81T",
+        "etp": "$76.91B",
+        "etp_flow": "+$1.91B"
+      },
+      "tmmf_distributed_usd": 12890000000.0,
+      "issues": [
+        "TMMF: did not refresh for week ending 2026-12-14; using last good snapshot from week ending 2026-12-14 still $12.89B.",
+        "Stablecoins: did not refresh for week ending 2026-12-14; using last good snapshot from week ending 2026-12-14 still $269.52B.",
+        "RWA: did not refresh for week ending 2026-12-14; using last good snapshot from week ending 2026-12-14 still $41.28B."
+      ]
+    },
+    {
+      "week_end": "2026-12-21",
+      "fetched_at": "2026-12-21T03:42:55+00:00",
+      "sources": {
+        "tmmf": "stale_snapshot",
+        "stable": "stale_snapshot",
+        "rwa": "stale_snapshot",
+        "crypto": "live",
+        "etp": "live"
+      },
+      "fingerprints": {
+        "tmmf": "$12.89B|0.018254242202454054",
+        "stable": "$269.52B|-0.04399853367701044",
+        "rwa": "$41.28B|-0.02513494911114854",
+        "crypto": "$1.79T|-12.469",
+        "etp": "$70.03B|-31.9452"
+      },
+      "levels": {
+        "tmmf": "$12.89B",
+        "stable": "$269.52B",
+        "rwa": "$41.28B",
+        "crypto": "$1.79T",
+        "etp": "$70.03B",
+        "etp_flow": "+$2.00B"
+      },
+      "tmmf_distributed_usd": 12890000000.0,
+      "issues": [
+        "TMMF: did not refresh for week ending 2026-12-21; using last good snapshot from week ending 2026-12-21 still $12.89B.",
+        "Stablecoins: did not refresh for week ending 2026-12-21; using last good snapshot from week ending 2026-12-21 still $269.52B.",
+        "RWA: did not refresh for week ending 2026-12-21; using last good snapshot from week ending 2026-12-21 still $41.28B."
+      ]
+    },
+    {
+      "week_end": "2026-12-28",
+      "fetched_at": "2026-12-28T08:23:09+00:00",
+      "sources": {
+        "tmmf": "stale_snapshot",
+        "stable": "stale_snapshot",
+        "rwa": "stale_snapshot",
+        "crypto": "live",
+        "etp": "live"
+      },
+      "fingerprints": {
+        "tmmf": "$12.89B|0.018254242202454054",
+        "stable": "$269.52B|-0.04399853367701044",
+        "rwa": "$41.28B|-0.02513494911114854",
+        "crypto": "$1.84T|-13.7755",
+        "etp": "$71.53B|-12.4436"
+      },
+      "levels": {
+        "tmmf": "$12.89B",
+        "stable": "$269.52B",
+        "rwa": "$41.28B",
+        "crypto": "$1.84T",
+        "etp": "$71.53B",
+        "etp_flow": "+$2.35B"
+      },
+      "tmmf_distributed_usd": 12890000000.0,
+      "issues": [
+        "TMMF: did not refresh for week ending 2026-12-28; using last good snapshot from week ending 2026-12-28 still $12.89B.",
+        "Stablecoins: did not refresh for week ending 2026-12-28; using last good snapshot from week ending 2026-12-28 still $269.52B.",
+        "RWA: did not refresh for week ending 2026-12-28; using last good snapshot from week ending 2026-12-28 still $41.28B."
+      ]
+    },
+    {
+      "week_end": "2027-01-04",
+      "fetched_at": "2026-12-30T16:16:10+00:00",
+      "sources": {
+        "tmmf": "live",
+        "stable": "live",
+        "rwa": "live",
+        "crypto": "live",
+        "etp": "live"
+      },
+      "fingerprints": {
+        "tmmf": "$14.12B|0.12063302463644043",
+        "stable": "$271.44B|-0.005091235795943954",
+        "rwa": "$41.96B|0.01781026482167585",
+        "crypto": "$1.87T|-11.3656",
+        "etp": "$73.69B|-16.6921"
+      },
+      "levels": {
+        "tmmf": "$14.12B",
+        "stable": "$271.44B",
+        "rwa": "$41.96B",
+        "crypto": "$1.87T",
+        "etp": "$73.69B",
+        "etp_flow": "+$2.52B"
+      },
+      "tmmf_distributed_usd": 14119344817.159632,
       "issues": []
     }
   ]

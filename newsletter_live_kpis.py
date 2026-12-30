@@ -15,6 +15,7 @@ import json
 import os
 import sys
 import tempfile
+import time
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, timedelta, timezone
 from html import escape
@@ -48,11 +49,19 @@ def live_kpis_enabled() -> bool:
     return raw not in {"0", "false", "no", "off"}
 
 
-def fetch_live_newsletter_kpis(*, force: bool = False) -> dict[str, Any]:
-    """Return live KPI packs. Cached for the process so chart + HTML share one fetch."""
-    global _LIVE
-    if _LIVE is not None and not force:
-        return _LIVE
+def _missing_live_rwa_sections(out: dict[str, Any]) -> list[str]:
+    sources = out.get("fetched_sources") or {}
+    missing: list[str] = []
+    if sources.get("tmmf") != "live" or not out.get("tmmf_kpis"):
+        missing.append("tmmf")
+    if sources.get("stable") != "live" or not out.get("stable_kpis"):
+        missing.append("stable")
+    if sources.get("rwa") != "live" or not out.get("rwa_kpis"):
+        missing.append("rwa")
+    return missing
+
+
+def _fetch_live_newsletter_kpis_once() -> dict[str, Any]:
     fetched_at = datetime.now(timezone.utc).replace(microsecond=0).isoformat()
     out: dict[str, Any] = {
         "tmmf_kpis": [],
@@ -73,7 +82,6 @@ def fetch_live_newsletter_kpis(*, force: bool = False) -> dict[str, Any]:
     if not live_kpis_enabled():
         out["errors"].append("Live newsletter KPIs disabled (NEWSLETTER_LIVE_KPIS=0).")
         out["fetched_sources"] = {key: "disabled" for key, _ in REQUIRED_SECTIONS}
-        _LIVE = out
         return out
 
     _CACHE_DIR.mkdir(parents=True, exist_ok=True)
@@ -89,6 +97,27 @@ def fetch_live_newsletter_kpis(*, force: bool = False) -> dict[str, Any]:
         _merge_named(out, "crypto", fut_crypto.result())
         _merge_named(out, "etp", fut_etp.result())
     out["sources"] = dict(out["fetched_sources"])
+    return out
+
+
+def fetch_live_newsletter_kpis(*, force: bool = False) -> dict[str, Any]:
+    """Return live KPI packs. Cached for the process so chart + HTML share one fetch."""
+    global _LIVE
+    if _LIVE is not None and not force:
+        return _LIVE
+    out = _fetch_live_newsletter_kpis_once()
+    if live_kpis_enabled():
+        for attempt in range(1, 3):
+            missing = _missing_live_rwa_sections(out)
+            if not missing:
+                break
+            print(
+                f"Warning: live RWA.xyz KPIs incomplete ({', '.join(missing)}); "
+                f"retry {attempt}/2.",
+                file=sys.stderr,
+            )
+            time.sleep(6 * attempt)
+            out = _fetch_live_newsletter_kpis_once()
     _LIVE = out
     return out
 

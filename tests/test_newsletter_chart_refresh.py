@@ -3,7 +3,7 @@
 from __future__ import annotations
 
 import sys
-from datetime import date
+from datetime import date, timedelta
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -34,6 +34,13 @@ def test_tmmf_requires_this_monday() -> None:
     assert issue is not None
     assert "2026-08-17" in issue
     assert _series_lag_issue("TMMF", _two_points("2026-08-24"), week, 0) is None
+
+
+def test_future_week_end_uses_today_for_chart_lag() -> None:
+    # A Wednesday rebuild still carries next Monday's label; today's point is current.
+    week = date.today() + timedelta(days=5)
+    series = _two_points(date.today().isoformat())
+    assert _series_lag_issue("Crypto", series, week, 4) is None
 
 
 def test_stablecoin_week_old_point_is_ok() -> None:

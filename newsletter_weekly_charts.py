@@ -15,6 +15,7 @@ Charts are PNG files Outlook can display.
 from __future__ import annotations
 
 import json
+import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import date, datetime, timedelta, timezone
 from html import escape
@@ -315,11 +316,14 @@ def _series_lag_issue(
     if len(points) < 2:
         return f"{label}: chart does not have a usable series for week ending {week_end.isoformat()}."
     last = points[-1][0]
-    lag = (week_end - last).days
+    # Midweek rebuilds still label the upcoming Monday, but series cannot run past today.
+    as_of = min(week_end, date.today())
+    lag = (as_of - last).days
     if lag > max_lag_days:
         return (
             f"{label}: chart last point is {last.isoformat()}, "
-            f"more than {max_lag_days} days before week ending {week_end.isoformat()}."
+            f"more than {max_lag_days} days before {as_of.isoformat()} "
+            f"(week ending {week_end.isoformat()})."
         )
     return None
 
@@ -530,8 +534,26 @@ def render_series_png(series: dict[str, Any], dest: Path) -> bool:
     ax.set_ylim(max(0.0, ymin - pad), ymax + pad)
     ax.margins(x=0.02)
     fig.tight_layout(pad=0.35)
-    fig.savefig(dest, dpi=140, facecolor=_COLOR_BG, bbox_inches="tight")
+    tmp = dest.with_name(dest.stem + ".tmp.png")
+    last_exc: OSError | None = None
+    for attempt in range(1, 4):
+        try:
+            fig.savefig(tmp, dpi=140, facecolor=_COLOR_BG, bbox_inches="tight")
+            tmp.replace(dest)
+            last_exc = None
+            break
+        except OSError as exc:
+            last_exc = exc
+            if attempt < 3:
+                time.sleep(0.4 * attempt)
     plt.close(fig)
+    if tmp.exists():
+        try:
+            tmp.unlink()
+        except OSError:
+            pass
+    if last_exc is not None:
+        raise last_exc
     return dest.is_file()
 
 

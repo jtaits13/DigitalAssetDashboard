@@ -42,7 +42,8 @@ if (Test-Path $statePath) {
 }
 
 Write-Host "`n=== Guidance ==="
-Write-Host "- Missed Sunday 10:00 PM while asleep: Catch-up runs at logon (Sun after 10 PM or Mon before noon)."
+Write-Host "- Missed Sunday 9:00 PM while asleep: Catch-up runs at logon (Sun after 9 PM or Mon before noon)."
+Write-Host "- Monday 8:00 AM retry sends if the Sunday night run failed or was missed."
 Write-Host "- Modern Standby (S0) laptops often cannot wake from sleep on a timer."
-Write-Host "- Reliable Sunday setup: PC plugged in, logged in, locked around 9:45-10:15 PM."
-Write-Host "- 9:45 PM keep-awake task prevents sleep during the send window if the PC is already on."
+Write-Host "- Reliable Sunday setup: PC plugged in, logged in, locked around 8:45-9:15 PM."
+Write-Host "- 8:45 PM keep-awake task prevents sleep during the send window if the PC is already on."
