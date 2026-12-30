@@ -3,7 +3,8 @@ Newsletter-only weekly takeaways (first cut).
 
 Prefer meaningful WoW/30D KPI moves and recent on-topic news over page Key
 observation templates. Track last-shipped leads so the same structural line
-does not repeat every week unless nothing fresher exists.
+does not repeat every week unless nothing fresher exists. Week-over-week
+comparisons skip stale snapshot copies and use the last live reading.
 
 Kill switch (restore page-KO bullets):
   NEWSLETTER_WEEKLY_TAKEAWAYS=0
@@ -191,16 +192,14 @@ def _prior_display(row: dict[str, Any], key: str) -> str:
 
 
 def prior_prints_from_snapshot(payload: dict[str, Any] | None) -> tuple[date | None, dict[str, tuple[date, str]]]:
-    """Latest saved reading before the snapshot's current week, keyed by section id."""
+    """Latest live saved reading before the snapshot's current week, keyed by section id."""
     if not isinstance(payload, dict):
         return None, {}
     try:
         current = date.fromisoformat(str(payload.get("week_end") or ""))
     except ValueError:
         current = None
-    chosen: dict[str, tuple[date, str]] = {}
-    best: date | None = None
-    best_row: dict[str, Any] | None = None
+    rows: list[tuple[date, dict[str, Any]]] = []
     for row in payload.get("history") or []:
         if not isinstance(row, dict):
             continue
@@ -210,15 +209,18 @@ def prior_prints_from_snapshot(payload: dict[str, Any] | None) -> tuple[date | N
             continue
         if current is not None and day >= current:
             continue
-        if best is None or day > best:
-            best = day
-            best_row = row
-    if best is None or best_row is None:
-        return current, {}
+        rows.append((day, row))
+    rows.sort(key=lambda item: item[0])
+    chosen: dict[str, tuple[date, str]] = {}
     for section_id, key in _PRIOR_KEY.items():
-        display = _prior_display(best_row, key)
-        if _parse_compact_usd(display) is not None:
-            chosen[section_id] = (best, display)
+        for day, row in reversed(rows):
+            sources = row.get("sources") if isinstance(row.get("sources"), dict) else {}
+            if str(sources.get(key) or "") == "stale_snapshot":
+                continue
+            display = _prior_display(row, key)
+            if _parse_compact_usd(display) is not None:
+                chosen[section_id] = (day, display)
+                break
     return current, chosen
 
 

@@ -52,6 +52,38 @@ def test_fingerprint_recovers_printed_tmmf() -> None:
     assert by_week["2026-08-17"] == 13.13e9
 
 
+def test_stale_and_future_snapshot_rows_are_skipped() -> None:
+    snap = {
+        "week_end": "2099-01-04",
+        "latest": {
+            "tmmf_distributed_usd": 14119344817.159632,
+            "sources": {"tmmf": "live"},
+        },
+        "history": [
+            {
+                "week_end": "2026-12-07",
+                "tmmf_distributed_usd": 12894905535.162743,
+                "sources": {"tmmf": "live"},
+            },
+            {
+                "week_end": "2026-12-14",
+                "tmmf_distributed_usd": 12890000000.0,
+                "sources": {"tmmf": "stale_snapshot"},
+            },
+            {
+                "week_end": "2099-01-04",
+                "tmmf_distributed_usd": 14119344817.159632,
+                "sources": {"tmmf": "live"},
+            },
+        ],
+    }
+    rows = tmmf_newsletter_weekly_points(snap)
+    weeks = {row["week_end"] for row in rows}
+    assert "2026-12-07" in weeks
+    assert "2026-12-14" not in weeks
+    assert "2099-01-04" not in weeks
+
+
 def test_val_7d_does_not_overwrite_last_week_newsletter() -> None:
     series = {
         "points": [
@@ -89,5 +121,6 @@ def test_val_7d_does_not_overwrite_last_week_newsletter() -> None:
 if __name__ == "__main__":
     test_snapshot_recovers_printed_tmmf()
     test_fingerprint_recovers_printed_tmmf()
+    test_stale_and_future_snapshot_rows_are_skipped()
     test_val_7d_does_not_overwrite_last_week_newsletter()
     print("test_newsletter_tmmf_weekly: ok")

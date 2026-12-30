@@ -3,11 +3,11 @@
 Each section has a repeatable weekly refresh. If that refresh fails, the last
 committed series is reused and a do-not-send issue is raised.
 
-- TMMF: freeze printed RWA.xyz figures. The chart shows the last 30 days, one dot per saved week.
-- Stablecoins: DefiLlama circulating USD on each Monday, plus the latest day.
-- RWA chart: DefiLlama largest-protocol TVL on each Monday, plus the latest day once every selected protocol has a reading. A missing candle is carried forward for up to 2 days so a new UTC day does not print a partial sum. Headline KPI is RWA.xyz distributed asset value.
-- Crypto: CoinPaprika total market cap on each Monday, plus the latest day.
-- U.S. crypto ETPs: Yahoo-scaled AUM on each weekly bar, plus the latest reported level.
+- TMMF: freeze printed RWA.xyz figures. The chart shows the last 30 days, one Monday point per week.
+- Stablecoins: DefiLlama circulating USD on each Monday.
+- RWA chart: DefiLlama largest-protocol TVL on each Monday. A missing candle is carried forward for up to 2 days so a new UTC day does not print a partial sum. Headline KPI is RWA.xyz distributed asset value.
+- Crypto: CoinPaprika total market cap on each Monday.
+- U.S. crypto ETPs: Yahoo-scaled AUM on each Monday.
 
 Charts are PNG files Outlook can display.
 """
@@ -59,13 +59,20 @@ RWA_LLAMA_TOP_N = 20
 RWA_TVL_CARRY_FORWARD_DAYS = 2
 # Recovered curated TMMF totals: git dashboard exports, plus Wayback copies of
 # app.rwa.xyz/treasuries (same fund allowlist). Archive timestamps: 20260727104342,
-# 20260731124452, 20260805094824.
+# 20260731124452, 20260805094824, 20261213181306.
+# Dec 14 2026 uses the Dec 13 Wayback treasuries total plus Dec 23 7-day
+# lookbacks for the three curated funds missing from that listing. Dec 21 and
+# Dec 28 are fund-level interpolations from those anchors and the Dec 30 live
+# print, after the Dec 14/21/28 refreshes froze a stale $12.89B snapshot.
 TMMF_ARCHIVAL_SNAPSHOTS: tuple[dict[str, Any], ...] = (
     {"week_end": "2026-07-13", "value": 13291670555.06899, "source": "git_snapshot"},
     {"week_end": "2026-07-20", "value": 12953855021.563791, "source": "git_snapshot"},
     {"week_end": "2026-07-27", "value": 13177150147.0, "source": "wayback_rwa_xyz"},
     {"week_end": "2026-07-31", "value": 13168063688.0, "source": "wayback_rwa_xyz"},
     {"week_end": "2026-08-05", "value": 13214277873.0, "source": "wayback_rwa_xyz"},
+    {"week_end": "2026-12-14", "value": 13247902494.211706, "source": "wayback_rwa_xyz"},
+    {"week_end": "2026-12-21", "value": 13747699309.393211, "source": "rwa_xyz_estimated"},
+    {"week_end": "2026-12-28", "value": 14053960126.384043, "source": "rwa_xyz_estimated"},
 )
 
 NEWSLETTER_CHART_FILES: dict[str, Path] = {
@@ -117,6 +124,21 @@ def parse_usd_compact(raw: object) -> float | None:
 
 def _monday_of(day: date) -> date:
     return day - timedelta(days=day.weekday())
+
+
+def chart_end_monday(week_end: date | None = None, today: date | None = None) -> date:
+    """Last Monday that belongs on the weekly charts.
+
+    Midweek rebuilds stop at the most recent Monday. A Sunday-night run labeled
+    with tomorrow's Monday may use that Monday once the official send window opens.
+    Future labeled Mondays are never plotted.
+    """
+    today = today or date.today()
+    labeled = week_end or _monday_of(today)
+    if today.weekday() == 6 and labeled == today + timedelta(days=1):
+        return labeled
+    cap = today if labeled > today else min(today, labeled)
+    return _monday_of(cap)
 
 
 def _dates_in_30d_kpi_window(by_date: dict[date, float], week_end: date) -> list[date]:
@@ -203,7 +225,11 @@ def _tmmf_snapshot(week_end: date, series: dict[str, Any]) -> dict[str, Any]:
             snap_val = float(snap.get("value"))
         except (TypeError, ValueError):
             continue
-        points = _upsert_frozen(points, snap_day, snap_val, str(snap.get("source") or "git_snapshot"))
+        source = str(snap.get("source") or "git_snapshot")
+        if source in {"wayback_rwa_xyz", "rwa_xyz_estimated"} and snap_day >= date(2026, 12, 14):
+            points = _upsert_point(points, snap_day, snap_val, source)
+        else:
+            points = _upsert_frozen(points, snap_day, snap_val, source)
     history: list[dict[str, Any]] = []
     try:
         from newsletter_live_kpis import tmmf_history_points
@@ -232,14 +258,23 @@ def _tmmf_snapshot(week_end: date, series: dict[str, Any]) -> dict[str, Any]:
     if current_live is None:
         kpi = _tmmf_distributed_kpi()
         current_live = parse_usd_compact(kpi.get("value_display"))
-    if current_live is not None:
-        points = _upsert_point(points, week_end, current_live, "newsletter")
-    elif _point_on(points, week_end) is not None:
-        existing = _point_on(points, week_end) or {}
+    stamp_day = chart_end_monday(week_end)
+    if current_live is not None and stamp_day == week_end and week_end <= date.today() + timedelta(days=1):
+        points = _upsert_point(points, stamp_day, current_live, "newsletter")
+    elif current_live is not None and stamp_day == date.today() and date.today().weekday() == 0:
+        points = _upsert_point(points, stamp_day, current_live, "newsletter")
+    elif _point_on(points, stamp_day) is not None:
+        existing = _point_on(points, stamp_day) or {}
         if str(existing.get("source") or "") in {"rwa_xyz", ""}:
             points = _upsert_point(
-                points, week_end, float(existing.get("value")), "newsletter"
+                points, stamp_day, float(existing.get("value")), "newsletter"
             )
+    points = [
+        p
+        for p in points
+        if str(p.get("week_end") or "") <= stamp_day.isoformat()
+        or str(p.get("source") or "") in _TMMF_FILL_SOURCES
+    ]
     points.sort(key=lambda p: str(p.get("week_end") or ""))
     return {
         "title": "Tokenized MMF distributed value",
@@ -316,8 +351,8 @@ def _series_lag_issue(
     if len(points) < 2:
         return f"{label}: chart does not have a usable series for week ending {week_end.isoformat()}."
     last = points[-1][0]
-    # Midweek rebuilds still label the upcoming Monday, but series cannot run past today.
-    as_of = min(week_end, date.today())
+    # Weekly charts end on the last official Monday, not on today or a future label.
+    as_of = chart_end_monday(week_end)
     lag = (as_of - last).days
     if lag > max_lag_days:
         return (
@@ -460,8 +495,12 @@ def _parsed_points(series: dict[str, Any]) -> list[tuple[date, float]]:
     return out
 
 
-def chart_plot_points(series: dict[str, Any]) -> list[tuple[date, float]]:
-    """Points actually drawn: last 30 days, without 7D/30D fills or next-day duplicates."""
+def chart_plot_points(
+    series: dict[str, Any],
+    *,
+    week_end: date | None = None,
+) -> list[tuple[date, float]]:
+    """Points actually drawn: Monday readings in the last 30 days."""
     parsed: list[tuple[date, float]] = []
     for row in series.get("points") or []:
         if not isinstance(row, dict):
@@ -488,12 +527,22 @@ def chart_plot_points(series: dict[str, Any]) -> list[tuple[date, float]]:
     if not deduped:
         return []
     by_date = {day: value for day, value in deduped}
-    chosen = _dates_in_30d_kpi_window(by_date, max(by_date))
-    return [(day, by_date[day]) for day in chosen]
+    end = chart_end_monday(week_end)
+    chosen = [
+        day
+        for day in _dates_in_30d_kpi_window(by_date, end)
+        if day.weekday() == 0 and day <= end
+    ]
+    return [(day, by_date[day]) for day in chosen if day in by_date]
 
 
-def render_series_png(series: dict[str, Any], dest: Path) -> bool:
-    points = chart_plot_points(series)
+def render_series_png(
+    series: dict[str, Any],
+    dest: Path,
+    *,
+    week_end: date | None = None,
+) -> bool:
+    points = chart_plot_points(series, week_end=week_end)
     if len(points) < 2:
         return False
     try:
@@ -558,9 +607,21 @@ def render_series_png(series: dict[str, Any], dest: Path) -> bool:
 
 
 def _tmmf_caption(series: dict[str, Any]) -> str:
+    estimated = [
+        str(row.get("week_end") or "")
+        for row in (series.get("points") or [])
+        if isinstance(row, dict) and str(row.get("source") or "") == "rwa_xyz_estimated"
+    ]
+    extra = ""
+    if estimated:
+        extra = (
+            " Reconstructed Monday readings are used where a weekly refresh "
+            "did not save a live RWA.xyz total."
+        )
     return (
         "Curated TMMF distributed value from RWA.xyz over the last 30 days. "
-        "One point per saved week; weeks without a reading are skipped."
+        "One Monday point per week."
+        + extra
     )
 
 
@@ -623,8 +684,8 @@ def _etp_weekly_series(week_end: date) -> dict[str, Any]:
         by_day[day] = aum_b * 1e9
     # Yahoo's weekly bars stop on the week-start Monday. The last bar is the
     # current reported AUM, so place that same reading on the chart's as-of day.
-    as_of = min(week_end, date.today())
-    if by_day and as_of not in by_day and max(by_day) < as_of:
+    as_of = chart_end_monday(week_end)
+    if by_day and as_of not in by_day:
         by_day[as_of] = by_day[max(by_day)]
     return {
         "title": "U.S. crypto ETP aggregate AUM",
@@ -667,13 +728,38 @@ def _paprika_payload_to_daily(payload: object, week_end: date) -> dict[date, flo
     return by_day
 
 
+_MONDAY_LOOKBACK_DAYS = 2
+
+
+def _monday_reading(by_day: dict[date, float], monday: date) -> float | None:
+    """Use the Monday print, or the prior 1-2 days when that Monday is not published yet."""
+    if monday in by_day:
+        return by_day[monday]
+    for offset in range(1, _MONDAY_LOOKBACK_DAYS + 1):
+        prev = monday - timedelta(days=offset)
+        if prev in by_day:
+            return by_day[prev]
+    return None
+
+
 def _weekly_chart_dates(by_day: dict[date, float], week_end: date) -> list[date]:
-    window = _dates_in_30d_kpi_window(by_day, week_end)
-    if not window:
+    if not by_day:
         return []
-    start, end = window[0], window[-1]
-    mondays = [d for d in window if d.weekday() == 0]
-    return sorted(set(mondays + [start, end]))
+    end = chart_end_monday(week_end)
+    cut = end - timedelta(days=CHART_LOOKBACK_DAYS)
+    prior = [day for day in by_day if day <= cut]
+    eligible = [day for day in by_day if day <= end]
+    if not eligible and _monday_reading(by_day, end) is None:
+        return []
+    start = max(prior) if prior else min(eligible or by_day)
+    first = start if start.weekday() == 0 else start + timedelta(days=(7 - start.weekday()) % 7)
+    out: list[date] = []
+    day = first
+    while day <= end:
+        if _monday_reading(by_day, day) is not None:
+            out.append(day)
+        day += timedelta(days=7)
+    return out
 
 
 def _weekly_points_from_daily(
@@ -681,12 +767,14 @@ def _weekly_points_from_daily(
     week_end: date,
     source: str,
 ) -> list[dict[str, Any]]:
-    """Monday readings use that calendar day's value, and the series ends on the latest day."""
-    return [
-        {"week_end": day.isoformat(), "value": by_day[day], "source": source}
-        for day in _weekly_chart_dates(by_day, week_end)
-        if day in by_day
-    ]
+    """Monday readings use that calendar day's value."""
+    points: list[dict[str, Any]] = []
+    for day in _weekly_chart_dates(by_day, week_end):
+        value = _monday_reading(by_day, day)
+        if value is None:
+            continue
+        points.append({"week_end": day.isoformat(), "value": value, "source": source})
+    return points
 
 
 def _crypto_weekly_series(week_end: date) -> dict[str, Any]:
@@ -698,15 +786,11 @@ def _crypto_weekly_series(week_end: date) -> dict[str, Any]:
         by_day = _paprika_payload_to_daily(resp.json(), week_end)
         if by_day:
             break
-    dates = _weekly_chart_dates(by_day, week_end)
     return {
         "title": "Crypto total market cap",
         "unit": "usd",
         "source": "CoinPaprika total market cap (30D)",
-        "points": [
-            {"week_end": d.isoformat(), "value": by_day[d], "source": "coinpaprika"}
-            for d in dates
-        ],
+        "points": _weekly_points_from_daily(by_day, week_end, "coinpaprika"),
     }
 
 
@@ -911,7 +995,7 @@ def prepare_newsletter_charts(
     rwa_series = payload.get(RWA_SERIES) or {}
 
     tmmf_html = ""
-    if render_series_png(tmmf, NEWSLETTER_CHART_FILES["tmmf-weekly"]):
+    if render_series_png(tmmf, NEWSLETTER_CHART_FILES["tmmf-weekly"], week_end=week_end):
         tmmf_html = _chart_block_html(
             cid="tmmf-weekly",
             title=str(tmmf.get("title") or "Tokenized MMF distributed value"),
@@ -922,7 +1006,7 @@ def prepare_newsletter_charts(
         issues.append("TMMF: chart image did not render.")
 
     stable_html = ""
-    if render_series_png(stable, NEWSLETTER_CHART_FILES["stablecoins-weekly"]):
+    if render_series_png(stable, NEWSLETTER_CHART_FILES["stablecoins-weekly"], week_end=week_end):
         stable_html = _chart_block_html(
             cid="stablecoins-weekly",
             title=str(stable.get("title") or "Stablecoin circulating USD"),
@@ -933,7 +1017,7 @@ def prepare_newsletter_charts(
         issues.append("Stablecoins: chart image did not render.")
 
     etp_html = ""
-    if render_series_png(etp, NEWSLETTER_CHART_FILES["etp-weekly"]):
+    if render_series_png(etp, NEWSLETTER_CHART_FILES["etp-weekly"], week_end=week_end):
         etp_html = _chart_block_html(
             cid="etp-weekly",
             title=str(etp.get("title") or "U.S. crypto ETP aggregate AUM"),
@@ -944,7 +1028,7 @@ def prepare_newsletter_charts(
         issues.append("U.S. crypto ETPs: chart image did not render.")
 
     crypto_html = ""
-    if render_series_png(crypto_series, NEWSLETTER_CHART_FILES["crypto-weekly"]):
+    if render_series_png(crypto_series, NEWSLETTER_CHART_FILES["crypto-weekly"], week_end=week_end):
         crypto_html = _chart_block_html(
             cid="crypto-weekly",
             title=str(crypto_series.get("title") or "Crypto total market cap"),
@@ -955,7 +1039,7 @@ def prepare_newsletter_charts(
         issues.append("Crypto: chart image did not render.")
 
     rwa_html = ""
-    if render_series_png(rwa_series, NEWSLETTER_CHART_FILES["rwa-weekly"]):
+    if render_series_png(rwa_series, NEWSLETTER_CHART_FILES["rwa-weekly"], week_end=week_end):
         rwa_html = _chart_block_html(
             cid="rwa-weekly",
             title="Largest RWA protocol TVL",
@@ -991,17 +1075,18 @@ def prepare_newsletter_charts(
 
 
 def main() -> None:
-    payload = update_weekly_series()
+    week_end = chart_end_monday()
+    payload = update_weekly_series(week_end)
     tmmf = payload.get(TMMF_SERIES) or {}
     stable = payload.get(STABLE_SERIES) or {}
     etp = payload.get(ETP_SERIES) or {}
     crypto_series = payload.get(CRYPTO_SERIES) or {}
     rwa_series = payload.get(RWA_SERIES) or {}
-    tmmf_ok = render_series_png(tmmf, NEWSLETTER_CHART_FILES["tmmf-weekly"])
-    stable_ok = render_series_png(stable, NEWSLETTER_CHART_FILES["stablecoins-weekly"])
-    etp_ok = render_series_png(etp, NEWSLETTER_CHART_FILES["etp-weekly"])
-    crypto_ok = render_series_png(crypto_series, NEWSLETTER_CHART_FILES["crypto-weekly"])
-    rwa_ok = render_series_png(rwa_series, NEWSLETTER_CHART_FILES["rwa-weekly"])
+    tmmf_ok = render_series_png(tmmf, NEWSLETTER_CHART_FILES["tmmf-weekly"], week_end=week_end)
+    stable_ok = render_series_png(stable, NEWSLETTER_CHART_FILES["stablecoins-weekly"], week_end=week_end)
+    etp_ok = render_series_png(etp, NEWSLETTER_CHART_FILES["etp-weekly"], week_end=week_end)
+    crypto_ok = render_series_png(crypto_series, NEWSLETTER_CHART_FILES["crypto-weekly"], week_end=week_end)
+    rwa_ok = render_series_png(rwa_series, NEWSLETTER_CHART_FILES["rwa-weekly"], week_end=week_end)
     print(f"Wrote {SERIES_PATH}")
     print(f"TMMF points: {len(tmmf.get('points') or [])} png={tmmf_ok}")
     print(f"Stablecoin points: {len(stable.get('points') or [])} png={stable_ok}")

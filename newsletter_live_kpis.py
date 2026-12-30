@@ -7,6 +7,7 @@ workflow deploys without committing. Each newsletter build:
 2. Saves a weekly snapshot so the next run can detect a failed refresh.
 3. Falls back to that snapshot (not month-old JSON) if a live source fails,
    and reports an error so the issue is not sent silently.
+TMMF weekly chart history ignores stale snapshot copies and future week labels.
 """
 
 from __future__ import annotations
@@ -609,13 +610,35 @@ def tmmf_newsletter_weekly_points(snap: dict[str, Any] | None = None) -> list[di
         latest_usd = _tmmf_distributed_usd({"tmmf_history": []}, latest.get("tmmf_kpis") or [])
     if latest_usd is None:
         latest_usd = _tmmf_usd_from_fingerprint((latest.get("fingerprints") or {}).get("tmmf"))
-    if latest_week and isinstance(latest_usd, (int, float)) and float(latest_usd) > 0:
+    latest_sources = latest.get("sources") if isinstance(latest.get("sources"), dict) else {}
+    latest_stale = str(latest_sources.get("tmmf") or "") == "stale_snapshot"
+    latest_future = False
+    if latest_week:
+        try:
+            latest_future = date.fromisoformat(latest_week) > datetime.now(timezone.utc).date()
+        except ValueError:
+            latest_future = False
+    if (
+        latest_week
+        and not latest_stale
+        and not latest_future
+        and isinstance(latest_usd, (int, float))
+        and float(latest_usd) > 0
+    ):
         by_week[latest_week] = float(latest_usd)
     for row in payload.get("history") or []:
         if not isinstance(row, dict):
             continue
         week = str(row.get("week_end") or "")
         if not week:
+            continue
+        try:
+            if date.fromisoformat(week) > datetime.now(timezone.utc).date():
+                continue
+        except ValueError:
+            continue
+        sources = row.get("sources") if isinstance(row.get("sources"), dict) else {}
+        if str(sources.get("tmmf") or "") == "stale_snapshot":
             continue
         value = row.get("tmmf_distributed_usd")
         if value is None:

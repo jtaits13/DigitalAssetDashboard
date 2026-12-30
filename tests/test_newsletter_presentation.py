@@ -20,6 +20,7 @@ from key_observations.newsletter_week import (  # noqa: E402
     _wow_market_read,
     _wow_takeaway,
     headline_so_what,
+    prior_prints_from_snapshot,
 )
 from newsletter_weekly_charts import _rwa_caption, _stable_caption  # noqa: E402
 from scripts.build_weekly_newsletter import (  # noqa: E402
@@ -146,6 +147,49 @@ def _week_context() -> WeekContext:
     )
 
 
+def test_prior_prints_skip_stale_section_snapshots() -> None:
+    payload = {
+        "week_end": "2027-01-04",
+        "history": [
+            {
+                "week_end": "2026-12-07",
+                "sources": {"tmmf": "live", "stable": "live", "rwa": "live", "crypto": "live", "etp": "live"},
+                "levels": {
+                    "tmmf": "$12.89B",
+                    "stable": "$269.52B",
+                    "rwa": "$41.28B",
+                    "crypto": "$1.79T",
+                    "etp": "$82.02B",
+                },
+            },
+            {
+                "week_end": "2026-12-28",
+                "sources": {
+                    "tmmf": "stale_snapshot",
+                    "stable": "stale_snapshot",
+                    "rwa": "stale_snapshot",
+                    "crypto": "live",
+                    "etp": "live",
+                },
+                "levels": {
+                    "tmmf": "$12.89B",
+                    "stable": "$269.52B",
+                    "rwa": "$41.28B",
+                    "crypto": "$1.84T",
+                    "etp": "$71.53B",
+                },
+            },
+        ],
+    }
+    current, prior = prior_prints_from_snapshot(payload)
+    assert current == date(2027, 1, 4)
+    assert prior["tmmf"] == (date(2026, 12, 7), "$12.89B")
+    assert prior["stablecoins"] == (date(2026, 12, 7), "$269.52B")
+    assert prior["rwa"] == (date(2026, 12, 7), "$41.28B")
+    assert prior["crypto"] == (date(2026, 12, 28), "$1.84T")
+    assert prior["etp"] == (date(2026, 12, 28), "$71.53B")
+
+
 def test_directional_sentence_then_uses_the_prior_reading() -> None:
     ctx = _week_context()
     move = SectionKpiMove(
@@ -214,6 +258,7 @@ if __name__ == "__main__":
     test_actual_outflow_states_the_outflow()
     test_week_in_brief_keeps_a_positive_flow_positive()
     test_non_etf_outflow_headline_is_not_called_listed_outflows()
+    test_prior_prints_skip_stale_section_snapshots()
     test_directional_sentence_then_uses_the_prior_reading()
     test_no_launch_line_stays_on_the_launch_headline()
     test_second_bullet_stays_on_the_headline()

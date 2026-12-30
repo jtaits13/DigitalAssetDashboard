@@ -15,6 +15,7 @@ from newsletter_weekly_charts import (
     _sum_aligned_protocol_days,
     _weekly_points_from_daily,
     _with_previous_series,
+    chart_end_monday,
     chart_plot_points,
 )
 
@@ -36,11 +37,21 @@ def test_tmmf_requires_this_monday() -> None:
     assert _series_lag_issue("TMMF", _two_points("2026-08-24"), week, 0) is None
 
 
-def test_future_week_end_uses_today_for_chart_lag() -> None:
-    # A Wednesday rebuild still carries next Monday's label; today's point is current.
+def test_future_week_end_uses_last_monday_for_chart_lag() -> None:
+    # A midweek rebuild still carries next Monday's label; the last official Monday is current.
     week = date.today() + timedelta(days=5)
-    series = _two_points(date.today().isoformat())
+    series = _two_points(chart_end_monday(week).isoformat())
     assert _series_lag_issue("Crypto", series, week, 4) is None
+
+
+def test_chart_end_monday_midweek_and_sunday() -> None:
+    wednesday = date(2026, 12, 30)
+    labeled = date(2027, 1, 4)
+    assert chart_end_monday(labeled, today=wednesday) == date(2026, 12, 28)
+    sunday = date(2027, 1, 3)
+    assert chart_end_monday(labeled, today=sunday) == labeled
+    monday = date(2027, 1, 4)
+    assert chart_end_monday(labeled, today=monday) == labeled
 
 
 def test_stablecoin_week_old_point_is_ok() -> None:
@@ -78,7 +89,7 @@ def test_fresh_live_series_has_no_flag() -> None:
     assert issue is None
 
 
-def test_monday_value_is_that_day_and_series_ends_on_latest_day() -> None:
+def test_monday_value_is_that_day_and_series_ends_on_monday() -> None:
     by_day = {
         date(2026, 9, 21): 90.0,
         date(2026, 9, 28): 95.0,
@@ -95,8 +106,10 @@ def test_monday_value_is_that_day_and_series_ends_on_latest_day() -> None:
     assert values["2026-10-12"] == 100.0
     assert values["2026-10-19"] == 110.0
     assert values["2026-10-26"] == 120.0
-    assert values["2026-11-01"] == 130.0
-    assert out[-1]["week_end"] == "2026-11-01"
+    assert values["2026-11-02"] == 130.0
+    assert "2026-11-01" not in values
+    assert out[-1]["week_end"] == "2026-11-02"
+    assert all(date.fromisoformat(row["week_end"]).weekday() == 0 for row in out)
 
 
 def test_rwa_sum_carries_forward_a_partial_latest_day() -> None:
@@ -136,16 +149,20 @@ def test_tmmf_chart_is_one_month_and_weekly() -> None:
             {"week_end": "2026-11-02", "value": 12.770e9, "source": "newsletter"},
         ]
     }
-    plotted = [day.isoformat() for day, _ in chart_plot_points(series)]
-    assert plotted == ["2026-09-28", "2026-10-05", "2026-10-12", "2026-11-01"]
+    plotted = [day.isoformat() for day, _ in chart_plot_points(series, week_end=date(2026, 11, 2))]
+    assert plotted == ["2026-09-28", "2026-10-05", "2026-10-12"]
+    assert "2026-11-01" not in plotted
+    assert "2026-11-02" not in plotted
 
 
 if __name__ == "__main__":
     test_tmmf_requires_this_monday()
+    test_future_week_end_uses_last_monday_for_chart_lag()
+    test_chart_end_monday_midweek_and_sunday()
     test_stablecoin_week_old_point_is_ok()
     test_live_miss_reuses_last_week_and_flags()
     test_fresh_live_series_has_no_flag()
-    test_monday_value_is_that_day_and_series_ends_on_latest_day()
+    test_monday_value_is_that_day_and_series_ends_on_monday()
     test_rwa_sum_carries_forward_a_partial_latest_day()
     test_rwa_sum_drops_a_day_when_a_protocol_gap_is_too_long()
     test_tmmf_chart_is_one_month_and_weekly()
