@@ -10,6 +10,8 @@ Run in CI:    four daily slots (00:47, 06:47, 12:47, 18:47 UTC) call
   Slots are separate workflows so GitHub does not drop a delayed run when the next 6-hour mark arrives.
   If an RSS URL 404s, the exporter tries same-host fallbacks (``/topic/.../feed`` → ``/feed``, www/apex, slash) and
   saves the working URL in ``static_home/data/rss_feed_overrides.json`` so the next refresh does not need a code change.
+  RWA.xyz pages are read through ``rwa_league.client`` (App Router flight payloads). If that scrape fails, the
+  exporter keeps the last good RWA snapshots and marks ``rwa`` stale in ``manifest.json``.
   Ad-hoc git pushes only deploy committed ``static_home/`` (see ``deploy-static-home.yml``)—run export locally before committing JSON if you need fresh data on push.
 
 Uses the same RSS / StockAnalysis / yfinance / RWA.xyz logic as the Streamlit app (no Streamlit UI), plus ``price_ticker.fetch_top_crypto_tickers`` for ``crypto_ticker.json`` (GitHub Pages marquee).

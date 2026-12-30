@@ -85,10 +85,26 @@
     );
   }
 
+  var SECTION_KEYS = ["etp", "crypto", "rwa", "news", "regulatory"];
+
+  function scopedSectionKeys(overrides) {
+    var keys = [];
+    SECTION_KEYS.forEach(function (key) {
+      if (Object.prototype.hasOwnProperty.call(overrides, key)) keys.push(key);
+      else if (
+        overrides.staleFlags &&
+        Object.prototype.hasOwnProperty.call(overrides.staleFlags, key)
+      ) {
+        keys.push(key);
+      }
+    });
+    return keys;
+  }
+
   /**
    * Build stale-data messages from manifest section timestamps and optional overrides.
    * @param {object|null} manifest
-   * @param {object} [overrides] keys: etp, crypto, rwa, news, regulatory, export
+   * @param {object} [overrides] keys: etp, crypto, rwa, news, regulatory, export, only
    */
   function collectStaleIssues(manifest, overrides) {
     manifest = manifest || {};
@@ -98,8 +114,11 @@
     var issues = [];
     var staleFlags = overrides.staleFlags || {};
     var listed = manifest.stale_sections || [];
+    var only = overrides.only;
     function isBackup(key) {
-      return !!(staleFlags[key] || listed.indexOf(key) >= 0);
+      if (staleFlags[key]) return true;
+      if (only && only.length) return false;
+      return listed.indexOf(key) >= 0;
     }
     var checks = [
       ["U.S. ETPs", overrides.etp || sections.etp || manifest.etp_refreshed_at, "etp"],
@@ -111,6 +130,7 @@
     checks.forEach(function (row) {
       var at = row[1];
       var key = row[2];
+      if (only && only.length && only.indexOf(key) < 0) return;
       if (isBackup(key)) {
         issues.push(
           row[0] +
@@ -125,8 +145,8 @@
     });
     var exportAt =
       overrides.export ||
-      manifest.export_completed_at ||
-      manifest.generated_at;
+      (!(only && only.length) &&
+        (manifest.export_completed_at || manifest.generated_at));
     if (exportAt && isStale(exportAt, refreshHours * 1.5)) {
       issues.push(
         "Site snapshot is " +
@@ -221,6 +241,13 @@
   }
 
   function showPageStaleWarning(bannerEl, manifest, overrides, opts) {
+    overrides = overrides || {};
+    if (!overrides.only) {
+      var keys = scopedSectionKeys(overrides);
+      if (keys.length) {
+        overrides = Object.assign({}, overrides, { only: keys });
+      }
+    }
     var issues = collectStaleIssues(manifest, overrides);
     if (issues.length) showStaleBanner(bannerEl, issues, opts);
     return issues;
