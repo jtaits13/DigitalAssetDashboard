@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-31T23:59:47.072879+00:00",
+  "generated_at": "2027-01-01T07:42:59.861813+00:00",
   "source": "CoinPaprika + CoinGecko",
   "error": "",
   "primary": {
     "label": "Total market cap",
     "value_display": "$1.88T",
     "delta": {
-      "pct": -12.2168,
+      "pct": -12.8245,
       "window": "1M"
     }
   },
   "btc": {
     "label": "BTC price",
-    "value_display": "$49,335",
+    "value_display": "$49,313",
     "delta": {
-      "pct": -17.8805,
+      "pct": -17.5576,
       "window": "1M"
     }
   },
   "eth": {
     "label": "ETH price",
-    "value_display": "$1,598",
+    "value_display": "$1,596",
     "delta": {
-      "pct": -4.3907,
+      "pct": -4.0429,
       "window": "1M"
     }
   },
@@ -30,7 +30,7 @@
     "label": "BTC dominance",
     "value_display": "52.7%",
     "delta": {
-      "pct": -6.4439,
+      "pct": -5.5987,
       "window": "1M"
     }
   },
@@ -38,16 +38,16 @@
     "label": "Stablecoin share",
     "value_display": "14.7%",
     "delta": {
-      "pct": 14.9486,
+      "pct": 14.4412,
       "window": "1M"
     }
   },
   "market_structure": {
-    "btc_dominance_pct": 52.7,
+    "btc_dominance_pct": 52.67,
     "stablecoin_share_top50_pct": 14.74,
-    "top50_market_cap_usd": 1788864561919.0,
-    "stablecoin_market_cap_usd": 263755949242.0,
-    "btc_market_cap_usd": 992834169175.0
+    "top50_market_cap_usd": 1788944758733.0,
+    "stablecoin_market_cap_usd": 263754212433.0,
+    "btc_market_cap_usd": 992463475784.0
   },
   "kpi_window_note": "All % changes in this row are approximately one-month (~30 calendar days). Total market cap from CoinPaprika; BTC dominance and stablecoin share from the top-50 list (CoinGecko, CoinCap fallback).",
   "story_callout": {
@@ -65,7 +65,7 @@
       {
         "symbol": "VVV",
         "name": "Venice Token",
-        "pct_30d": 39.7807,
+        "pct_30d": 42.6338,
         "category": "other",
         "category_label": "Other",
         "detail_url": "https://www.coingecko.com/en/coins/venice-token",
@@ -79,7 +79,7 @@
       {
         "symbol": "CC",
         "name": "Canton",
-        "pct_30d": 37.3343,
+        "pct_30d": 39.9079,
         "category": "l1",
         "category_label": "Layer 1",
         "detail_url": "https://www.coingecko.com/en/coins/canton-network",
@@ -93,7 +93,7 @@
       {
         "symbol": "GRAM",
         "name": "Gram (prev. Toncoin)",
-        "pct_30d": -29.6026,
+        "pct_30d": -28.5487,
         "category": "other",
         "category_label": "Other",
         "detail_url": "https://www.coingecko.com/en/coins/the-open-network",
@@ -107,5 +107,5 @@
     ]
   },
   "source_note": "Total market cap and its 1M change come from CoinPaprika global market data and 30-day market-overview history. BTC dominance uses Bitcoin\u2019s market cap vs that CoinPaprika total; its 1M % approximates how that ratio moved using the same total-cap window and BTC\u2019s 30d change from this list. Stablecoin share is stablecoin market cap vs the sum of this top-50 list; its 1M % uses row-level 30d cap changes (approximate). Coin price changes use CoinGecko spot data with CoinCap fallback for rows that do not include a 30-day change.",
-  "key_observations_html": "<div class=\"takeaways\"><ul class=\"crypto-story-callout__list\"><li><strong>Crypto total market cap fell 12.2% over 30D:</strong> Total crypto market cap at $1.88T (12.2% lower over 30D). Related: <a href=\"https://www.theblock.co/news/markets/2026-12-30-bitcoin-recovery-quantum-security-600-billion-stablecoin-market-cryptos-2027-outlook-455360\" target=\"_blank\" rel=\"noopener noreferrer\">Crypto\u2019s 2027 outlook: Bitcoin\u2019s recovery, quantum security and a $600 billion stablecoin market</a> (The Block).</li><li><strong>Losses broadened among top-50 alts:</strong> 8 names up more than ~0.5%, 27 down more than ~0.5%, and 6 roughly flat out of <strong>41</strong> non-stable coins with a valid 1M % (top-50 table). Related: <a href=\"https://www.theblock.co/news/web3/2026-12-30-record-crypto-hack-in-2026-defillama-454701\" target=\"_blank\" rel=\"noopener noreferrer\">Crypto hack losses hit a record $9 billion in 2026, more than tripling 2025 levels: DefiLlama</a> (The Block).</li><li><strong>Market-structure signals still separate Bitcoin-led from alt-led tapes:</strong> Bitcoin-led tapes usually concentrate gains in majors, while alt-led breadth shows up as wider category participation across the top-50. Related: <a href=\"https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound\" target=\"_blank\" rel=\"noopener noreferrer\">Bitcoin battles for $50K as US stocks fall in last 2026 trading session</a> (CoinTelegraph).</li><li><strong>Listed ETF flows remain the cleanest demand gauge:</strong> Listed-product demand usually hits Bitcoin first, then filters into broader market beta if primary-market creations stay firm. Related: <a href=\"https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound\" target=\"_blank\" rel=\"noopener noreferrer\">Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026</a> (CoinTelegraph).</li></ul><p class=\"takeaways__note\">Context only\u2014not investment advice. Observations rank the top-50 table and KPI math on this page against recent crypto and ETF headlines. Bullets combine on-page data with recent industry headlines.</p><p class=\"review-note ko-disclaimer\">Key observations are AI generated and should be reviewed for accuracy.</p></div>"
+  "key_observations_html": "<div class=\"takeaways\"><ul class=\"crypto-story-callout__list\"><li><strong>Crypto total market cap fell 12.8% over 30D:</strong> Total crypto market cap at $1.88T (12.8% lower over 30D). Related: <a href=\"https://www.theblock.co/news/markets/2026-12-30-bitcoin-recovery-quantum-security-600-billion-stablecoin-market-cryptos-2027-outlook-455360\" target=\"_blank\" rel=\"noopener noreferrer\">Crypto\u2019s 2027 outlook: Bitcoin\u2019s recovery, quantum security and a $600 billion stablecoin market</a> (The Block).</li><li><strong>Losses broadened among top-50 alts:</strong> 7 names up more than ~0.5%, 26 down more than ~0.5%, and 8 roughly flat out of <strong>41</strong> non-stable coins with a valid 1M % (top-50 table). Related: <a href=\"https://www.theblock.co/news/web3/2026-12-30-record-crypto-hack-in-2026-defillama-454701\" target=\"_blank\" rel=\"noopener noreferrer\">Crypto hack losses hit a record $9 billion in 2026, more than tripling 2025 levels: DefiLlama</a> (The Block).</li><li><strong>Market-structure signals still separate Bitcoin-led from alt-led tapes:</strong> Bitcoin-led tapes usually concentrate gains in majors, while alt-led breadth shows up as wider category participation across the top-50. Related: <a href=\"https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound\" target=\"_blank\" rel=\"noopener noreferrer\">Bitcoin battles for $50K as US stocks fall in last 2026 trading session</a> (CoinTelegraph).</li><li><strong>Listed ETF flows remain the cleanest demand gauge:</strong> Listed-product demand usually hits Bitcoin first, then filters into broader market beta if primary-market creations stay firm. Related: <a href=\"https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound\" target=\"_blank\" rel=\"noopener noreferrer\">Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026</a> (CoinTelegraph).</li></ul><p class=\"takeaways__note\">Context only\u2014not investment advice. Observations rank the top-50 table and KPI math on this page against recent crypto and ETF headlines. Bullets combine on-page data with recent industry headlines.</p><p class=\"review-note ko-disclaimer\">Key observations are AI generated and should be reviewed for accuracy.</p></div>"
 }
