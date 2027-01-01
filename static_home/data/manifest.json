@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T07:46:38.986768+00:00",
+  "generated_at": "2027-01-01T15:30:42.090015+00:00",
   "errors": [
     "ETF news RSS: CoinDesk: HTTP Error 429: Too Many Requests",
     "ETF news RSS: ETF Trends (VettaFi): HTTP Error 403: Forbidden",
@@ -7,12 +7,13 @@
     "ETF news RSS: GlobeNewswire (ETF): HTTP Error 403: Forbidden",
     "ETF news RSS: Yahoo Finance (headlines): HTTP Error 404: Not Found",
     "news RSS (home): CoinDesk: HTTP Error 429: Too Many Requests",
-    "news RSS (all articles): CoinDesk: HTTP Error 429: Too Many Requests"
+    "news RSS (all articles): CoinDesk: HTTP Error 429: Too Many Requests",
+    "news RSS (all articles): The Block: HTTP Error 429: Too Many Requests"
   ],
-  "etp_refreshed_at": "2027-01-01T07:42:09.854619+00:00",
-  "crypto_refreshed_at": "2027-01-01T07:42:59.861813+00:00",
+  "etp_refreshed_at": "2027-01-01T15:26:05.899633+00:00",
+  "crypto_refreshed_at": "2027-01-01T15:26:59.509561+00:00",
   "stale_sections": [],
-  "export_completed_at": "2027-01-01T07:46:38.986768+00:00",
+  "export_completed_at": "2027-01-01T15:30:42.090015+00:00",
   "refresh_interval_hours": 6,
   "stale_threshold_hours": {
     "etp": 9,
@@ -22,10 +23,10 @@
     "regulatory": 24
   },
   "sections": {
-    "news": "2027-01-01T07:42:14.960564+00:00",
-    "regulatory": "2027-01-01T07:42:14.960564+00:00",
-    "etp": "2027-01-01T07:42:09.854619+00:00",
-    "rwa": "2027-01-01T07:46:34.036247+00:00",
-    "crypto": "2027-01-01T07:42:59.861813+00:00"
+    "news": "2027-01-01T15:26:10.431959+00:00",
+    "regulatory": "2027-01-01T15:26:10.431959+00:00",
+    "etp": "2027-01-01T15:26:05.899633+00:00",
+    "rwa": "2027-01-01T15:30:35.600040+00:00",
+    "crypto": "2027-01-01T15:26:59.509561+00:00"
   }
 }
